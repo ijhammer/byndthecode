@@ -1,5 +1,35 @@
 const EPISODES = [
   {
+    id: 201,
+    epLabel: `Russ Davis`,
+    guest: `Russ Davis`,
+    title: `Shiba Inu Went From $2M to $40B in 8 Months | Russ Davis`,
+    date: `October 31, 2026`,
+    desc: `Shiba Inu sat at a $2M market cap for five months. Then co-founder Russ Davis ("In Russ We Trust") took over marketing, and it hit $40B in eight months.
+Full episode from Consensus 2026: https://www.youtube.com/watch?v=wEKCX6zImqU
+#Shorts #ShibaInu #Crypto #MemeCoins #BeyondTheCode`,
+    thumb: `https://img.youtube.com/vi/-_h-xRWofEg/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=-_h-xRWofEg`,
+  },
+  {
+    id: 200,
+    epLabel: `Jonathan Benton`,
+    guest: `Jonathan Benton`,
+    title: `$3M in Stolen Crypto, Traced in 6 Hours | Jonathan Benton`,
+    date: `October 31, 2026`,
+    desc: `A US client lost just over $3M in USDT to an investment scam after a meeting in Madrid. Ex-Met detective Jonathan Benton's team got the call within an hour, and within about six hours they had traced where the crypto went.
+Full episode: https://www.youtube.com/watch?v=NpUDpU68Yh4
+#Shorts #CryptoFraud #CryptoScam #Blockchain #BeyondTheCode`,
+    thumb: `https://img.youtube.com/vi/jalrbn9jyLI/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=jalrbn9jyLI`,
+  },
+  {
     id: 199,
     epLabel: `He Found`,
     guest: `He Found`,
