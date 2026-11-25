@@ -1,5 +1,19 @@
 const EPISODES = [
   {
+    id: 205,
+    epLabel: `Yehuda Lindell`,
+    guest: `Yehuda Lindell`,
+    title: `How Threshold Signing Protects Crypto Keys | Yehuda Lindell`,
+    date: `November 25, 2026`,
+    desc: `Yehuda Lindell explains threshold signing, where key shares are split across parties so that corrupting a few reveals nothing, and describes a company whose IT systems were taken over while its funds stayed safe. Full episode: https://www.youtube.com/watch?v=dvide49uVfk
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/P1hB2ZIfrjo/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=P1hB2ZIfrjo`,
+  },
+  {
     id: 204,
     epLabel: `Zohar Fisher`,
     guest: `Zohar Fisher`,
