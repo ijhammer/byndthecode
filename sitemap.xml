@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.beyondthecode.fm/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.beyondthecode.fm/episodes.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.beyondthecode.fm/ep/208.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.beyondthecode.fm/ep/207.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.beyondthecode.fm/ep/206.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.beyondthecode.fm/ep/205.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.beyondthecode.fm/ep/204.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.beyondthecode.fm/ep/203.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
