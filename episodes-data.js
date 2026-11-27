@@ -1,5 +1,33 @@
 const EPISODES = [
   {
+    id: 210,
+    epLabel: `Nick Furneaux`,
+    guest: `Nick Furneaux`,
+    title: `Why There Is No Such Thing as Crypto Crime | Nick Furneaux`,
+    date: `November 27, 2026`,
+    desc: `Nick Furneaux explains the title of his book. Law enforcement often treats crypto crime as a new category, when it is ordinary crime that calls for some additional investigative skills. Full episode: https://www.youtube.com/watch?v=NyBJZvG09CI
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/2h4RaTB674o/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=2h4RaTB674o`,
+  },
+  {
+    id: 209,
+    epLabel: `Joni Pirovich`,
+    guest: `Joni Pirovich`,
+    title: `Why a Crypto Lawyer Built Her Own AI Tool | Joni Pirovich`,
+    date: `November 26, 2026`,
+    desc: `Joni Pirovich tested the available AI tools, including ChatGPT, and found them lacking for her work. She describes loading ten years of saved crypto law and guidance into a database with a chat front end. Full episode: https://www.youtube.com/watch?v=3YQ5vQTQ8NI
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/c060Sj7v7IA/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=c060Sj7v7IA`,
+  },
+  {
     id: 208,
     epLabel: `Jake Adelstein`,
     guest: `Jake Adelstein`,
