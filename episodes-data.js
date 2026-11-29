@@ -1,5 +1,47 @@
 const EPISODES = [
   {
+    id: 213,
+    epLabel: `Samuel Cardillo`,
+    guest: `Samuel Cardillo`,
+    title: `The Idea Behind RTFKT | Samuel Cardillo`,
+    date: `November 29, 2026`,
+    desc: `Samuel Cardillo describes the phone call that started RTFKT: using NFTs and blockchain to authenticate luxury goods and fight counterfeits, and how he joined as the technical co-founder. Full episode: https://www.youtube.com/watch?v=DAYBzny-M-4
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/DFnIN6EQ3eo/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=DFnIN6EQ3eo`,
+  },
+  {
+    id: 212,
+    epLabel: `Hester Peirce`,
+    guest: `Hester Peirce`,
+    title: `A Cross-Border Sandbox for Crypto Firms | Hester Peirce`,
+    date: `November 28, 2026`,
+    desc: `Hester Peirce describes her proposal for a cross-border experimental regime: a firm approved to try something in its home jurisdiction could run the same experiment in the US on a limited scale and work toward no-action relief. Full episode: https://www.youtube.com/watch?v=ElaIKNHVjoE
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/aHrfLWirma8/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=aHrfLWirma8`,
+  },
+  {
+    id: 211,
+    epLabel: `Charlie Shrem`,
+    guest: `Charlie Shrem`,
+    title: `How Roger Ver Funded BitInstant Over Skype | Charlie Shrem`,
+    date: `November 28, 2026`,
+    desc: `Charlie Shrem recalls BitInstant running out of money on its first day, going on an early Bitcoin web show to ask for capital, and Roger Ver sending $150,000 with no contract. Full episode: https://www.youtube.com/watch?v=XM2712vOyus
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/AZLHkGspfc0/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=AZLHkGspfc0`,
+  },
+  {
     id: 210,
     epLabel: `Nick Furneaux`,
     guest: `Nick Furneaux`,
