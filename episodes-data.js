@@ -1,5 +1,33 @@
 const EPISODES = [
   {
+    id: 215,
+    epLabel: `Never Be`,
+    guest: `Never Be`,
+    title: `Never Be a Startup Founder | David Lachmish, Ika`,
+    date: `November 30, 2026`,
+    desc: `David Lachmish, co-founder of Ika and dWallet Labs, has been a founder for close to two decades. His number one advice to would-be founders: don't, unless you can't do anything else. Full episode: https://youtu.be/UgtE-IFXG3U
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/XOwSe6cigtM/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=XOwSe6cigtM`,
+  },
+  {
+    id: 214,
+    epLabel: `Yehuda Lindell`,
+    guest: `Yehuda Lindell`,
+    title: `Will AI Replace Lawyers and Engineers? | Yehuda Lindell`,
+    date: `November 29, 2026`,
+    desc: `Yehuda Lindell on AI and professional work: AI will replace much of the basic legal work and change how it is done, and people who use AI will replace those who do not. Full episode: https://www.youtube.com/watch?v=dvide49uVfk
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/wYmzJCO3Kvc/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=wYmzJCO3Kvc`,
+  },
+  {
     id: 213,
     epLabel: `Samuel Cardillo`,
     guest: `Samuel Cardillo`,
