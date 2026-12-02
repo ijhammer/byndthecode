@@ -1,5 +1,60 @@
 const EPISODES = [
   {
+    id: 217,
+    epLabel: `Clients Wanted`,
+    guest: `Clients Wanted`,
+    title: `Clients Wanted Cheaper Lawyers | David Lachmish on His Legal Tech Startup`,
+    date: `December 01, 2026`,
+    desc: `Before Ika, David Lachmish co-founded Orthodox, an AI policy engine for legal documents. He explains what customers actually wanted from it: to replace lawyers at a lower cost. Full episode: https://youtu.be/UgtE-IFXG3U
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/e2Q4Y_iEQQE/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=e2Q4Y_iEQQE`,
+  },
+  {
+    id: 216,
+    epLabel: `Why Big`,
+    guest: `Why Big`,
+    title: `Why Big Banks Are Asking How to Get Into DeFi | Andrew McCormick, Chainlink Labs`,
+    date: `December 01, 2026`,
+    desc: `Big banks and asset managers are asking how to get into DeFi. Andrew McCormick, Head of Institutional and Market Development at Chainlink Labs, explains what he is hearing from them. Subscribe to Beyond the Code: https://www.youtube.com/@byndthecode?sub_confirmation=1
+Newsletter: https://byndthecode.substack.com Andrew and I spent about two years messaging each other on LinkedIn before we finally met in person at Token2049 in Singapore, where we sat down on the conference floor for this conversation. Andrew led eToro's US business before joining Chainlink Labs, and before that he spent years as a securities lawyer. He tells me how he learned about investing from his grandfather, how his dad got him into Bitcoin in 2014 (along with pickleball), and how he became the crypto guy at E*TRADE before moving to eToro. Then we get into what Chainlink does for banks and asset managers, why large banks now ask him how to distribute products into DeFi lending protocols, and why institutions that build for five, 10 or 20 years are less caught up in market swings. In this episode:
+• What Chainlink Labs does for banks and asset managers
+• Learning to invest from his grandfather
+• Bitcoin and pickleball: how his dad got him into crypto
+• From E*TRADE to eToro
+• HYROX and bonding through suffering
+• Why large banks are asking how to get to DeFi
+• Building for five, 10 or 20 years CHAPTERS 00:00 Big banks are asking how to get to DeFi
+01:20 Live at Token2049 in Singapore
+01:58 What Chainlink Labs does
+02:45 Growing up far from finance
+03:20 Learning to invest from his grandfather
+04:13 Bitcoin and pickleball: how his dad got him into crypto
+04:52 The crypto guy at E*TRADE, then eToro
+05:17 HYROX: bonding through suffering
+05:55 Why big banks want to get to DeFi
+06:40 Building for five, 10 or 20 years
+07:32 Thanks, Andrew GUEST
+Andrew McCormick, Head of Institutional and Market Development, Chainlink Labs
+X: https://x.com/AndrewMcMarkets
+LinkedIn: https://www.linkedin.com/in/andrew-mccormick-70662b88 CHAINLINK
+Website: https://chain.link
+X: https://x.com/chainlink HOST
+Yitzy Hammer, Founder, DLT Law (https://www.dltlaw.io)
+X: https://x.com/ijhammer · LinkedIn: https://www.linkedin.com/in/ijhammer LISTEN
+Spotify: https://open.spotify.com/show/7x77TlOnI7BSz4fnIkhvVs
+Apple Podcasts: https://podcasts.apple.com/il/podcast/beyond-the-code/id1673598418
+Website: https://www.beyondthecode.fm/ If you ran a bank, what would you want to build on a blockchain first? Tell us in the comments. Nothing in this episode is legal or investment advice. #BeyondTheCode #Crypto #Chainlink`,
+    thumb: `https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=iRLJhjOG5Yw`,
+  },
+  {
     id: 215,
     epLabel: `Never Be`,
     guest: `Never Be`,
