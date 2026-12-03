@@ -32,14 +32,13 @@ Crypto regulation, blockchain law, DeFi, NFTs, stablecoins, SEC and CFTC enforce
 - [Consensus Special 1: Ari Redbord on Crypto Crime, Compliance & Building TRM Labs](https://www.beyondthecode.fm/ep/171.html)
 - [Episode 91: Erin West on the Global Scamdemic](https://www.beyondthecode.fm/ep/165.html)
 - [Episode 110: Mark Karpelès on Ledger Implants & the Real Mt. Gox Story](https://www.beyondthecode.fm/ep/197.html)
-- [Bonus Episode: Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term](https://www.beyondthecode.fm/ep/216.html)
 - [Episode 73: Justin Wales Just Dropped The Crypto Legal Handbook V2](https://www.beyondthecode.fm/ep/132.html)
 
 ## Latest Episodes
 
-- [Bonus Episode: Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term](https://www.beyondthecode.fm/ep/216.html)
-- [Episode 111: Mike and Euvie Gilliland on Walkie-Talkie AI & the Real Work of Building a Village](https://www.beyondthecode.fm/ep/207.html)
-- [Episode 112: David Lachmish on Zero-Trust Custody, dWallets & Ika's Expansion to Solana](https://www.beyondthecode.fm/ep/206.html)
+- [Bonus Episode: Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term](https://www.beyondthecode.fm/ep/215.html)
+- [Episode 111: Mike and Euvie Gilliland on Walkie-Talkie AI & the Real Work of Building a Village](https://www.beyondthecode.fm/ep/206.html)
+- [Episode 112: David Lachmish on Zero-Trust Custody, dWallets & Ika's Expansion to Solana](https://www.beyondthecode.fm/ep/205.html)
 - [Episode 110: Mark Karpelès on Ledger Implants & the Real Mt. Gox Story](https://www.beyondthecode.fm/ep/197.html)
 - [Episode 109: Zohar Fisher on AI, the Future of Lawyers & the End of Hourly Billing(?)](https://www.beyondthecode.fm/ep/194.html)
 - [Episode 108: Diego Borgo | How Great Brands Make You Believe](https://www.beyondthecode.fm/ep/190.html)

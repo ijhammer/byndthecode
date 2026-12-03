@@ -1,6 +1,6 @@
 const EPISODES = [
   {
-    id: 220,
+    id: 219,
     epLabel: `Banks Are`,
     guest: `Banks Are`,
     title: `Banks Are Asking How to Get Into DeFi | Andrew McCormick, Chainlink Labs`,
@@ -14,7 +14,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=aZc1DZ1EmB8`,
   },
   {
-    id: 219,
+    id: 218,
     epLabel: `Steven Epstein`,
     guest: `Steven Epstein`,
     title: `Most Companies Aren't Ready for Post-Quantum Encryption | Steven Epstein`,
@@ -29,7 +29,7 @@ Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E80-Steve-
     youtube: `https://www.youtube.com/watch?v=XGUZfLYFkkQ`,
   },
   {
-    id: 218,
+    id: 217,
     epLabel: `Euvie Ivanova`,
     guest: `Euvie Ivanova`,
     title: `You Are Only as Resilient as Your Community | Euvie Ivanova`,
@@ -44,7 +44,7 @@ Spotify: https://open.spotify.com/episode/4ogP6A95sqp2XPzlRpbCjn Subscribe for n
     youtube: `https://www.youtube.com/watch?v=DeWMsQKp59Y`,
   },
   {
-    id: 217,
+    id: 216,
     epLabel: `Clients Wanted`,
     guest: `Clients Wanted`,
     title: `Clients Wanted Cheaper Lawyers | David Lachmish on His Legal Tech Startup`,
@@ -58,7 +58,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=e2Q4Y_iEQQE`,
   },
   {
-    id: 216,
+    id: 215,
     epLabel: `Bonus`,
     guest: `Andrew McCormick`,
     title: `Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term`,
@@ -100,7 +100,7 @@ Follow Beyond the Code and leave a rating. It helps more people find the show.`,
     youtube: `https://www.youtube.com/watch?v=iRLJhjOG5Yw`,
   },
   {
-    id: 215,
+    id: 214,
     epLabel: `Never Be`,
     guest: `Never Be`,
     title: `Never Be a Startup Founder | David Lachmish, Ika`,
@@ -114,7 +114,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=XOwSe6cigtM`,
   },
   {
-    id: 214,
+    id: 213,
     epLabel: `Yehuda Lindell`,
     guest: `Yehuda Lindell`,
     title: `Will AI Replace Lawyers and Engineers? | Yehuda Lindell`,
@@ -128,7 +128,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=wYmzJCO3Kvc`,
   },
   {
-    id: 213,
+    id: 212,
     epLabel: `Samuel Cardillo`,
     guest: `Samuel Cardillo`,
     title: `The Idea Behind RTFKT | Samuel Cardillo`,
@@ -142,7 +142,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=DFnIN6EQ3eo`,
   },
   {
-    id: 212,
+    id: 211,
     epLabel: `Hester Peirce`,
     guest: `Hester Peirce`,
     title: `A Cross-Border Sandbox for Crypto Firms | Hester Peirce`,
@@ -156,7 +156,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=aHrfLWirma8`,
   },
   {
-    id: 211,
+    id: 210,
     epLabel: `Charlie Shrem`,
     guest: `Charlie Shrem`,
     title: `How Roger Ver Funded BitInstant Over Skype | Charlie Shrem`,
@@ -170,7 +170,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=AZLHkGspfc0`,
   },
   {
-    id: 210,
+    id: 209,
     epLabel: `Nick Furneaux`,
     guest: `Nick Furneaux`,
     title: `Why There Is No Such Thing as Crypto Crime | Nick Furneaux`,
@@ -184,7 +184,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=2h4RaTB674o`,
   },
   {
-    id: 209,
+    id: 208,
     epLabel: `Joni Pirovich`,
     guest: `Joni Pirovich`,
     title: `Why a Crypto Lawyer Built Her Own AI Tool | Joni Pirovich`,
@@ -198,7 +198,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=c060Sj7v7IA`,
   },
   {
-    id: 208,
+    id: 207,
     epLabel: `Jake Adelstein`,
     guest: `Jake Adelstein`,
     title: `Reporting the Mt. Gox Bitcoin Losses | Jake Adelstein`,
@@ -212,7 +212,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=isQAhBNebXI`,
   },
   {
-    id: 207,
+    id: 206,
     epLabel: `E111`,
     guest: `Mike Gilliland & Euvie Ivanova`,
     title: `Mike and Euvie Gilliland on Walkie-Talkie AI & the Real Work of Building a Village`,
@@ -237,7 +237,7 @@ Follow Beyond the Code and leave a rating. It helps more people find the show.`,
     youtube: `https://www.youtube.com/watch?v=4KOiFPFMtBk`,
   },
   {
-    id: 206,
+    id: 205,
     epLabel: `E112`,
     guest: `David Lachmish`,
     title: `David Lachmish on Zero-Trust Custody, dWallets & Ika's Expansion to Solana`,
@@ -286,7 +286,7 @@ Follow Beyond the Code and leave a rating. It helps more people find the show.`,
     youtube: `https://www.youtube.com/watch?v=UgtE-IFXG3U`,
   },
   {
-    id: 205,
+    id: 204,
     epLabel: `Erin West`,
     guest: `Erin West`,
     title: `Pig Butchering and Why It Is Spreading | Erin West`,
@@ -300,7 +300,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=RKmfxHD1jJM`,
   },
   {
-    id: 204,
+    id: 203,
     epLabel: `Yehuda Lindell`,
     guest: `Yehuda Lindell`,
     title: `How Threshold Signing Protects Crypto Keys | Yehuda Lindell`,
@@ -314,7 +314,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=P1hB2ZIfrjo`,
   },
   {
-    id: 203,
+    id: 202,
     epLabel: `Zohar Fisher`,
     guest: `Zohar Fisher`,
     title: `Will Commercial Lawyers Still Exist in Five Years? | Zohar Fisher`,
@@ -328,7 +328,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     youtube: `https://www.youtube.com/watch?v=e9jwH_D5DYE`,
   },
   {
-    id: 202,
+    id: 201,
     epLabel: `Erin West`,
     guest: `Erin West`,
     title: `Where Do Crypto Scams Come From? | Erin West`,
@@ -340,41 +340,6 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
     spotify: `#`,
     apple: `#`,
     youtube: `https://www.youtube.com/watch?v=q7ukAIrANjA`,
-  },
-  {
-    id: 201,
-    epLabel: `He Put`,
-    guest: `He Put`,
-    title: `He Put an AI Brain Inside a Walkie-Talkie`,
-    date: `November 09, 2026`,
-    desc: `On their 400 acres in British Columbia, Mike Gilliland and Euvie Ivanova can call up an AI assistant over a walkie-talkie from the middle of the bush.
-The Future Thinkers co-founders join me to talk about building Portal.Place, and why it turned out to be even more work than everyone warned them. Portal.Place sits near Wells Gray Provincial Park. Today it operates as a seasonal campsite rather than a residential community. On a busy summer day there can be 200 to 300 people on site, which means two wells, pumps, septic, backup generators and a spare pump ready to go, because nobody wants a hundred campers without water. While they reinvest in infrastructure, annual maintenance runs to six figures. The long-term plan is a rural culture and tech R&D lab: longer-term cabins, a proper makerspace, festivals and pop-up villages that bring tech people, artists and local homesteaders together. Mike explains how he 3D printed a CNC machine for about $1,200 and now uses AI to model replacement parts for old machinery. They also talk about the barbell strategy behind their life on the land: forest school and very little screen time for the kids, alongside AI agents and robotics. And Euvie, who grew up during the collapse of the USSR, explains why you're only as resilient as the community around you. In this episode:
-• Why Portal.Place is a seasonal campsite today, and why people assume it's a commune
-• How an email to their mailing list led to buying 400 acres
-• Zoning, roads and the infrastructure behind rural projects
-• Wells, pumps and keeping hundreds of campers happy
-• A 3D-printed CNC machine for about $1,200
-• Forest school, screen time and the barbell strategy
-• Why being far better prepared than your neighbors can make you a target
-• AI-modeled replacement parts and the coming "replicator"
-• Village Stack: AI agents on the walkie-talkie network
-• A drone-scanned digital twin of the land, and plans for cabins and a makerspace NEW: BEYOND THE CODE ON SUBSTACK
-I've launched the Beyond the Code Substack, where I write about the tech catching my attention, from AI to crypto, and what it means for us.
-https://byndthecode.substack.com GUESTS
-Mike Gilliland, CEO & Co-Founder, Portal.Place; co-host, Future Thinkers
-Euvie Ivanova, Co-Founder, Portal.Place; co-host, Future Thinkers
-Portal.Place: https://www.portal.place
-Future Thinkers: https://futurethinkers.org HOST
-Yitzy Hammer, Founder, DLT Law (https://www.dltlaw.io)
-X: https://x.com/ijhammer · LinkedIn: https://www.linkedin.com/in/ijhammer LISTEN
-Spotify: https://open.spotify.com/show/7x77TlOnI7BSz4fnIkhvVs
-Apple Podcasts: https://podcasts.apple.com/il/podcast/beyond-the-code/id1673598418
-Website: https://www.beyondthecode.fm/ Would you trade city life for 400 acres and a walkie-talkie AI? Tell us in the comments, and subscribe for new conversations on law, AI, crypto and tech. #BeyondTheCode #AI #SmartVillage`,
-    thumb: `https://img.youtube.com/vi/4KOiFPFMtBk/maxresdefault.jpg`,
-    audio: `#`,
-    spotify: `#`,
-    apple: `#`,
-    youtube: `https://www.youtube.com/watch?v=4KOiFPFMtBk`,
   },
   {
     id: 200,
