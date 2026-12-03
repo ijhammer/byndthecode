@@ -1,4 +1,15 @@
 {
   "buildCommand": "node scripts/build-episodes.js",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/episodes", "destination": "/episodes.html", "statusCode": 301 },
+    { "source": "/episodes/", "destination": "/episodes.html", "statusCode": 301 }
+  ],
+  "headers": [
+    {
+      "source": "/(assets|images)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }]
+    }
+  ]
 }

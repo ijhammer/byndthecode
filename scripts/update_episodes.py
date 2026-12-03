@@ -18,7 +18,9 @@ from datetime import datetime, timezone
 RSS_URL    = 'https://anchor.fm/s/dbb6ced0/podcast/rss'
 YT_HANDLE  = 'byndthecode'          # without @
 YT_API     = 'https://www.googleapis.com/youtube/v3'
-APPLE_SHOW = 'https://podcasts.apple.com/il/podcast/beyond-the-code/id1673598418'
+APPLE_SHOW = 'https://podcasts.apple.com/us/podcast/beyond-the-code/id1673598418'
+ITUNES_LOOKUP = ('https://itunes.apple.com/lookup?id=1673598418&media=podcast'
+                 '&entity=podcastEpisode&limit=300')
 OUTPUT     = 'episodes-data.js'
 
 # ── LOAD EXISTING DATA (keyed by audio URL or youtube URL for YT-only) ────────
@@ -50,6 +52,7 @@ def load_existing():
             'thumb':   get('thumb'),
             'desc':    get('desc'),
             'date':    get('date'),
+            'apple':   get('apple', '#'),
         }
 
         if audio and audio != '#':
@@ -202,6 +205,55 @@ def find_thumb(ep_label, fallback_url):
             return matches[0]
     return fallback_url
 
+# ── TEXT HELPERS ──────────────────────────────────────────────────────────────
+def clean_html_desc(raw):
+    """Turn RSS HTML show notes into plain text, keeping paragraph and line breaks."""
+    t = re.sub(r'(?i)<br\s*/?>', '\n', raw)
+    t = re.sub(r'(?i)</(p|li|h\d|div)>', '\n\n', t)
+    t = re.sub(r'<[^>]+>', '', t)
+    t = html_mod.unescape(t).replace('\u00a0', ' ')
+    t = re.sub(r'[ \t]+', ' ', t)
+    t = re.sub(r' *\n *', '\n', t)
+    t = re.sub(r'\n{3,}', '\n\n', t)
+    return t.strip()
+
+TITLE_LABEL_RE = re.compile(r'^\s*(?:#?(BB|CS|E)(\d+)|(?:Ep\.?\s*)?(\d{1,3}))\s*[:\-\s]', re.I)
+
+def title_label(raw_title):
+    """Episode label printed in the RSS title: 'E48: ...', 'CS3: ...', 'Ep. 50: ...', '78: ...'."""
+    m = TITLE_LABEL_RE.match(raw_title)
+    if not m:
+        return ''
+    prefix = (m.group(1) or 'E').upper()
+    return f'{prefix}{int(m.group(2) or m.group(3))}'
+
+def strip_title_label(raw_title):
+    return TITLE_LABEL_RE.sub('', raw_title, count=1).strip() if title_label(raw_title) else raw_title
+
+def spotify_url(link):
+    # podcasters.spotify.com permanently redirects to creators.spotify.com
+    return link.replace('://podcasters.spotify.com/', '://creators.spotify.com/')
+
+# ── APPLE PODCASTS (iTunes lookup) ───────────────────────────────────────────
+def fetch_apple_urls():
+    """Map RSS enclosure URL -> Apple Podcasts episode URL."""
+    try:
+        with urllib.request.urlopen(ITUNES_LOOKUP, timeout=20) as r:
+            data = json.loads(r.read())
+    except Exception as e:
+        print(f'  Warning: iTunes lookup failed: {e}', file=sys.stderr)
+        return {}, {}
+    by_audio, by_title = {}, {}
+    for e in data.get('results', []):
+        if e.get('wrapperType') != 'podcastEpisode' or not e.get('trackViewUrl'):
+            continue
+        url = re.sub(r'[?&]uo=\d+', '', e['trackViewUrl'])
+        if e.get('episodeUrl'):
+            by_audio[e['episodeUrl']] = url
+        by_title[re.sub(r'[^a-z0-9]', '', e.get('trackName', '').lower())] = url
+    print(f'  Fetched {len(by_audio)} Apple Podcasts episode URLs', file=sys.stderr)
+    return by_audio, by_title
+
 # ── RSS PARSING ───────────────────────────────────────────────────────────────
 def parse_rss():
     print('  Fetching RSS...', file=sys.stderr)
@@ -236,19 +288,18 @@ def parse_rss():
 
         desc_el  = item.find(f'{{{CONTENT}}}encoded') or item.find('description')
         desc_raw = (desc_el.text or '') if desc_el is not None else ''
-        desc     = re.sub(r'\s{2,}', ' ', html_mod.unescape(re.sub(r'<[^>]+>', '', desc_raw)).strip())
+        desc     = clean_html_desc(desc_raw)
 
         enc       = item.find('enclosure')
         audio     = enc.get('url', '') if enc is not None else ''
         it_img    = item.find(f'{{{ITUNES}}}image')
         thumb_url = it_img.get('href', default_thumb) if it_img is not None else default_thumb
 
-        lm       = re.match(r'^((?:#?BB|CS|E)\d+)[:\s]', raw_title, re.I)
-        ep_label = lm.group(1).upper().lstrip('#') if lm else ''
+        ep_label = title_label(raw_title)
 
         items.append({
             'raw_title':  raw_title,
-            'spotify_ep': spotify_ep,
+            'spotify_ep': spotify_url(spotify_ep),
             'date_fmt':   date_fmt,
             'date_ts':    date_ts,
             'desc':       desc,
@@ -260,6 +311,12 @@ def parse_rss():
     items.sort(key=lambda x: x['date_ts'])
     print(f'  Parsed {len(items)} RSS items', file=sys.stderr)
     return items
+
+def _date_ts(date_fmt):
+    try:
+        return datetime.strptime(date_fmt, '%B %d, %Y').replace(tzinfo=timezone.utc).timestamp()
+    except Exception:
+        return 0
 
 # ── YOUTUBE OVERRIDES ────────────────────────────────────────────────────────
 def load_yt_overrides():
@@ -298,6 +355,8 @@ def main():
     yt_override         = load_yt_overrides()
     yt_videos           = fetch_youtube_videos(api_key) if api_key else []
     rss_items           = parse_rss()
+    apple_by_audio, apple_by_title = fetch_apple_urls()
+    title_labels        = {item['ep_label'] for item in rss_items if item['ep_label']}
 
     # ── Step 1: build RSS episodes ──
     episodes   = []
@@ -309,13 +368,23 @@ def main():
         known  = rss_known.get(audio, {})
 
         guest    = known.get('guest') or extract_guest(item['raw_title'])
-        ep_label = known.get('epLabel') or item['ep_label'] or f'E{seq_id}'
-
-        title = item['raw_title']
+        # Label priority: number printed in the RSS title > label kept from a previous
+        # run (unless another episode's title now claims it) > unnumbered 'Bonus'.
+        # Never invent a positional number: that is how duplicates like two E108s appeared.
+        known_label = known.get('epLabel', '')
         if item['ep_label']:
-            title = re.sub(
-                r'^#?' + re.escape(item['ep_label']) + r'[:\s\-]+',
-                '', title, flags=re.I).strip()
+            ep_label = item['ep_label']
+        elif known_label and known_label not in title_labels:
+            ep_label = known_label
+        else:
+            ep_label = 'Bonus'
+
+        title = strip_title_label(item['raw_title'])
+
+        apple = (apple_by_audio.get(audio)
+                 or apple_by_title.get(re.sub(r'[^a-z0-9]', '', item['raw_title'].lower()))
+                 or (known.get('apple') if known.get('apple', '#') != '#' else '')
+                 or APPLE_SHOW)
 
         # YouTube link: override > existing > auto-match
         if seq_id in yt_override:
@@ -350,7 +419,7 @@ def main():
             'thumb':   thumb,
             'audio':   audio,
             'spotify': item['spotify_ep'] or '#',
-            'apple':   '#',
+            'apple':   apple,
             'youtube': youtube,
             '_ts':     item['date_ts'],
         })
@@ -366,7 +435,7 @@ def main():
             'title':    f.get('title', ''),
             'desc':     f.get('desc', ''),
             'date_fmt': f.get('date', ''),
-            'date_ts':  0,
+            'date_ts':  _date_ts(f.get('date', '')),
             'thumb':    f.get('thumb', ''),
         }
         for url, f in yt_known.items()
@@ -398,7 +467,7 @@ def main():
             'spotify': '#',
             'apple':   '#',
             'youtube': vid['url'],
-            '_ts':     known.get('date_ts', vid.get('date_ts', 0)),
+            '_ts':     vid.get('date_ts') or _date_ts(known.get('date', '')),
         })
 
     # ── Step 3: sort all by date, reassign IDs ──

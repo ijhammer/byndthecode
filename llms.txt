@@ -1,28 +1,65 @@
 # Beyond the Code
 
-> Beyond the Code is a crypto law podcast hosted by Yitzy Hammer, a crypto and blockchain lawyer at DLT Law in Israel. The show covers the unfiltered legal and regulatory world of cryptocurrency, Web3, and emerging technology — through in-depth conversations with founders, compliance officers, law enforcement officials, policymakers, and the lawyers shaping the future of digital assets.
+> Beyond the Code is a crypto law podcast hosted by Yitzy Hammer, a crypto and blockchain lawyer in Israel. Each episode is a long-form conversation with founders, regulators, compliance officers, law enforcement and lawyers about the legal and regulatory side of crypto, Web3, AI and emerging technology.
+
+## Host
+
+- Yitzy Hammer, Partner and Co-Founder at DLT Law (https://dltlaw.io), a digital assets law practice in Israel
+- Individually ranked Band 3 in FinTech Legal (Israel) by Chambers FinTech 2027: https://chambers.com/lawyer/yitzy-hammer-fintech-49:27620898
+- Hammer & Co.: https://www.hlawco.com
+- LinkedIn: https://www.linkedin.com/in/ijhammer/
+- X: https://x.com/ijhammer
 
 ## About the Show
 
-- Host: Yitzy Hammer — crypto and blockchain lawyer with 7+ years experience, partner at DLT Law, one of Israel's leading digital assets law firms
-- 100+ episodes published, running for over 3.5 years
-- Guests have included SEC commissioners, Binance's former head of financial intelligence, Charlie Shrem, Ran Neuner, Jake Chervinsky, Hester Peirce, and more
+- 108+ full episodes since February 27, 2023, plus short clips on YouTube
+- Guests include SEC Commissioner Hester Peirce, former Israeli President Reuven Rivlin, eToro CEO Yoni Assia, Charlie Shrem, Ran Neuner, Jake Chervinsky, Tigran Gambaryan, Ari Redbord, Erin West and Mark Karpelès
+- Newsletter: https://byndthecode.substack.com/
 
 ## Topics Covered
 
-Crypto regulation, blockchain law, DeFi, NFTs, stablecoins, SEC/CFTC enforcement, AML/CFT compliance, digital asset policy, Web3 legal frameworks, exchange regulation, token offerings, crypto crime and law enforcement, emerging technology law, Israel crypto law, international regulatory developments.
+Crypto regulation, blockchain law, DeFi, NFTs, stablecoins, SEC and CFTC enforcement, AML/CFT compliance, digital asset policy, tokenization and real world assets, exchange regulation, token offerings, crypto crime and law enforcement, AI and the legal profession, Israel crypto law, international regulatory developments.
 
-## Listen & Subscribe
+## Flagship Episodes
 
-- Website: https://www.beyondthecode.fm
-- All Episodes: https://www.beyondthecode.fm/episodes.html
-- Apple Podcasts: https://podcasts.apple.com/il/podcast/beyond-the-code/id1673598418
+- [Episode 43: Crypto Mom to Crypto Stepmom: SEC Commissioner Hester Peirce on SEC Challenges and Opportunities](https://www.beyondthecode.fm/ep/48.html)
+- [Episode 71: Charlie Shrem on Building Bitcoin from the Basement Up](https://www.beyondthecode.fm/ep/111.html)
+- [Episode 86: How Ran Neuner Built Crypto Banter: Hate Comments, Bull Markets, and a $130M Lesson](https://www.beyondthecode.fm/ep/159.html)
+- [Episode 52: How Tigran Gambaryan Deciphered Bitcoin and Survived Nigerian Prison](https://www.beyondthecode.fm/ep/83.html)
+- [Episode 78: Jake Chervinsky on Crypto Law, Policy Battles, and Stablecoin Clarity](https://www.beyondthecode.fm/ep/145.html)
+- [Episode 89: eToro CEO Yoni Assia on 2008 Survival, Ethereum’s Origins, and the AI Trading Future](https://www.beyondthecode.fm/ep/162.html)
+- [Episode 105: Reuven Rivlin: Israel's 10th President on Crypto, Regulation & Building Trust in a New Financial System](https://www.beyondthecode.fm/ep/181.html)
+- [Consensus Special 1: Ari Redbord on Crypto Crime, Compliance & Building TRM Labs](https://www.beyondthecode.fm/ep/171.html)
+- [Episode 91: Erin West on the Global Scamdemic](https://www.beyondthecode.fm/ep/165.html)
+- [Episode 110: Mark Karpelès on Ledger Implants & the Real Mt. Gox Story](https://www.beyondthecode.fm/ep/197.html)
+- [Bonus Episode: Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term](https://www.beyondthecode.fm/ep/216.html)
+- [Episode 73: Justin Wales Just Dropped The Crypto Legal Handbook V2](https://www.beyondthecode.fm/ep/132.html)
+
+## Latest Episodes
+
+- [Bonus Episode: Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term](https://www.beyondthecode.fm/ep/216.html)
+- [Episode 111: Mike and Euvie Gilliland on Walkie-Talkie AI & the Real Work of Building a Village](https://www.beyondthecode.fm/ep/207.html)
+- [Episode 112: David Lachmish on Zero-Trust Custody, dWallets & Ika's Expansion to Solana](https://www.beyondthecode.fm/ep/206.html)
+- [Episode 110: Mark Karpelès on Ledger Implants & the Real Mt. Gox Story](https://www.beyondthecode.fm/ep/197.html)
+- [Episode 109: Zohar Fisher on AI, the Future of Lawyers & the End of Hourly Billing(?)](https://www.beyondthecode.fm/ep/194.html)
+- [Episode 108: Diego Borgo | How Great Brands Make You Believe](https://www.beyondthecode.fm/ep/190.html)
+- [Episode 107: Geoff White | Inside Ransomware Gangs, Nation-State Hackers, and AI Crime](https://www.beyondthecode.fm/ep/185.html)
+- [Episode 106: CJ Hetherington (Limitless): Prediction Markets, the World Cup & Crypto's Next Decade](https://www.beyondthecode.fm/ep/183.html)
+- [Consensus Special 8: Michael Terpin on Bitcoin Cycles, Halvings, and the Road to the Next All-Time High](https://www.beyondthecode.fm/ep/182.html)
+- [Episode 105: Reuven Rivlin: Israel's 10th President on Crypto, Regulation & Building Trust in a New Financial System](https://www.beyondthecode.fm/ep/181.html)
+
+## Listen and Subscribe
+
+- Website: https://www.beyondthecode.fm/
+- All episodes: https://www.beyondthecode.fm/episodes.html
+- Newsletter (Substack): https://byndthecode.substack.com/
+- Apple Podcasts: https://podcasts.apple.com/us/podcast/beyond-the-code/id1673598418
 - Spotify: https://open.spotify.com/show/7x77TlOnI7BSz4fnIkhvVs
 - YouTube: https://www.youtube.com/@byndthecode
-- RSS Feed: https://anchor.fm/s/dbb6ced0/podcast/rss
+- RSS feed: https://anchor.fm/s/dbb6ced0/podcast/rss
 
 ## Social
 
-- X/Twitter: https://x.com/byndthecode
-- LinkedIn: https://linkedin.com/company/byndthecode/
+- X: https://x.com/byndthecode
+- LinkedIn: https://www.linkedin.com/company/byndthecode/
 - Telegram: https://t.me/byndthecode
