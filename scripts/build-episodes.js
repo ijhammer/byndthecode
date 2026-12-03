@@ -74,9 +74,16 @@ const ctx = {};
 vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, 'episodes-data.js'), 'utf8').replace(/const EPISODES/, 'var EPISODES'), ctx);
 // House style: no em or en dashes in generated titles and summaries (full show notes stay verbatim)
-const noDash = s => String(s ?? '').replace(/(\d)\s*[–—]\s*(\d)/g, '$1-$2').replace(/\s*[—–]\s*/g, ': ');
+// Spaced hyphens (' - ') count as dashes too.
+const noDash = s => String(s ?? '').replace(/(\d)\s*[–—]\s*(\d)/g, '$1-$2').replace(/\s*[—–]\s*|\s+-\s+/g, ': ');
+// Invisible characters from the feed (word joiner, zero-width space/joiners, BOM)
+const noInvisible = s => String(s ?? '').replace(/[\u2060\u200B-\u200D\uFEFF]/g, '');
 const EPISODES = ctx.EPISODES.slice().sort((a, b) => b.id - a.id)   // newest first
-  .map(e => Object.assign({}, e, { title: noDash(e.title) }));
+  .map(e => Object.assign({}, e, {
+    title: noDash(noInvisible(e.title)),
+    guest: noInvisible(e.guest),
+    desc:  noInvisible(e.desc)
+  }));
 
 const has     = v => v && v !== '#';
 const isFull  = ep => has(ep.audio);                 // in the podcast RSS feed = full episode
@@ -110,7 +117,7 @@ function flatText(s) {
     .replace(/https?:\/\/\S+/g, ' ')
     .replace(/(^|\s)#\w+/g, ' ')
     .replace(/(\d)\s*[–—]\s*(\d)/g, '$1-$2')
-    .replace(/\s*[—–]\s*/g, ', ')
+    .replace(/\s*[—–]\s*|\s+-\s+/g, ': ')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -146,7 +153,7 @@ function fmtLabel(ep) {
   const l = ep.epLabel || '';
   if (/^E\d+$/.test(l))  return 'Episode ' + l.slice(1);
   if (/^CS\d+$/.test(l)) return 'Consensus Special ' + l.slice(2);
-  if (/^BB\d+$/.test(l)) return 'Live at Building Blocks ' + l.slice(2);
+  if (/^BB\d+$/.test(l)) return 'Live at Building Blocks 20' + l.slice(2);
   return 'Bonus Episode';
 }
 
@@ -162,6 +169,12 @@ function guestPeople(ep) {
   if (!isFull(ep) || !ep.guest || ep.guest === 'Guest') return [];
   return ep.guest.split(/\s+(?:&|and)\s+/).map(n => n.trim()).filter(Boolean)
     .map(name => ({ '@type': 'Person', name }));
+}
+
+// MIME type of the RSS enclosure, read from the audio file extension (the feed serves .mp3 and .m4a)
+function audioType(url) {
+  const ext = (/\.([a-z0-9]+)(?:$|[?#])/i.exec(decodeURIComponent(String(url))) || [])[1] || '';
+  return { m4a: 'audio/x-m4a', mp4: 'audio/mp4', aac: 'audio/aac', wav: 'audio/wav', ogg: 'audio/ogg' }[ext.toLowerCase()] || 'audio/mpeg';
 }
 
 const epPath = ep => '/ep/' + ep.id + '.html';
@@ -251,7 +264,7 @@ function buildPage(ep) {
     author: { '@type': 'Person', '@id': HOST_ID, name: 'Yitzy Hammer' },
     actor: guests.length ? guests : undefined,
     publisher: { '@type': 'Organization', name: 'Beyond the Code', url: SITE + '/', logo: SITE + '/assets/podcast-cover.jpg' },
-    associatedMedia: full ? { '@type': 'AudioObject', contentUrl: ep.audio, encodingFormat: 'audio/mpeg' } : undefined,
+    associatedMedia: full ? { '@type': 'AudioObject', contentUrl: ep.audio, encodingFormat: audioType(ep.audio) } : undefined,
     sameAs: [has(ep.apple) && ep.apple, has(ep.spotify) && ep.spotify, has(ep.youtube) && ep.youtube].filter(Boolean)
   };
 
@@ -511,7 +524,7 @@ function buildLlms() {
 
 ## Host
 
-- Yitzy Hammer, Partner and Co-Founder at DLT Law (${DLTLAW}), a digital assets law practice in Israel
+- Yitzy Hammer, Partner at DLT Law (${DLTLAW}), a digital assets law practice in Israel
 - ${CHAMBERS_TXT}: ${CHAMBERS}
 - Hammer & Co.: ${HLAWCO}
 - LinkedIn: https://www.linkedin.com/in/ijhammer/
@@ -520,7 +533,7 @@ function buildLlms() {
 ## About the Show
 
 - ${FULL.length}+ full episodes since ${first ? first.date : 'February 2023'}, plus short clips on YouTube
-- Guests include SEC Commissioner Hester Peirce, former Israeli President Reuven Rivlin, eToro CEO Yoni Assia, Charlie Shrem, Ran Neuner, Jake Chervinsky, Tigran Gambaryan, Ari Redbord, Erin West and Mark Karpelès
+- Guests include former SEC Commissioner Hester Peirce, former Israeli President Reuven Rivlin, eToro CEO Yoni Assia, Charlie Shrem, Ran Neuner, Jake Chervinsky, Tigran Gambaryan, Ari Redbord, Erin West and Mark Karpelès
 - Newsletter: ${SUBSTACK}
 
 ## Topics Covered

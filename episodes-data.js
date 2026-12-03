@@ -230,11 +230,11 @@ Watch the full video: https://www.youtube.com/watch?v=4KOiFPFMtBk
 More episodes: https://www.beyondthecode.fm/
 
 Follow Beyond the Code and leave a rating. It helps more people find the show.`,
-    thumb: `https://img.youtube.com/vi/Lp0G6zUYdzA/maxresdefault.jpg`,
+    thumb: `https://img.youtube.com/vi/4KOiFPFMtBk/maxresdefault.jpg`,
     audio: `https://anchor.fm/s/dbb6ced0/podcast/play/130157108/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F437694643-44100-2-e3a562a015ffd8.mp3`,
     spotify: `https://creators.spotify.com/pod/show/byndthecode/episodes/E111-Mike-and-Euvie-Gilliland-on-Walkie-Talkie-AI--the-Real-Work-of-Building-a-Village-e3t2j3k`,
     apple: `https://podcasts.apple.com/us/podcast/e111-mike-and-euvie-gilliland-on-walkie-talkie-ai/id1673598418?i=1000804203161`,
-    youtube: `https://www.youtube.com/watch?v=Lp0G6zUYdzA`,
+    youtube: `https://www.youtube.com/watch?v=4KOiFPFMtBk`,
   },
   {
     id: 206,
@@ -4260,7 +4260,7 @@ Enjoy, and make sure to subscribe to the Law of Code: https://open.spotify.com/s
   {
     id: 8,
     epLabel: `E8`,
-    guest: `Amit Levine`,
+    guest: `Amit Levin`,
     title: `Crypto Crime with Ex-Prosecutor turned Binance Investigator Amit Levin`,
     date: `August 21, 2023`,
     desc: `Amit used to be the Head of the Economics Department at the Cyber Unit of Israel's State Attorney before leaving to join the world's largest crypto exchange, Binance, as a Special Investigator.
@@ -4402,7 +4402,7 @@ You can watch Zach's rockin' music video here.`,
   {
     id: 2,
     epLabel: `E2`,
-    guest: `Dr. Hadar Jabotinsky`,
+    guest: `Brian Frye`,
     title: `Does AI pose a threat to academic literature and why plagiarism is sometimes ok - with Brian Frye.`,
     date: `March 09, 2023`,
     desc: `Brian L. Frye is a law professor at the University of Kentucky. His research focuses on intellectual property and charity law, especially in relation to artists and arts organizations. Professor Frye is also an artist and filmmaker and just a really interesting dude. Among other works, he produced the documentary 'Our Nixon' (2013), which was broadcast by CNN and opened theatrically nationwide.
