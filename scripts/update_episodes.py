@@ -9,7 +9,7 @@ Regenerates episodes-data.js from podcast RSS + YouTube Data API.
 Run from repo root: python3 scripts/update_episodes.py
 Requires env var: YOUTUBE_API_KEY
 """
-import re, os, sys, glob, json, urllib.request, urllib.parse
+import re, os, sys, glob, json, unicodedata, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 import html as html_mod
 from email.utils import parsedate_to_datetime
@@ -22,6 +22,7 @@ APPLE_SHOW = 'https://podcasts.apple.com/us/podcast/beyond-the-code/id1673598418
 ITUNES_LOOKUP = ('https://itunes.apple.com/lookup?id=1673598418&media=podcast'
                  '&entity=podcastEpisode&limit=300')
 OUTPUT     = 'episodes-data.js'
+SLUG_REGISTRY = 'scripts/slug_registry.json'   # append-only: episode key -> permanent URL slug
 
 # ── LOAD EXISTING DATA (keyed by audio URL or youtube URL for YT-only) ────────
 def load_existing():
@@ -53,6 +54,7 @@ def load_existing():
             'desc':    get('desc'),
             'date':    get('date'),
             'apple':   get('apple', '#'),
+            'slug':    get('slug'),
         }
 
         if audio and audio != '#':
@@ -327,13 +329,84 @@ def load_yt_overrides():
     except FileNotFoundError:
         return {}
 
+# ── PERMANENT URL SLUGS ──────────────────────────────────────────────────────
+# Every page lives at /ep/<slug>. A slug is created once, when an episode is first seen,
+# and is then kept forever: copied from episodes-data.js on each run and recorded in
+# scripts/slug_registry.json (keyed by RSS audio URL, or YouTube URL for clips), which
+# entries are only ever added to. Never derive URLs from position or date.
+def slugify(text, max_len=70):
+    t = unicodedata.normalize('NFKD', str(text)).encode('ascii', 'ignore').decode().lower()
+    t = re.sub(r'\b(dr|prof)\.?\s+', '', t)
+    t = re.sub(r"['\u2019]", '', t)
+    t = re.sub(r'[^a-z0-9]+', '-', t).strip('-')
+    if len(t) > max_len:
+        t = t[:max_len].rsplit('-', 1)[0]
+    return t or 'episode'
+
+def episode_key(ep):
+    return ep['audio'] if ep['audio'] not in ('', '#') else ep['youtube']
+
+def title_key(ep):
+    # Backup key, so a slug survives the host changing an episode's audio URL
+    kind = 'rss' if ep['audio'] not in ('', '#') else 'yt'
+    return f'title:{kind}:' + re.sub(r'[^a-z0-9]', '', ep.get('title', '').lower())
+
+def base_slug(ep):
+    label = ep.get('epLabel', '')
+    if ep['audio'] not in ('', '#'):
+        guest = ep.get('guest', '') if ep.get('guest') not in ('', 'Guest') else ep.get('title', '')
+        prefix = label.lower() if re.match(r'^(E|CS|BB)\d+$', label) else 'bonus'
+        return f'{prefix}-{slugify(guest, 50)}'
+    return 'clip-' + slugify(ep.get('title', ''), 60)
+
+def load_registry():
+    try:
+        with open(SLUG_REGISTRY) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {}
+
+def assign_slugs(episodes, registry):
+    """Keep every existing slug; give new episodes a unique one. Mutates registry."""
+    taken = set(registry.values())
+    in_use = set()   # slugs claimed in this run
+    for ep in episodes:
+        key = episode_key(ep)
+        slug = ep.get('slug') or registry.get(key, '')
+        if not slug:
+            backup = registry.get(title_key(ep), '')
+            if backup and backup not in in_use and backup not in {e.get('slug') for e in episodes}:
+                slug = backup
+        if not slug:
+            base = base_slug(ep)
+            slug, n = base, 2
+            while slug in taken:
+                slug, n = f'{base}-{n}', n + 1
+        if registry.get(key, slug) != slug:
+            print(f'  Warning: {key} has slug {slug} but registry says {registry[key]}; keeping registry',
+                  file=sys.stderr)
+            slug = registry[key]
+        ep['slug'] = slug
+        registry[key] = slug
+        registry.setdefault(title_key(ep), slug)
+        taken.add(slug)
+        in_use.add(slug)
+    dupes = {s for s in (e['slug'] for e in episodes) if [e['slug'] for e in episodes].count(s) > 1}
+    if dupes:
+        raise SystemExit(f'Duplicate slugs: {sorted(dupes)}')
+
+def save_registry(registry):
+    with open(SLUG_REGISTRY, 'w') as f:
+        json.dump(dict(sorted(registry.items(), key=lambda kv: kv[1])), f, indent=1, ensure_ascii=False)
+        f.write('\n')
+
 # ── JS ESCAPING ───────────────────────────────────────────────────────────────
 def esc(s):
     return str(s).replace('\\', '\\\\').replace('`', '\\`').replace('${', '\\${')
 
 def ep_js(ep):
     lines = ['  {']
-    for k in ('id', 'epLabel', 'guest', 'title', 'date', 'desc',
+    for k in ('id', 'slug', 'epLabel', 'guest', 'title', 'date', 'desc',
               'thumb', 'audio', 'spotify', 'apple', 'youtube'):
         v = ep[k]
         if k == 'id':
@@ -411,6 +484,7 @@ def main():
 
         episodes.append({
             'id':      seq_id,
+            'slug':    known.get('slug', ''),
             'epLabel': ep_label,
             'guest':   guest,
             'title':   title,
@@ -457,6 +531,7 @@ def main():
 
         episodes.append({
             'id':      None,          # assigned after sorting
+            'slug':    known.get('slug', ''),
             'epLabel': known.get('epLabel') or extract_guest(vid['title']),
             'guest':   guest,
             'title':   title,
@@ -476,6 +551,11 @@ def main():
         ep['id'] = i + 1
     for ep in episodes:
         del ep['_ts']
+
+    # ── Step 4: permanent URL slugs (ids above are only a sort order, never a URL) ──
+    registry = load_registry()
+    assign_slugs(episodes, registry)
+    save_registry(registry)
 
     rss_count    = sum(1 for e in episodes if e['audio'] != '#')
     yt_only_count = sum(1 for e in episodes if e['audio'] == '#')

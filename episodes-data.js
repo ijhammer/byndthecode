@@ -1,6 +1,7 @@
 const EPISODES = [
   {
     id: 219,
+    slug: `clip-banks-are-asking-how-to-get-into-defi-andrew-mccormick`,
     epLabel: `Banks Are`,
     guest: `Banks Are`,
     title: `Banks Are Asking How to Get Into DeFi | Andrew McCormick, Chainlink Labs`,
@@ -15,6 +16,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 218,
+    slug: `clip-most-companies-arent-ready-for-post-quantum-encryption`,
     epLabel: `Steven Epstein`,
     guest: `Steven Epstein`,
     title: `Most Companies Aren't Ready for Post-Quantum Encryption | Steven Epstein`,
@@ -30,6 +32,7 @@ Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E80-Steve-
   },
   {
     id: 217,
+    slug: `clip-you-are-only-as-resilient-as-your-community-euvie-ivanova`,
     epLabel: `Euvie Ivanova`,
     guest: `Euvie Ivanova`,
     title: `You Are Only as Resilient as Your Community | Euvie Ivanova`,
@@ -45,6 +48,7 @@ Spotify: https://open.spotify.com/episode/4ogP6A95sqp2XPzlRpbCjn Subscribe for n
   },
   {
     id: 216,
+    slug: `clip-clients-wanted-cheaper-lawyers-david-lachmish-on-his-legal`,
     epLabel: `Clients Wanted`,
     guest: `Clients Wanted`,
     title: `Clients Wanted Cheaper Lawyers | David Lachmish on His Legal Tech Startup`,
@@ -59,6 +63,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 215,
+    slug: `bonus-andrew-mccormick`,
     epLabel: `Bonus`,
     guest: `Andrew McCormick`,
     title: `Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term`,
@@ -101,6 +106,7 @@ Follow Beyond the Code and leave a rating. It helps more people find the show.`,
   },
   {
     id: 214,
+    slug: `clip-never-be-a-startup-founder-david-lachmish-ika`,
     epLabel: `Never Be`,
     guest: `Never Be`,
     title: `Never Be a Startup Founder | David Lachmish, Ika`,
@@ -115,6 +121,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 213,
+    slug: `clip-will-ai-replace-lawyers-and-engineers-yehuda-lindell`,
     epLabel: `Yehuda Lindell`,
     guest: `Yehuda Lindell`,
     title: `Will AI Replace Lawyers and Engineers? | Yehuda Lindell`,
@@ -129,6 +136,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 212,
+    slug: `clip-the-idea-behind-rtfkt-samuel-cardillo`,
     epLabel: `Samuel Cardillo`,
     guest: `Samuel Cardillo`,
     title: `The Idea Behind RTFKT | Samuel Cardillo`,
@@ -143,6 +151,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 211,
+    slug: `clip-a-cross-border-sandbox-for-crypto-firms-hester-peirce`,
     epLabel: `Hester Peirce`,
     guest: `Hester Peirce`,
     title: `A Cross-Border Sandbox for Crypto Firms | Hester Peirce`,
@@ -157,6 +166,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 210,
+    slug: `clip-how-roger-ver-funded-bitinstant-over-skype-charlie-shrem`,
     epLabel: `Charlie Shrem`,
     guest: `Charlie Shrem`,
     title: `How Roger Ver Funded BitInstant Over Skype | Charlie Shrem`,
@@ -171,6 +181,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 209,
+    slug: `clip-why-there-is-no-such-thing-as-crypto-crime-nick-furneaux`,
     epLabel: `Nick Furneaux`,
     guest: `Nick Furneaux`,
     title: `Why There Is No Such Thing as Crypto Crime | Nick Furneaux`,
@@ -185,6 +196,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 208,
+    slug: `clip-why-a-crypto-lawyer-built-her-own-ai-tool-joni-pirovich`,
     epLabel: `Joni Pirovich`,
     guest: `Joni Pirovich`,
     title: `Why a Crypto Lawyer Built Her Own AI Tool | Joni Pirovich`,
@@ -199,6 +211,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 207,
+    slug: `clip-reporting-the-mt-gox-bitcoin-losses-jake-adelstein`,
     epLabel: `Jake Adelstein`,
     guest: `Jake Adelstein`,
     title: `Reporting the Mt. Gox Bitcoin Losses | Jake Adelstein`,
@@ -213,6 +226,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 206,
+    slug: `e111-mike-gilliland-euvie-ivanova`,
     epLabel: `E111`,
     guest: `Mike Gilliland & Euvie Ivanova`,
     title: `Mike and Euvie Gilliland on Walkie-Talkie AI & the Real Work of Building a Village`,
@@ -238,6 +252,7 @@ Follow Beyond the Code and leave a rating. It helps more people find the show.`,
   },
   {
     id: 205,
+    slug: `e112-david-lachmish`,
     epLabel: `E112`,
     guest: `David Lachmish`,
     title: `David Lachmish on Zero-Trust Custody, dWallets & Ika's Expansion to Solana`,
@@ -287,6 +302,7 @@ Follow Beyond the Code and leave a rating. It helps more people find the show.`,
   },
   {
     id: 204,
+    slug: `clip-pig-butchering-and-why-it-is-spreading-erin-west`,
     epLabel: `Erin West`,
     guest: `Erin West`,
     title: `Pig Butchering and Why It Is Spreading | Erin West`,
@@ -301,6 +317,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 203,
+    slug: `clip-how-threshold-signing-protects-crypto-keys-yehuda-lindell`,
     epLabel: `Yehuda Lindell`,
     guest: `Yehuda Lindell`,
     title: `How Threshold Signing Protects Crypto Keys | Yehuda Lindell`,
@@ -315,6 +332,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 202,
+    slug: `clip-will-commercial-lawyers-still-exist-in-five-years-zohar`,
     epLabel: `Zohar Fisher`,
     guest: `Zohar Fisher`,
     title: `Will Commercial Lawyers Still Exist in Five Years? | Zohar Fisher`,
@@ -329,6 +347,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 201,
+    slug: `clip-where-do-crypto-scams-come-from-erin-west`,
     epLabel: `Erin West`,
     guest: `Erin West`,
     title: `Where Do Crypto Scams Come From? | Erin West`,
@@ -343,6 +362,7 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 200,
+    slug: `clip-shiba-inu-went-from-2m-to-40b-in-8-months-russ-davis`,
     epLabel: `Russ Davis`,
     guest: `Russ Davis`,
     title: `Shiba Inu Went From $2M to $40B in 8 Months | Russ Davis`,
@@ -358,6 +378,7 @@ Full episode from Consensus 2026: https://www.youtube.com/watch?v=wEKCX6zImqU
   },
   {
     id: 199,
+    slug: `clip-3m-in-stolen-crypto-traced-in-6-hours-jonathan-benton`,
     epLabel: `Jonathan Benton`,
     guest: `Jonathan Benton`,
     title: `$3M in Stolen Crypto, Traced in 6 Hours | Jonathan Benton`,
@@ -373,6 +394,7 @@ Full episode: https://www.youtube.com/watch?v=NpUDpU68Yh4
   },
   {
     id: 198,
+    slug: `clip-he-found-a-mass-produced-spy-implant-inside-his-ledger-mark`,
     epLabel: `He Found`,
     guest: `He Found`,
     title: `He Found a Mass-Produced Spy Implant Inside His Ledger | Mark Karpelès (ex-Mt. Gox)`,
@@ -388,6 +410,7 @@ Full episode: https://youtu.be/MeG8kFkCPQQ
   },
   {
     id: 197,
+    slug: `e110-mark-karpeles`,
     epLabel: `E110`,
     guest: `Mark Karpelès`,
     title: `Mark Karpelès on Ledger Implants & the Real Mt. Gox Story`,
@@ -435,6 +458,7 @@ Follow Beyond the Code and leave a rating. It helps more people find the show.`,
   },
   {
     id: 196,
+    slug: `clip-human-touch-in-legal-tech`,
     epLabel: `Human Touch`,
     guest: `Human Touch`,
     title: `Human Touch in Legal Tech`,
@@ -449,6 +473,7 @@ Code: P0TKEAJGOFEMCUYX`,
   },
   {
     id: 195,
+    slug: `clip-ais-impact-on-legal-profession`,
     epLabel: `Impact Legal`,
     guest: `Impact Legal`,
     title: `AI's Impact on Legal Profession`,
@@ -463,6 +488,7 @@ Code: FPQPWOA5VNTRZ134 #AI #Lawyers #FutureOfWork #BeyondTheCode #Shorts`,
   },
   {
     id: 194,
+    slug: `e109-zohar-fisher`,
     epLabel: `E109`,
     guest: `Zohar Fisher`,
     title: `Zohar Fisher on AI, the Future of Lawyers & the End of Hourly Billing(?)`,
@@ -488,6 +514,7 @@ Follow Beyond the Code for more conversations about technology, business and the
   },
   {
     id: 193,
+    slug: `clip-ai-agents-to-dominate-etoro-trading-in-2-years`,
     epLabel: `Agents Dominate`,
     guest: `Agents Dominate`,
     title: `AI Agents to Dominate eToro Trading in 2 Years`,
@@ -501,6 +528,7 @@ Follow Beyond the Code for more conversations about technology, business and the
   },
   {
     id: 192,
+    slug: `clip-nft-communities-hype-vs-value`,
     epLabel: `Communities Hype`,
     guest: `Communities Hype`,
     title: `NFT Communities: Hype vs. Value`,
@@ -514,6 +542,7 @@ Follow Beyond the Code for more conversations about technology, business and the
   },
   {
     id: 191,
+    slug: `clip-ai-hype-easy-come-easy-go`,
     epLabel: `Hype Easy`,
     guest: `Hype Easy`,
     title: `AI Hype: Easy Come, Easy Go`,
@@ -527,6 +556,7 @@ Follow Beyond the Code for more conversations about technology, business and the
   },
   {
     id: 190,
+    slug: `e108-diego-borgo`,
     epLabel: `E108`,
     guest: `Diego Borgo`,
     title: `Diego Borgo | How Great Brands Make You Believe`,
@@ -548,6 +578,7 @@ He also shares the story of the wall of images he created during one of the hard
   },
   {
     id: 189,
+    slug: `clip-celsius-a-double-edged-sword`,
     epLabel: `Celsius Double`,
     guest: `Celsius Double`,
     title: `Celsius: A Double-Edged Sword`,
@@ -561,6 +592,7 @@ He also shares the story of the wall of images he created during one of the hard
   },
   {
     id: 188,
+    slug: `clip-salesforces-software-revolution`,
     epLabel: `Salesforce Software`,
     guest: `Salesforce Software`,
     title: `Salesforce's Software Revolution`,
@@ -574,6 +606,7 @@ He also shares the story of the wall of images he created during one of the hard
   },
   {
     id: 187,
+    slug: `clip-overcoming-self-doubt`,
     epLabel: `Overcoming Self`,
     guest: `Overcoming Self`,
     title: `Overcoming Self-Doubt`,
@@ -587,6 +620,7 @@ He also shares the story of the wall of images he created during one of the hard
   },
   {
     id: 186,
+    slug: `clip-this-investigative-journalist-was-a-balloon-modeler-before`,
     epLabel: `Geoff White`,
     guest: `Geoff White`,
     title: `This Investigative Journalist Was a Balloon Modeler Before He Was Chasing Hackers | Geoff White`,
@@ -600,6 +634,7 @@ He also shares the story of the wall of images he created during one of the hard
   },
   {
     id: 185,
+    slug: `e107-geoff-white`,
     epLabel: `E107`,
     guest: `Geoff White`,
     title: `Geoff White | Inside Ransomware Gangs, Nation-State Hackers, and AI Crime`,
@@ -625,6 +660,7 @@ https://geoffwhite.tech/ (podcast and audiobook links, book purchases and contac
   },
   {
     id: 184,
+    slug: `clip-he-wanted-to-host-a-hackathon-in-a-bomb-shelter-everyone`,
     epLabel: `He Wanted`,
     guest: `He Wanted`,
     title: `He Wanted to Host a Hackathon in a Bomb Shelter. Everyone Said He'd Get People Killed`,
@@ -638,6 +674,7 @@ https://geoffwhite.tech/ (podcast and audiobook links, book purchases and contac
   },
   {
     id: 183,
+    slug: `e106-cj-hetherington`,
     epLabel: `E106`,
     guest: `CJ Hetherington`,
     title: `CJ Hetherington (Limitless): Prediction Markets, the World Cup & Crypto's Next Decade`,
@@ -655,6 +692,7 @@ Sponsored by FirstRead — the AI-powered contract review tool built for lawyers
   },
   {
     id: 182,
+    slug: `cs8-michael-terpin`,
     epLabel: `CS8`,
     guest: `Michael Terpin`,
     title: `Michael Terpin on Bitcoin Cycles, Halvings, and the Road to the Next All-Time High`,
@@ -674,6 +712,7 @@ This episode is brought to you by FirstRead — use code BYNDTHECODE10 for 10% o
   },
   {
     id: 181,
+    slug: `e105-reuven-rivlin`,
     epLabel: `E105`,
     guest: `Reuven Rivlin`,
     title: `Reuven Rivlin — Israel's 10th President on Crypto, Regulation & Building Trust in a New Financial System`,
@@ -707,6 +746,7 @@ Get 10% off with code BYNDTHECODE10 at https://first-read.com/signup?ref=BEYOND2
   },
   {
     id: 180,
+    slug: `cs7-jonathan-schmalfeld`,
     epLabel: `CS7`,
     guest: `Jonathan Schmalfeld`,
     title: `From Big Law to Crypto Policy | Jonathan "Birdnals" Schmalfeld`,
@@ -734,6 +774,7 @@ Check out our new website: www.beyondthecode.fm`,
   },
   {
     id: 179,
+    slug: `cs6-mike-bacina`,
     epLabel: `CS6`,
     guest: `Mike Bacina`,
     title: `Mike Bacina (NXT Law) on Why Boutique Law Firms Are Winning the AI Race & Our First-Ever Sponsor`,
@@ -751,6 +792,7 @@ Sponsored by FirstRead — AI-powered contract help for lawyers. 10% off with co
   },
   {
     id: 178,
+    slug: `e102-snir-levi`,
     epLabel: `E102`,
     guest: `Snir Levi`,
     title: `From Celsius Crash to Crypto Compliance: Snir Levi on Building Nominis`,
@@ -772,6 +814,7 @@ We also get into the future of stablecoins, the slow death of the token economy,
   },
   {
     id: 177,
+    slug: `clip-from-celsius-crash-to-crypto-compliance-snir-levi-on`,
     epLabel: `Snir Levi`,
     guest: `Snir Levi`,
     title: `From Celsius Crash to Crypto Compliance: Snir Levi on Building Nominis and Blockchain Intelligence`,
@@ -785,6 +828,7 @@ We also get into the future of stablecoins, the slow death of the token economy,
   },
   {
     id: 176,
+    slug: `cs4-russ-davis`,
     epLabel: `CS4`,
     guest: `Russ Davis`,
     title: `Shiba Inu Co-Founder Russ Davis on Meme Coins, Vitalik & What's Next`,
@@ -820,6 +864,7 @@ In this episode, we cover:
   },
   {
     id: 175,
+    slug: `cs3-jacqueline-cooper`,
     epLabel: `CS3`,
     guest: `Jacqueline Cooper`,
     title: `Crypto Law & Lessons Learned: Jacqueline Cooper on Bitcoin Mining Hacks, Legal Education & Digital Estate Planning`,
@@ -857,6 +902,7 @@ Find the Blockchain Legal Institute at: https://bli.tools/`,
   },
   {
     id: 174,
+    slug: `e98-jonathan-benton`,
     epLabel: `E98`,
     guest: `Jonathan Benton`,
     title: `After 25 Years Fighting Crime at the MET, Jonathan Benton is Recovering Your Stolen Crypto`,
@@ -882,6 +928,7 @@ This episode is sponsored by FirstRead — the AI-powered legal assistant that r
   },
   {
     id: 173,
+    slug: `cs2-karen-knox`,
     epLabel: `CS2`,
     guest: `Karen Knox`,
     title: `Karen Knox on Converting to Judaism, Living in Israel & Insuring Crypto`,
@@ -897,6 +944,7 @@ This episode is sponsored by FirstRead — the AI-powered legal assistant that r
   },
   {
     id: 172,
+    slug: `e95-delphine-forma`,
     epLabel: `E95`,
     guest: `Delphine Forma`,
     title: `Delphine Forma on Crypto Compliance, DeFi Regulation & Why Degens Need to Grow Up`,
@@ -912,6 +960,7 @@ This episode is sponsored by FirstRead — the AI-powered legal assistant that r
   },
   {
     id: 171,
+    slug: `cs1-ari-redbord`,
     epLabel: `CS1`,
     guest: `Ari Redbord`,
     title: `Ari Redbord on Crypto Crime, Compliance & Building TRM Labs`,
@@ -929,6 +978,7 @@ This episode is sponsored by FirstRead — the AI-powered legal assistant that r
   },
   {
     id: 170,
+    slug: `clip-this-startup-put-ai-inside-beehives`,
     epLabel: `This Startup`,
     guest: `This Startup`,
     title: `This Startup Put AI Inside Beehives`,
@@ -953,6 +1003,7 @@ If you care about startups, food systems, AI in the physical world, or the kinds
   },
   {
     id: 169,
+    slug: `e94-itai-kanot`,
     epLabel: `E94`,
     guest: `Itai Kanot`,
     title: `Itai Kanot: How BeeHero Is Using AI to Save Bees and Reinvent Agriculture`,
@@ -992,6 +1043,7 @@ Building a global company while raising a family far from home;`,
   },
   {
     id: 168,
+    slug: `clip-can-you-regulate-the-future`,
     epLabel: `Can You`,
     guest: `Can You`,
     title: `Can You Regulate the Future?`,
@@ -1005,6 +1057,7 @@ Building a global company while raising a family far from home;`,
   },
   {
     id: 167,
+    slug: `e93-avishay-yanai`,
     epLabel: `E93`,
     guest: `Avishay Yanai`,
     title: `Building “Compliant Privacy” for Crypto: Avishay Yanai’s Founder Story`,
@@ -1022,6 +1075,7 @@ They discuss why most on-chain privacy tools are either fully transparent or reg
   },
   {
     id: 166,
+    slug: `e92-scott-thiel`,
     epLabel: `E92`,
     guest: `Scott Thiel`,
     title: `From Lawyer to Founder: Scott Thiel’s Tokinvest Journey`,
@@ -1041,6 +1095,7 @@ They also discuss the hard realities of building in crypto, what it takes to bri
   },
   {
     id: 165,
+    slug: `e91-erin-west`,
     epLabel: `E91`,
     guest: `Erin West`,
     title: `Erin West on the Global Scamdemic`,
@@ -1062,6 +1117,7 @@ Also, make sure to check out Erin’s podcast, Stolen.`,
   },
   {
     id: 164,
+    slug: `clip-stephen-sargeant-on-investigations-building-airdropd`,
     epLabel: `Stephen Sargeant`,
     guest: `Stephen Sargeant`,
     title: `Stephen Sargeant on investigations, building Airdropd, LinkedIn, and using AI without losing voice.`,
@@ -1075,6 +1131,7 @@ Also, make sure to check out Erin’s podcast, Stolen.`,
   },
   {
     id: 163,
+    slug: `e90-stephen-sargeant`,
     epLabel: `E90`,
     guest: `Stephen Sargeant`,
     title: `Crypto Compliance’s Content King: Stephen Sargeant on Investigations, LinkedIn, and Building Airdropd`,
@@ -1090,6 +1147,7 @@ We also get practical on content: why “AI slop” is making real creators stan
   },
   {
     id: 162,
+    slug: `e89-yoni-assia`,
     epLabel: `E89`,
     guest: `Yoni Assia`,
     title: `eToro CEO Yoni Assia on 2008 Survival, Ethereum’s Origins, and the AI Trading Future`,
@@ -1105,6 +1163,7 @@ We talk about Yoni’s early path into tech, his first startup (and the tough re
   },
   {
     id: 161,
+    slug: `e88-daniel-lo`,
     epLabel: `E88`,
     guest: `Daniel Lo`,
     title: `Crypto Lawyer to Market Maker Exec: Daniel Lo on MAS Licensing, Compliance & AI Workflows`,
@@ -1124,6 +1183,7 @@ Connect with Daniel on LinkedIn.`,
   },
   {
     id: 160,
+    slug: `e87-philipp-tsagolov`,
     epLabel: `E87`,
     guest: `Philipp Tsagolov`,
     title: `AttentionFi Explained: Betting on Taylor Swift, Trump & Elon (Trendle CEO Philipp Tsagolov)`,
@@ -1139,6 +1199,7 @@ We also get into why meme coins were an early, chaotic form of attention trading
   },
   {
     id: 159,
+    slug: `e86-ran-neuner`,
     epLabel: `E86`,
     guest: `Ran Neuner`,
     title: `How Ran Neuner Built Crypto Banter: Hate Comments, Bull Markets, and a $130M Lesson`,
@@ -1196,6 +1257,7 @@ Chapters (approx.)
   },
   {
     id: 158,
+    slug: `e85-anna-george`,
     epLabel: `E85`,
     guest: `Anna George`,
     title: `CowSwap’s Anna George: Coincidence of Wants, Intent-Based Trading, and the Next Wave of DeFi UX`,
@@ -1213,6 +1275,7 @@ We also cover where they’re going next: cross-chain swaps that don’t feel li
   },
   {
     id: 157,
+    slug: `e84-alex-scheer`,
     epLabel: `E84`,
     guest: `Alex Scheer`,
     title: `ZK Identity, Compliance and MiCA: A Conversation with zkMe CEO Alex Scheer`,
@@ -1234,6 +1297,7 @@ From open banking ZK credentials and under-collateralized lending, to AI agents,
   },
   {
     id: 156,
+    slug: `e83-danielle-tichner`,
     epLabel: `E83`,
     guest: `Danielle Tichner`,
     title: `Danielle Tichner on Deep Tech, Venture Building & Bitcoin L2s`,
@@ -1257,6 +1321,7 @@ X: https://x.com/danielletichner`,
   },
   {
     id: 155,
+    slug: `clip-fireside-chat-with-yitzy-hammer-and-the-kerberus-team-at`,
     epLabel: `Fireside Chat`,
     guest: `Fireside Chat`,
     title: `Fireside Chat with Yitzy Hammer and the Kerberus Team at Devconnect Argentina 2025`,
@@ -1270,6 +1335,7 @@ X: https://x.com/danielletichner`,
   },
   {
     id: 154,
+    slug: `e82-paul-brody`,
     epLabel: `E82`,
     guest: `Paul Brody`,
     title: `Make Ethereum Your Base Layer: EY’s Paul Brody on Leveraging Ethereum for Business`,
@@ -1319,6 +1385,7 @@ Timestamps:
   },
   {
     id: 153,
+    slug: `e81-yehuda-lindell`,
     epLabel: `E81`,
     guest: `Yehuda Lindell`,
     title: `MPC, Enclaves & Defense-in-Depth: Yehuda Lindell on Securing Crypto`,
@@ -1365,6 +1432,7 @@ Timestamps:
   },
   {
     id: 152,
+    slug: `clip-israeli-bitcoin-og-meni-rosenfeld-was-mining-bitcoin-at-one`,
     epLabel: `Israeli Bitcoin`,
     guest: `Israeli Bitcoin`,
     title: `Israeli Bitcoin OG Meni Rosenfeld Was Mining Bitcoin at One Dollar!!!!`,
@@ -1378,6 +1446,7 @@ Timestamps:
   },
   {
     id: 151,
+    slug: `clip-dan-kamieniecki-gives-insight-into-the-tases-digital-asset`,
     epLabel: `Dan Kamieniecki`,
     guest: `Dan Kamieniecki`,
     title: `Dan Kamieniecki Gives Insight into the TASE's Digital Asset Strategy`,
@@ -1391,6 +1460,7 @@ Timestamps:
   },
   {
     id: 150,
+    slug: `e80-steve-epstein`,
     epLabel: `E80`,
     guest: `Steve Epstein`,
     title: `Steve Epstein on Post-Quantum Cybersecurity, Breaking RSA, and Saving Blockchains`,
@@ -1430,6 +1500,7 @@ Topics & Timestamps
   },
   {
     id: 149,
+    slug: `clip-david-azarof-dudu-bitcoin-on-building-wengrow-and-bitcoin`,
     epLabel: `David Azarof`,
     guest: `David Azarof`,
     title: `David Azarof ['Dudu Bitcoin'] on building WenGrow and Bitcoin dominance`,
@@ -1443,6 +1514,7 @@ Topics & Timestamps
   },
   {
     id: 148,
+    slug: `clip-anne-grace-kaczewski-at-the-2025-blockchain-expert`,
     epLabel: `Anne Grace`,
     guest: `Anne Grace`,
     title: `Anne-Grace Kaczewski at the 2025 Blockchain Expert Conference`,
@@ -1456,6 +1528,7 @@ Topics & Timestamps
   },
   {
     id: 147,
+    slug: `clip-roy-keidar-on-beyond-the-code-at-the-2025-blockchain-expert`,
     epLabel: `Roy Keidar`,
     guest: `Roy Keidar`,
     title: `Roy Keidar on Beyond the Code at the ⁠2025 Blockchain Expert⁠ Conference`,
@@ -1469,6 +1542,7 @@ Topics & Timestamps
   },
   {
     id: 146,
+    slug: `e79-jake-adelstein`,
     epLabel: `E79`,
     guest: `Jake Adelstein`,
     title: `Jake Adelstein: The Devil Takes Bitcoin — Mt. Gox, Silk Road & Japan's [In]justice System`,
@@ -1498,6 +1572,7 @@ LinkedIn: https://www.linkedin.com/in/jakeadelstein/`,
   },
   {
     id: 145,
+    slug: `e78-jake-chervinsky`,
     epLabel: `E78`,
     guest: `Jake Chervinsky`,
     title: `Jake Chervinsky on Crypto Law, Policy Battles, and Stablecoin Clarity`,
@@ -1533,6 +1608,7 @@ Whether you’re a lawyer, builder, or policy wonk, this episode is packed with 
   },
   {
     id: 144,
+    slug: `e77-ido-bar-on`,
     epLabel: `E77`,
     guest: `Ido Bar-On`,
     title: `Ido Bar-On on the Future of Defense Tech`,
@@ -1562,6 +1638,7 @@ Whether you're a founder, investor, or just defense-curious, this episode is pac
   },
   {
     id: 143,
+    slug: `e76-samuel-cardillo`,
     epLabel: `E76`,
     guest: `Samuel Cardillo`,
     title: `Samuel Cardillo, at 29, has one of the coolest life stories I've ever heard!`,
@@ -1601,6 +1678,7 @@ LinkedIn: https://www.linkedin.com/in/samuelcardillo/`,
   },
   {
     id: 142,
+    slug: `e75-gabe-shapiro`,
     epLabel: `E75`,
     guest: `Gabe Shapiro`,
     title: `Gabe Shapiro on Cyborgs, MetaLex and Building Smarter Crypto Governance`,
@@ -1632,6 +1710,7 @@ And yes—we talk politics, Israel, identity, and whiskey.`,
   },
   {
     id: 141,
+    slug: `clip-why-crypto-law-feels-like-practicing-in-uncharted-territory`,
     epLabel: `Why Crypto`,
     guest: `Why Crypto`,
     title: `Why Crypto Law Feels Like Practicing in Uncharted Territory`,
@@ -1647,6 +1726,7 @@ And that’s what makes it so interesting. Watch the full episode now.`,
   },
   {
     id: 140,
+    slug: `clip-how-crystal-ai-wants-to-reinvent-crypto-operations`,
     epLabel: `How Crystal`,
     guest: `How Crystal`,
     title: `How Crystal AI Wants to Reinvent Crypto Operations`,
@@ -1661,6 +1741,7 @@ Just end-to-end clarity powered by AI. Full episode is live.`,
   },
   {
     id: 139,
+    slug: `clip-why-the-smartest-people-left-crypto-for-ai`,
     epLabel: `Why Smartest`,
     guest: `Why Smartest`,
     title: `Why the Smartest People Left Crypto for AI`,
@@ -1675,6 +1756,7 @@ People wanted to reinvent social media, record keeping, and even speech. But the
   },
   {
     id: 138,
+    slug: `clip-he-ignored-bitcoin-at-10-then-everything-changed-false`,
     epLabel: `He Ignored`,
     guest: `He Ignored`,
     title: `He Ignored Bitcoin at $10. Then Everything Changed. false public SCIENCE_TECHNOLOGY`,
@@ -1688,6 +1770,7 @@ People wanted to reinvent social media, record keeping, and even speech. But the
   },
   {
     id: 137,
+    slug: `e74-aaron-payas`,
     epLabel: `E74`,
     guest: `Aaron Payas`,
     title: `Aaron Payas: A Gentleman, a Crypto Lawyer and an [ex-] Footballer.`,
@@ -1721,6 +1804,7 @@ Follow Aaron on LinkedIn and X (@AaronPayas) for more.`,
   },
   {
     id: 136,
+    slug: `clip-aaron-payas-on-life-after-international-football`,
     epLabel: `Aaron Payas`,
     guest: `Aaron Payas`,
     title: `Aaron Payas on Life After International Football`,
@@ -1734,6 +1818,7 @@ Follow Aaron on LinkedIn and X (@AaronPayas) for more.`,
   },
   {
     id: 135,
+    slug: `clip-why-zengo-might-be-the-best-wallet-youve-never-tried`,
     epLabel: `Why Zengo`,
     guest: `Why Zengo`,
     title: `Why Zengo Might Be the Best Wallet You’ve Never Tried`,
@@ -1747,6 +1832,7 @@ Follow Aaron on LinkedIn and X (@AaronPayas) for more.`,
   },
   {
     id: 134,
+    slug: `clip-this-song-might-be-a-security-jonathan-mann-sings-to-the-sec`,
     epLabel: `This Song`,
     guest: `This Song`,
     title: `This Song Might Be a Security: Jonathan Mann Sings to the SEC`,
@@ -1761,6 +1847,7 @@ Follow Aaron on LinkedIn and X (@AaronPayas) for more.`,
   },
   {
     id: 133,
+    slug: `clip-how-sec-ambiguity-is-driving-crypto-offshore`,
     epLabel: `How Ambiguity`,
     guest: `How Ambiguity`,
     title: `How SEC Ambiguity Is Driving Crypto Offshore`,
@@ -1776,6 +1863,7 @@ And regulators lose control. Hester Peirce says it doesn’t have to be this way
   },
   {
     id: 132,
+    slug: `e73-justin-wales`,
     epLabel: `E73`,
     guest: `Justin Wales`,
     title: `Justin Wales Just Dropped The Crypto Legal Handbook V2`,
@@ -1814,6 +1902,7 @@ Whether you’re in-house, in practice, or just trying to understand the regulat
   },
   {
     id: 131,
+    slug: `clip-what-happens-when-ai-meets-open-source-and-crypto-eylon`,
     epLabel: `What Happens`,
     guest: `What Happens`,
     title: `What Happens When AI Meets Open Source and Crypto? Eylon Explains`,
@@ -1827,6 +1916,7 @@ Whether you’re in-house, in practice, or just trying to understand the regulat
   },
   {
     id: 130,
+    slug: `clip-mati-greenspan-says-nation-states-are-next-to-buy-bitcoin`,
     epLabel: `Mati Greenspan`,
     guest: `Mati Greenspan`,
     title: `Mati Greenspan Says Nation States Are Next to Buy Bitcoin`,
@@ -1842,6 +1932,7 @@ Whether you’re in-house, in practice, or just trying to understand the regulat
   },
   {
     id: 129,
+    slug: `clip-build-your-own-real-estate-etf-with-tokenized-assets-from`,
     epLabel: `Build Your`,
     guest: `Build Your`,
     title: `Build Your Own Real Estate ETF with Tokenized Assets from Dubai to Europe`,
@@ -1855,6 +1946,7 @@ Whether you’re in-house, in practice, or just trying to understand the regulat
   },
   {
     id: 128,
+    slug: `clip-how-a-mango-farm-inspired-one-of-cryptos-leading-legal`,
     epLabel: `How Mango`,
     guest: `How Mango`,
     title: `How a Mango Farm Inspired One of Crypto’s Leading Legal Voices`,
@@ -1868,6 +1960,7 @@ Whether you’re in-house, in practice, or just trying to understand the regulat
   },
   {
     id: 127,
+    slug: `e72-joni-pirovich`,
     epLabel: `E72`,
     guest: `Joni Pirovich`,
     title: `Joni Pirovich Built Her Own AI for Crypto Lawyers (and It's Better Than ChatGPT)`,
@@ -1909,6 +2002,7 @@ USE THIS CODE FOR A 10% DISCOUNT: f3nxueod0ermu43zfs8s9wwd
   },
   {
     id: 126,
+    slug: `clip-mati-greenspan-bitcoin-should-be-the-reserve-asset-not-the`,
     epLabel: `Mati Greenspan`,
     guest: `Mati Greenspan`,
     title: `Mati Greenspan: “Bitcoin Should Be the Reserve Asset, Not the Dollar”`,
@@ -1922,6 +2016,7 @@ USE THIS CODE FOR A 10% DISCOUNT: f3nxueod0ermu43zfs8s9wwd
   },
   {
     id: 125,
+    slug: `clip-how-the-sec-really-works-hester-peirce-on-chair-power-and`,
     epLabel: `Hester Peirce`,
     guest: `Hester Peirce`,
     title: `How the SEC Really Works: Hester Peirce on Chair Power and Crypto Policy`,
@@ -1935,6 +2030,7 @@ USE THIS CODE FOR A 10% DISCOUNT: f3nxueod0ermu43zfs8s9wwd
   },
   {
     id: 124,
+    slug: `clip-from-sales-floor-to-china-lead-collider-vcs-eylon-on`,
     epLabel: `From Sales`,
     guest: `From Sales`,
     title: `From Sales Floor to China Lead, Collider VC’s Eylon on Leveling Up Fast`,
@@ -1948,6 +2044,7 @@ USE THIS CODE FOR A 10% DISCOUNT: f3nxueod0ermu43zfs8s9wwd
   },
   {
     id: 123,
+    slug: `clip-collider-vc-why-crypto-startups-fail-and-how-to-fix-it`,
     epLabel: `Collider Why`,
     guest: `Collider Why`,
     title: `Collider VC: Why Crypto Startups Fail (and How to Fix It)`,
@@ -1961,6 +2058,7 @@ USE THIS CODE FOR A 10% DISCOUNT: f3nxueod0ermu43zfs8s9wwd
   },
   {
     id: 122,
+    slug: `clip-did-crypto-help-fund-the-capitol-riot-amanda-wick-breaks-it`,
     epLabel: `Did Crypto`,
     guest: `Did Crypto`,
     title: `Did Crypto Help Fund the Capitol Riot? Amanda Wick Breaks It Down`,
@@ -1974,6 +2072,7 @@ USE THIS CODE FOR A 10% DISCOUNT: f3nxueod0ermu43zfs8s9wwd
   },
   {
     id: 121,
+    slug: `clip-top-crypto-ceos-should-be-in-jail-amanda-wick-exposes-it`,
     epLabel: `Top Crypto`,
     guest: `Top Crypto`,
     title: `Top Crypto CEOs Should Be in Jail, Amanda Wick Exposes It`,
@@ -1988,6 +2087,7 @@ Amanda Wick’s seen the receipts. She breaks down how early crypto was so lawle
   },
   {
     id: 120,
+    slug: `clip-will-punks-and-apes-define-this-era-just-like-cave-art-once`,
     epLabel: `Will Punks`,
     guest: `Will Punks`,
     title: `Will Punks and Apes define this era just like cave art once did. Vivek on NFTs and cultural memory`,
@@ -2001,6 +2101,7 @@ Amanda Wick’s seen the receipts. She breaks down how early crypto was so lawle
   },
   {
     id: 119,
+    slug: `clip-from-sydney-to-cayman-michael-bacina-is-lawyering-up-the`,
     epLabel: `Michael Bacina`,
     guest: `Michael Bacina`,
     title: `From Sydney to Cayman, Michael Bacina is lawyering up the blockchain`,
@@ -2016,6 +2117,7 @@ From Sydney to Cayman to Hong Kong, Bacina's been around the block. Live from Ho
   },
   {
     id: 118,
+    slug: `clip-tigran-gambaryan-on-why-nigeria-blamed-him-for-people`,
     epLabel: `Tigran Gambaryan`,
     guest: `Tigran Gambaryan`,
     title: `Tigran Gambaryan on why Nigeria blamed him for people buying Bitcoin`,
@@ -2030,6 +2132,7 @@ Just not too free. Tigran breaks down the absurdity of it all with Yitzy Hammer 
   },
   {
     id: 117,
+    slug: `clip-how-cofounder-tension-built-a-stronger-enflux-team`,
     epLabel: `How Enflux`,
     guest: `How Enflux`,
     title: `How cofounder tension built a stronger Enflux team`,
@@ -2044,6 +2147,7 @@ That push and pull is what makes the partnership work. Yizty Hammer shares how h
   },
   {
     id: 116,
+    slug: `clip-money-printer-goes-brrr-short-on-humanity-long-on-bitcoin`,
     epLabel: `Money Short`,
     guest: `Money Short`,
     title: `Money printer goes brrr: Short on humanity. Long on Bitcoin`,
@@ -2058,6 +2162,7 @@ In a world where the money printer won’t stop, Bitcoin offers something real. 
   },
   {
     id: 115,
+    slug: `clip-charlie-realized-bitcoin-was-alive-when-his-wallet-file`,
     epLabel: `Charlie Bitcoin`,
     guest: `Charlie Bitcoin`,
     title: `Charlie realized Bitcoin was alive when his wallet file wouldn’t stop growing`,
@@ -2072,6 +2177,7 @@ Always on. Always updating. Even if the world falls apart. Watch the full episod
   },
   {
     id: 114,
+    slug: `clip-operation-crypto-runner-shows-how-the-doj-is-cracking-down`,
     epLabel: `Operation Crypto`,
     guest: `Operation Crypto`,
     title: `Operation Crypto Runner shows how the DOJ is cracking down on crypto fraud`,
@@ -2085,6 +2191,7 @@ Always on. Always updating. Even if the world falls apart. Watch the full episod
   },
   {
     id: 113,
+    slug: `clip-what-corndogs-taught-eva-beylin-about-attention-markets-and`,
     epLabel: `What Eva`,
     guest: `What Eva`,
     title: `What corndogs taught Eva Beylin about attention markets and meme coin economics`,
@@ -2098,6 +2205,7 @@ Always on. Always updating. Even if the world falls apart. Watch the full episod
   },
   {
     id: 112,
+    slug: `clip-this-economist-went-from-skeptic-to-pitching-crypto-to-the`,
     epLabel: `This Minister`,
     guest: `This Minister`,
     title: `This economist went from skeptic to pitching crypto to the Minister of Finance`,
@@ -2111,6 +2219,7 @@ Always on. Always updating. Even if the world falls apart. Watch the full episod
   },
   {
     id: 111,
+    slug: `e71-charlie-shrem`,
     epLabel: `E71`,
     guest: `Charlie Shrem`,
     title: `Charlie Shrem on Building Bitcoin from the Basement Up`,
@@ -2148,6 +2257,7 @@ This is more than a conversation about Bitcoin—it's a story about resilience, 
   },
   {
     id: 110,
+    slug: `clip-charlie-shrem-went-from-bitcoin-forums-to-building-the`,
     epLabel: `Charlie Shrem`,
     guest: `Charlie Shrem`,
     title: `Charlie Shrem went from Bitcoin forums to building the first US retail exchange`,
@@ -2161,6 +2271,7 @@ This is more than a conversation about Bitcoin—it's a story about resilience, 
   },
   {
     id: 109,
+    slug: `clip-cryptoconnect-limassol-by-dlt-law-may-8th-2025`,
     epLabel: `Crypto Connect`,
     guest: `Crypto Connect`,
     title: `CryptoConnect Limassol by DLT LAW, May 8th 2025`,
@@ -2177,6 +2288,7 @@ This is more than a conversation about Bitcoin—it's a story about resilience, 
   },
   {
     id: 108,
+    slug: `clip-dubais-3b-luxury-real-estate-just-went-on-chain-with-mavryk`,
     epLabel: `Dubai Mavryk`,
     guest: `Dubai Mavryk`,
     title: `Dubai’s $3B luxury real estate just went on-chain with Mavryk and MAG 🔥`,
@@ -2192,6 +2304,7 @@ It's The Ritz-Carlton Residences, Creekside — now live, on-chain, and fully co
   },
   {
     id: 107,
+    slug: `clip-did-blockchain-legitimize-digital-art`,
     epLabel: `Guest`,
     guest: `Guest`,
     title: `Did blockchain legitimize digital art?`,
@@ -2207,6 +2320,7 @@ On-chain artists are now pulling six and seven figures in Asia. @ijhammer and @j
   },
   {
     id: 106,
+    slug: `clip-chief-economist-more-real-than-the-to-tooth-fairy`,
     epLabel: `Chief Economist`,
     guest: `Chief Economist`,
     title: `Chief Economist: More real than the to tooth fairy`,
@@ -2222,6 +2336,7 @@ and how policy, tech, and economics intersect in Israel’s future.`,
   },
   {
     id: 105,
+    slug: `e70-vivek-jayaram`,
     epLabel: `E70`,
     guest: `Vivek Jayaram`,
     title: `Lawyers for Innovators: Building a Creative Legal Practice with Vivek Jayaram`,
@@ -2253,6 +2368,7 @@ Whether you're a lawyer, a founder, an artist—or all three—this is an inspir
   },
   {
     id: 104,
+    slug: `clip-long-hair-leather-jacket-cigarettes-viveks-first-guitar`,
     epLabel: `Long Leather`,
     guest: `Long Leather`,
     title: `Long hair. Leather jacket. Cigarettes: Vivek’s first guitar teacher was a rockstar`,
@@ -2269,6 +2385,7 @@ Then he made it fun. @ijhammer and @jayaram_vivek unpack early influences and ho
   },
   {
     id: 103,
+    slug: `clip-coming-soon-from-big-law-to-crypto-yitzys-culture-shock-ft`,
     epLabel: `Coming From`,
     guest: `Coming From`,
     title: `Coming soon: From Big Law to Crypto: Yitzy’s Culture Shock ft. Vivek Jayaram`,
@@ -2282,6 +2399,7 @@ Then he made it fun. @ijhammer and @jayaram_vivek unpack early influences and ho
   },
   {
     id: 102,
+    slug: `e69-shmuel-abramzon`,
     epLabel: `E69`,
     guest: `Dr. Shmuel Abramzon`,
     title: `Dr. Shmuel Abramzon: Inside the Mind of Israel’s Chief Economist: Digital Assets, Regulation & the Road Ahead`,
@@ -2301,6 +2419,7 @@ From reflections on his time at RAND Corporation to a philosophical take on dece
   },
   {
     id: 101,
+    slug: `bb25-adam-benayoun`,
     epLabel: `BB25`,
     guest: `Adam Benayoun`,
     title: `Building Blocks and Shaping Israel’s Crypto Future with Collider VC's Managing Partner, Adam Benayoun`,
@@ -2322,6 +2441,7 @@ Along the way, Adam makes a compelling case for greater inclusivity and collabor
   },
   {
     id: 100,
+    slug: `bb25-josh-schwartz`,
     epLabel: `BB25`,
     guest: `Josh Schwartz`,
     title: `Josh Schwartz on Building Secure DeFi Infrastructure with FORDeFI, at #BB25`,
@@ -2339,6 +2459,7 @@ Josh shares his journey from Wall Street to Web3, and how ForDeFi is tackling th
   },
   {
     id: 99,
+    slug: `bb25-ben-samocha`,
     epLabel: `BB25`,
     guest: `Ben Samocha`,
     title: `Navigating the CryptoJungle with Ben Samocha at #BB25`,
@@ -2356,6 +2477,7 @@ They explore the importance of education in the blockchain sector, the challenge
   },
   {
     id: 98,
+    slug: `bb25-eyal-gruper`,
     epLabel: `BB25`,
     guest: `Eyal Gruper`,
     title: `Eyal Gruper at #BB25 on bitcoin recovery and inheritance.`,
@@ -2373,6 +2495,7 @@ Live from Building Blocks at Jaffa Port in Tel Aviv, Yitzy sits down with Eyal G
   },
   {
     id: 97,
+    slug: `bb25-iri-zohar`,
     epLabel: `BB25`,
     guest: `Iri Zohar`,
     title: `Iri Zohar at #BB25 on Bring's unique cashback model and how you can earn crypto while you shop!`,
@@ -2388,6 +2511,7 @@ Live from Building Blocks at Jaffa Port in Tel Aviv, Yitzy sits down with Iri Zo
   },
   {
     id: 96,
+    slug: `clip-are-nfts-making-a-comeback-professor-edward-lee-thinks-so`,
     epLabel: `Are Ts`,
     guest: `Are Ts`,
     title: `🎙️ Are NFTs making a comeback? Professor Edward Lee thinks so.`,
@@ -2402,6 +2526,7 @@ Will #Web3 find its next chapter? Join our growing Telegram community: https://t
   },
   {
     id: 95,
+    slug: `bb25-eva-beylin`,
     epLabel: `BB25`,
     guest: `Eva Beylin`,
     title: `Eva Beylin at #BB25, on The Graph, Optimism and Ethereum.`,
@@ -2419,6 +2544,7 @@ They explored Eva's journey from management consulting to the crypto world, her 
   },
   {
     id: 94,
+    slug: `clip-defi-defender-carlo-dangelo-shares-his-perspective-on-nfts`,
     epLabel: `De Fi`,
     guest: `De Fi`,
     title: `DeFi Defender Carlo D'Angelo shares his perspective on NFTs in the current market`,
@@ -2432,6 +2558,7 @@ They explored Eva's journey from management consulting to the crypto world, her 
   },
   {
     id: 93,
+    slug: `e53-carlo-dangelo`,
     epLabel: `E53`,
     guest: `Carlo D'Angelo`,
     title: `The DeFi Defender: Carlo D’Angelo on Crypto Crime, Money Mules & Building On-Chain Identity`,
@@ -2457,6 +2584,7 @@ https://dangelolegal.com/`,
   },
   {
     id: 92,
+    slug: `bb25-asaf-naim`,
     epLabel: `BB25`,
     guest: `Asaf Naim`,
     title: `Asaf Naim at #BB25 on Kirobo, Intentable, and Dappable: Revolutionizing Web3 Development`,
@@ -2478,6 +2606,7 @@ Check out Intentable: https://app.intentable.io/trading/top_pairs?utm_source=lin
   },
   {
     id: 91,
+    slug: `bb25-lou-kerner`,
     epLabel: `BB25`,
     guest: `Lou Kerner`,
     title: `Lou Kerner at #BB25 on Crypto Mondays, Social Media Roots, and Israel’s Startup Nation Vibe`,
@@ -2507,6 +2636,7 @@ Lou on X: https://x.com/loukerner?lang=en`,
   },
   {
     id: 90,
+    slug: `bb25-gordon-einstein`,
     epLabel: `BB25`,
     guest: `Gordon Einstein`,
     title: `Gordon Einstein at #BB25 on Crypto, Tech Tuesdays Dubai, and Building Bridges with Israel’s Blockchain Ecosystem`,
@@ -2528,6 +2658,7 @@ Gordon’s YouTube Channel: https://www.youtube.com/@gordoneinstein`,
   },
   {
     id: 89,
+    slug: `bb25-youval-rouach`,
     epLabel: `BB25`,
     guest: `Youval Rouach`,
     title: `Live @BB25: Youval Rouach, CEO, Bits of Gold; BILS`,
@@ -2543,6 +2674,7 @@ Youval Rouach is CEO and Co-Founder of Bits of Gold, one of Israel's leading cry
   },
   {
     id: 88,
+    slug: `clip-remember-the-bull-market-of-2021-2-whats-different-this-time`,
     epLabel: `Remember What`,
     guest: `Remember What`,
     title: `Remember the bull market of 2021/2? What's different this time?`,
@@ -2556,6 +2688,7 @@ Youval Rouach is CEO and Co-Founder of Bits of Gold, one of Israel's leading cry
   },
   {
     id: 87,
+    slug: `clip-is-bitcoins-first-mover-advantage-enough-to-keep-it-driving`,
     epLabel: `Is Bitcoin`,
     guest: `Is Bitcoin`,
     title: `Is Bitcoin's first-mover advantage enough to keep it driving the market long term?`,
@@ -2569,6 +2702,7 @@ Youval Rouach is CEO and Co-Founder of Bits of Gold, one of Israel's leading cry
   },
   {
     id: 86,
+    slug: `clip-tigran-gambaryan-on-crypto-law-enforcement`,
     epLabel: `Tigran Gambaryan`,
     guest: `Tigran Gambaryan`,
     title: `Tigran Gambaryan on Crypto law enforcement`,
@@ -2582,6 +2716,7 @@ Youval Rouach is CEO and Co-Founder of Bits of Gold, one of Israel's leading cry
   },
   {
     id: 85,
+    slug: `clip-ever-spend-8-months-in-a-nigerian-prison-for-a-crime-you`,
     epLabel: `Ever Nigerian`,
     guest: `Ever Nigerian`,
     title: `Ever spend 8 months in a Nigerian prison for a crime you did not commit?Tigran Gambaryan did.`,
@@ -2595,6 +2730,7 @@ Youval Rouach is CEO and Co-Founder of Bits of Gold, one of Israel's leading cry
   },
   {
     id: 84,
+    slug: `clip-are-we-going-to-see-tokenized-rwas-in-the-us-in-the-near`,
     epLabel: `Are As`,
     guest: `Are As`,
     title: `Are we going to see tokenized RWAs in the US in the near future?`,
@@ -2608,6 +2744,7 @@ Youval Rouach is CEO and Co-Founder of Bits of Gold, one of Israel's leading cry
   },
   {
     id: 83,
+    slug: `e52-tigran-gambaryan`,
     epLabel: `E52`,
     guest: `Tigran Gambaryan`,
     title: `How Tigran Gambaryan Deciphered Bitcoin and Survived Nigerian Prison`,
@@ -2644,6 +2781,7 @@ X: https://x.com/TigranGambaryan`,
   },
   {
     id: 82,
+    slug: `clip-making-spaces-more-inclusive-for-women-in-crypto-with`,
     epLabel: `Making Crypto`,
     guest: `Making Crypto`,
     title: `Making spaces more inclusive for women in Crypto with Amanda Wick!`,
@@ -2657,6 +2795,7 @@ X: https://x.com/TigranGambaryan`,
   },
   {
     id: 81,
+    slug: `clip-being-a-founder-is-not-easy-utilas-ceo-bentzi-rabi-shares`,
     epLabel: `Being Utila`,
     guest: `Being Utila`,
     title: `Being a founder is not easy. Utila's CEO Bentzi Rabi shares his story.`,
@@ -2670,6 +2809,7 @@ X: https://x.com/TigranGambaryan`,
   },
   {
     id: 80,
+    slug: `clip-ideation-is-a-real-thing-majority-of-startups-begin-with`,
     epLabel: `Ideation Majority`,
     guest: `Ideation Majority`,
     title: `Ideation is a real thing.  Majority of startups begin with one idea and end with another.`,
@@ -2683,6 +2823,7 @@ X: https://x.com/TigranGambaryan`,
   },
   {
     id: 79,
+    slug: `clip-reputation-and-integrity-is-everything-in-business`,
     epLabel: `Guest`,
     guest: `Guest`,
     title: `Reputation and integrity is everything in business.`,
@@ -2696,6 +2837,7 @@ X: https://x.com/TigranGambaryan`,
   },
   {
     id: 78,
+    slug: `clip-will-ai-replace-lawyers`,
     epLabel: `Guest`,
     guest: `Guest`,
     title: `Will AI replace lawyers?`,
@@ -2709,6 +2851,7 @@ X: https://x.com/TigranGambaryan`,
   },
   {
     id: 77,
+    slug: `clip-deeper-understanding-of-ai-and-legal-tech`,
     epLabel: `Guest`,
     guest: `Guest`,
     title: `Deeper understanding of AI and legal tech.`,
@@ -2722,6 +2865,7 @@ X: https://x.com/TigranGambaryan`,
   },
   {
     id: 76,
+    slug: `clip-mati-greenspan-on-crypto`,
     epLabel: `Mati Greenspan`,
     guest: `Mati Greenspan`,
     title: `Mati Greenspan on CRYPTO`,
@@ -2735,6 +2879,7 @@ X: https://x.com/TigranGambaryan`,
   },
   {
     id: 75,
+    slug: `e51-eran-lahav`,
     epLabel: `E51`,
     guest: `Eran Lahav`,
     title: `How to Use AI to Make Your Legal Work 3X More Efficient with Eran Lahav, CEO of FirstRead.`,
@@ -2754,6 +2899,7 @@ For listeners eager to try First Read, a special discount code — byndthecode10
   },
   {
     id: 74,
+    slug: `e47-nadav-ellinson`,
     epLabel: `E47`,
     guest: `Nadav Ellinson`,
     title: `Crypto in Your Portfolio: How Much Is Too Much? With Financial Planner Nadav Ellinson`,
@@ -2781,6 +2927,7 @@ This episode is packed with insights for both crypto enthusiasts and skeptics al
   },
   {
     id: 73,
+    slug: `clip-everyone-in-crypto-has-a-genesis-block-that-first-step-you`,
     epLabel: `Everyone Genesis`,
     guest: `Everyone Genesis`,
     title: `Everyone in crypto has a "Genesis Block", that first step you take down the Rabbit Hole.`,
@@ -2794,6 +2941,7 @@ This episode is packed with insights for both crypto enthusiasts and skeptics al
   },
   {
     id: 72,
+    slug: `clip-are-we-in-for-a-golden-era-of-crypto-noah-pearlman-discusses`,
     epLabel: `Are Crypto`,
     guest: `Are Crypto`,
     title: `Are we in for a golden era of Crypto? Noah Pearlman discusses.`,
@@ -2807,6 +2955,7 @@ This episode is packed with insights for both crypto enthusiasts and skeptics al
   },
   {
     id: 71,
+    slug: `clip-how-much-is-too-much-to-allocate-towards-cyrpto-investments`,
     epLabel: `Guest`,
     guest: `Guest`,
     title: `How much is too much to allocate towards CYRPTO investments?`,
@@ -2820,6 +2969,7 @@ This episode is packed with insights for both crypto enthusiasts and skeptics al
   },
   {
     id: 70,
+    slug: `clip-how-important-is-marketing-in-the-world-of-business`,
     epLabel: `Guest`,
     guest: `Guest`,
     title: `How important is marketing in the world of business? #byndthecodeeithus`,
@@ -2833,6 +2983,7 @@ This episode is packed with insights for both crypto enthusiasts and skeptics al
   },
   {
     id: 69,
+    slug: `e50-amanda-wick`,
     epLabel: `E50`,
     guest: `Amanda Wick`,
     title: `Web3 Beyond Crypto Bros with Amanda Wick | Women in Crypto`,
@@ -2886,6 +3037,7 @@ Join our Telegram community: https://t.me/byndthecode`,
   },
   {
     id: 68,
+    slug: `clip-gen-zs-crypto-impact-on-workforce-yitzy-hammer-professor`,
     epLabel: `Gen Crypto`,
     guest: `Gen Crypto`,
     title: `Gen Z’s Crypto Impact on Workforce | Yitzy Hammer & Professor Jimmie Lenz`,
@@ -2899,6 +3051,7 @@ Join our Telegram community: https://t.me/byndthecode`,
   },
   {
     id: 67,
+    slug: `clip-wil-there-be-a-demand-for-bitcon-in-50-years-time`,
     epLabel: `Wil Bitcon`,
     guest: `Wil Bitcon`,
     title: `Wil there be a demand for Bitcon in 50 years time?`,
@@ -2912,6 +3065,7 @@ Join our Telegram community: https://t.me/byndthecode`,
   },
   {
     id: 66,
+    slug: `clip-jimmie-lenz-of-duke-universitys-journey-from-bitcoin-to`,
     epLabel: `Prof Jimmie`,
     guest: `Prof Jimmie`,
     title: `Prof. Jimmie Lenz of Duke University's journey from BITCOIN to BLOCKCHAIN`,
@@ -2925,6 +3079,7 @@ Join our Telegram community: https://t.me/byndthecode`,
   },
   {
     id: 65,
+    slug: `clip-regulators-must-have-industry-experience-to-know-the-crypto`,
     epLabel: `Guest`,
     guest: `Guest`,
     title: `Regulators MUST have industry experience to know the CRYPTO game.`,
@@ -2938,6 +3093,7 @@ Join our Telegram community: https://t.me/byndthecode`,
   },
   {
     id: 64,
+    slug: `clip-what-is-utila-a-game-changer-in-crypto`,
     epLabel: `What Utila`,
     guest: `What Utila`,
     title: `What is Utila? A game changer in crypto`,
@@ -2951,6 +3107,7 @@ Join our Telegram community: https://t.me/byndthecode`,
   },
   {
     id: 63,
+    slug: `clip-how-a-simple-chess-game-changed-bentzi-rabi-ceo-of-utilas`,
     epLabel: `How Bentzi`,
     guest: `How Bentzi`,
     title: `How a simple chess game changed Bentzi Rabi CEO of Utila's life!`,
@@ -2964,6 +3121,7 @@ Join our Telegram community: https://t.me/byndthecode`,
   },
   {
     id: 62,
+    slug: `e49-bentzi-rabi`,
     epLabel: `E49`,
     guest: `Bentzi Rabi`,
     title: `Second Mover Advantage: Bentzi Rabi on Utila’s Crypto Play`,
@@ -2983,6 +3141,7 @@ https://utila.io/`,
   },
   {
     id: 61,
+    slug: `clip-livestream-with-aussie-cayman-crypto-lawyer-michael-bacina`,
     epLabel: `Livestream Aussie`,
     guest: `Livestream Aussie`,
     title: `Livestream with Aussie/Cayman Crypto Lawyer, Michael Bacina, at Consensus Hong Kong 2025!`,
@@ -2996,6 +3155,7 @@ https://utila.io/`,
   },
   {
     id: 60,
+    slug: `clip-livestream-with-alex-katz-co-founder-ceo-of-kerberus-at`,
     epLabel: `Livestream Alex`,
     guest: `Livestream Alex`,
     title: `Livestream with Alex Katz, Co-Founder & CEO of Kerberus, at Consensus Hong Kong 2025!`,
@@ -3009,6 +3169,7 @@ https://utila.io/`,
   },
   {
     id: 59,
+    slug: `clip-livestream-with-asaf-nadler-coo-of-addressable-at-consensus`,
     epLabel: `Livestream Asaf`,
     guest: `Livestream Asaf`,
     title: `Livestream with Asaf Nadler, COO of Addressable, at Consensus Hong Kong 2025!`,
@@ -3022,6 +3183,7 @@ https://utila.io/`,
   },
   {
     id: 58,
+    slug: `clip-livestream-with-valentin-mihov-and-jelle-buth-co-founders`,
     epLabel: `Livestream Valentin`,
     guest: `Livestream Valentin`,
     title: `Livestream with Valentin Mihov and Jelle Buth, Co-Founders of Enflux, at Consensus Hong Kong 2025!`,
@@ -3035,6 +3197,7 @@ https://utila.io/`,
   },
   {
     id: 57,
+    slug: `clip-livestream-with-andreas-cerdan-cco-dimitra-technology`,
     epLabel: `Livestream Andreas`,
     guest: `Livestream Andreas`,
     title: `Livestream with Andreas Cerdan (CCO, Dimitra Technology) @CoinDesk   Consensus Hong Kong`,
@@ -3048,6 +3211,7 @@ https://utila.io/`,
   },
   {
     id: 56,
+    slug: `e48-jimmie-lenz`,
     epLabel: `E48`,
     guest: `Dr. Jimmie Lenz`,
     title: `Dr. Jimmie Lenz on Crypto, AI, GenZ, DA@D, the US Regulatory Climate, and more.`,
@@ -3076,6 +3240,7 @@ DA@D - https://www.digitalassetsatduke.org/`,
   },
   {
     id: 55,
+    slug: `clip-crypto-investing-101-dca-or-bulk-buy`,
     epLabel: `Crypto Investing`,
     guest: `Crypto Investing`,
     title: `Crypto Investing 101: DCA or bulk-buy?`,
@@ -3089,6 +3254,7 @@ DA@D - https://www.digitalassetsatduke.org/`,
   },
   {
     id: 54,
+    slug: `e46-tom-teman`,
     epLabel: `E46`,
     guest: `Tom Teman`,
     title: `Inside Ethereum: Tom Teman on Account Abstraction and the Future of Wallets`,
@@ -3104,6 +3270,7 @@ https://x.com/tomteman`,
   },
   {
     id: 53,
+    slug: `clip-what-is-a-meme-jonathan-caras-on-the-evolution-of-meme`,
     epLabel: `What Jonathan`,
     guest: `What Jonathan`,
     title: `"What is a meme?" Jonathan Caras on the evolution of meme tokens!`,
@@ -3117,6 +3284,7 @@ https://x.com/tomteman`,
   },
   {
     id: 52,
+    slug: `e45-jonathan-caras`,
     epLabel: `E45`,
     guest: `Jonathan Caras`,
     title: `Memes on Steroids: The Rise of Meme Coins with Jonathan Caras`,
@@ -3130,6 +3298,7 @@ https://x.com/tomteman`,
   },
   {
     id: 51,
+    slug: `clip-this-is-honestly-why-israel-is-the-startup-nation-colliders`,
     epLabel: `This Israel`,
     guest: `This Israel`,
     title: `"This is honestly why Israel is the startup nation" - Collider's Eylon Aviv on the power of arguing.`,
@@ -3143,6 +3312,7 @@ https://x.com/tomteman`,
   },
   {
     id: 50,
+    slug: `clip-from-crypto-mom-to-crypto-step-mom-sec-commissioner-hester`,
     epLabel: `From Crypto`,
     guest: `From Crypto`,
     title: `From #Crypto Mom to Crypto Step-Mom: SEC Commissioner Hester Peirce on @byndthecode`,
@@ -3156,6 +3326,7 @@ https://x.com/tomteman`,
   },
   {
     id: 49,
+    slug: `e44-eylon-aviv`,
     epLabel: `E44`,
     guest: `Eylon Aviv`,
     title: `Inside Israel’s Crypto VC Scene: A Deep Dive with Eylon Aviv of Collider VC`,
@@ -3171,6 +3342,7 @@ Tune in for a lively discussion packed with practical advice, thoughtful reflect
   },
   {
     id: 48,
+    slug: `e43-hester-peirce`,
     epLabel: `E43`,
     guest: `Hester Peirce`,
     title: `Crypto Mom to Crypto Stepmom: SEC Commissioner Hester Peirce on SEC Challenges and Opportunities`,
@@ -3186,6 +3358,7 @@ Follow the Commissioner on X, at: @HesterPeirce`,
   },
   {
     id: 47,
+    slug: `e42-noah-perlman`,
     epLabel: `E42`,
     guest: `Noah Perlman`,
     title: `With Great Power Comes Great Responsibility: Noah Perlman on Binance, Regulation, and the Road Ahead`,
@@ -3201,6 +3374,7 @@ The conversation delves into Binance's proactive approach to compliance, the cha
   },
   {
     id: 46,
+    slug: `clip-ouriel-ohayons-genesis-block-how-zengos-ceo-stumbled-into`,
     epLabel: `Ouriel Ohayon`,
     guest: `Ouriel Ohayon`,
     title: `Ouriel Ohayon's Genesis Block - How ZenGo's CEO stumbled into crypto...`,
@@ -3214,6 +3388,7 @@ The conversation delves into Binance's proactive approach to compliance, the cha
   },
   {
     id: 45,
+    slug: `clip-how-can-israel-win-the-war-of-words`,
     epLabel: `How Israel`,
     guest: `How Israel`,
     title: `How can Israel win the 'War of Words'?`,
@@ -3227,6 +3402,7 @@ The conversation delves into Binance's proactive approach to compliance, the cha
   },
   {
     id: 44,
+    slug: `e41-ouriel-ohayon`,
     epLabel: `E41`,
     guest: `Ouriel Ohayon`,
     title: `Trolling for Truth in the War of Words and Building the Best Crypto Wallet on the Planet, with ZenGo’s Ouriel Ohayon`,
@@ -3242,6 +3418,7 @@ The conversation also delves into Ouriel's relentless advocacy for Israel, his s
   },
   {
     id: 43,
+    slug: `e40-edward-lee`,
     epLabel: `E40`,
     guest: `Prof. Edward Lee`,
     title: `Prof. Edward Lee on The Resurgence of NFTs and AI’s Impact on Copyright Law`,
@@ -3291,6 +3468,7 @@ LinkedIn: https://www.linkedin.com/in/edward-lee-18084652`,
   },
   {
     id: 42,
+    slug: `e39-ofir-eliasi`,
     epLabel: `E39`,
     guest: `Ofir Eliasi`,
     title: `Ofir Eliasi: Revolutionizing Wallet Infrastructure with Account Abstraction in Web3`,
@@ -3310,6 +3488,7 @@ Follow Ofir on X.`,
   },
   {
     id: 41,
+    slug: `e38-nick-furneaux`,
     epLabel: `E38`,
     guest: `Nick Furneaux`,
     title: `Nick Furneaux on Investigating Cryptocurrencies and his new book, ‘There is No Such Thing as Crypto Crime’.`,
@@ -3323,6 +3502,7 @@ Follow Ofir on X.`,
   },
   {
     id: 40,
+    slug: `e37-mati-greenspan`,
     epLabel: `E37`,
     guest: `Mati Greenspan`,
     title: `Mati Greenspan Reveals What the Future Holds for Bitcoin, Mining, and DeFi`,
@@ -3336,6 +3516,7 @@ Follow Ofir on X.`,
   },
   {
     id: 39,
+    slug: `e36-jp-thor`,
     epLabel: `E36`,
     guest: `JP Thor`,
     title: `JP Thor on ThorChain and the Power of Memes`,
@@ -3357,6 +3538,7 @@ If you’re into blockchain, crypto, or just love stories of resilience and inno
   },
   {
     id: 38,
+    slug: `e35-jake-brukhman`,
     epLabel: `E35`,
     guest: `Jake Brukhman`,
     title: `Jake Brukhman on CoinFund and Crypto Investing`,
@@ -3374,6 +3556,7 @@ You can learn more about CoinFund's ideal target companies going into this bull 
   },
   {
     id: 37,
+    slug: `e34-amanda-tuminelli`,
     epLabel: `E34`,
     guest: `Amanda Tuminelli`,
     title: `Defending DeFi: Amanda Tuminelli on the Fight for Fair Crypto Laws and Policies`,
@@ -3396,6 +3579,7 @@ Connect with Amanda on Twitter: @AmandaTums`,
   },
   {
     id: 36,
+    slug: `e33-jason-schwartz`,
     epLabel: `E33`,
     guest: `Jason Schwartz`,
     title: `Crypto Taxation, DAOs, and the Future of Decentralization with Jason Schwartz`,
@@ -3417,6 +3601,7 @@ Enjoy!`,
   },
   {
     id: 35,
+    slug: `e32-joseph-page`,
     epLabel: `E32`,
     guest: `Joseph Page`,
     title: `Solana, AI, and Decentralized Infrastructure: Joseph Page’s Investment Journey`,
@@ -3440,6 +3625,7 @@ Solana commercial source credit of Super Team's X account: https://x.com/Superte
   },
   {
     id: 34,
+    slug: `e31-moish-peltz`,
     epLabel: `E31`,
     guest: `Moish Peltz`,
     title: `A Journey Down the Ape Hole and Into U.S. Politics with Moish Peltz`,
@@ -3463,6 +3649,7 @@ Whether you're a seasoned crypto enthusiast or just curious about the intersecti
   },
   {
     id: 33,
+    slug: `e30-flavia-naves`,
     epLabel: `E30`,
     guest: `Flavia Naves`,
     title: `Wyoming's Stable Token Future with Flavia Naves`,
@@ -3506,6 +3693,7 @@ The future of state-issued stablecoins and their potential impact.`,
   },
   {
     id: 32,
+    slug: `e29-brian-frye-jonathan-mann`,
     epLabel: `E29`,
     guest: `Brian Frye & Jonathan Mann`,
     title: `Is this song a 'security'? Brian Frye and Jonathan Mann sued the SEC to find out.`,
@@ -3528,6 +3716,7 @@ Follow us on Twitter, YouTube and LinkedIn for updates and more.`,
   },
   {
     id: 31,
+    slug: `clip-erin-west-youtube-short`,
     epLabel: `Erin West`,
     guest: `Erin West`,
     title: `Erin West YouTube Short`,
@@ -3541,6 +3730,7 @@ Follow us on Twitter, YouTube and LinkedIn for updates and more.`,
   },
   {
     id: 30,
+    slug: `clip-fighting-crypto-crime-with-erin-west`,
     epLabel: `Fighting Crypto`,
     guest: `Fighting Crypto`,
     title: `Fighting Crypto Crime with Erin West`,
@@ -3554,6 +3744,7 @@ Follow us on Twitter, YouTube and LinkedIn for updates and more.`,
   },
   {
     id: 29,
+    slug: `e28-erin-west`,
     epLabel: `E28`,
     guest: `Erin West`,
     title: `Fighting Crypto Crime with Erin West`,
@@ -3571,6 +3762,7 @@ This episode is a must-listen for anyone who wants to protect themselves and the
   },
   {
     id: 28,
+    slug: `e27-jamie-bartlett`,
     epLabel: `E27`,
     guest: `Jamie Bartlett`,
     title: `Dark Net to Crypto Scam: Jamie Bartlett’s Tales from the Trenches`,
@@ -3641,6 +3833,7 @@ For questions, feedback, or guest inquiries, email us at yitzy@hlawco.com`,
   },
   {
     id: 27,
+    slug: `e26-jason-gottlieb`,
     epLabel: `E26`,
     guest: `Jason Gottlieb`,
     title: `Inside the Crypto Courtroom with Jason Gottlieb`,
@@ -3687,6 +3880,7 @@ Jason Gottlieb is a partner at Morrison Cohen, where he leads the digital assets
   },
   {
     id: 26,
+    slug: `e25-alex-davis`,
     epLabel: `E25`,
     guest: `Alex Davis`,
     title: `Unlocking Real World Assets: A Deep Dive with Alex Davis of Mavryk`,
@@ -3760,6 +3954,7 @@ Join Yitzy and Alex as they uncover the transformative potential of RWAs and pro
   },
   {
     id: 25,
+    slug: `e24-arye-schreiber`,
     epLabel: `E24`,
     guest: `Arye Schreiber`,
     title: `Arye Schreiber: Revolutionizing Data Privacy Ops with Armadillex (AI)`,
@@ -3789,6 +3984,7 @@ Arye is also a tremendous Torah scholar and wrote a phenomenal book on data priv
   },
   {
     id: 24,
+    slug: `e23-ilan-alon`,
     epLabel: `E23`,
     guest: `Prof. Ilan Alon`,
     title: `Prof. ⁠Ilan Alon⁠: Crypto's Impact on Globalization, Global Economics, and Governance`,
@@ -3838,6 +4034,7 @@ Keywords: cryptocurrency, globalization, global economics, governance, regulator
   },
   {
     id: 23,
+    slug: `clip-shaping-policy-and-fighting-crime-a-conversation-with-ari`,
     epLabel: `Shaping Policy`,
     guest: `Shaping Policy`,
     title: `Shaping Policy and Fighting Crime: A Conversation with Ari Redbord of TRM Labs`,
@@ -3851,6 +4048,7 @@ Keywords: cryptocurrency, globalization, global economics, governance, regulator
   },
   {
     id: 22,
+    slug: `e22-ari-redbord`,
     epLabel: `E22`,
     guest: `Ari Redbord`,
     title: `Shaping Policy and Fighting Crime: A Conversation with Ari Redbord of TRM Labs`,
@@ -3916,6 +4114,7 @@ Don't miss this insightful conversation that bridges the gap between technology,
   },
   {
     id: 21,
+    slug: `e21-tal-mimran`,
     epLabel: `E21`,
     guest: `Tal Mimran`,
     title: `AI Warfare with Tal Mimran: Navigating Ethics and Law in the IDF`,
@@ -3968,6 +4167,7 @@ Don't forget to subscribe to "Beyond the Code" on your favorite podcast platform
   },
   {
     id: 20,
+    slug: `e20-justin-wales`,
     epLabel: `E20`,
     guest: `Justin Wales`,
     title: `Justin Wales: The Crypto Legal Handbook and Being A Nice Guy`,
@@ -3995,6 +4195,7 @@ Enjoy!`,
   },
   {
     id: 19,
+    slug: `e19-alon-goren`,
     epLabel: `E19`,
     guest: `Alon Goren`,
     title: `Alon Goren: Blockchain OG Investor and Entrepreneur (AKA Punk Apestrong)`,
@@ -4012,6 +4213,7 @@ Make sure to follow him on X, LinkedIn and check out his latest fund - dgb.`,
   },
   {
     id: 18,
+    slug: `e18-teresa-carballo`,
     epLabel: `E18`,
     guest: `Teresa Carballo`,
     title: `Why Panama? With Crypto Lawyer Teresa Carballo`,
@@ -4035,6 +4237,7 @@ You can also follow Teresa on Twitter/X, or visit her website.`,
   },
   {
     id: 17,
+    slug: `e17-freeman-lewin`,
     epLabel: `E17`,
     guest: `Freeman Lewin`,
     title: `Freeman Lewin: A Lawyer, a Scholar and an Entrepreneur.`,
@@ -4054,6 +4257,7 @@ Follow Freeman on X/Twitter, LinkedIn, or read more about him on his personal we
   },
   {
     id: 16,
+    slug: `e16-zada-haj`,
     epLabel: `E16`,
     guest: `Zada Haj`,
     title: `Breaking Barriers: Zada Haj's Entrepreneurial Journey as an Arab Woman in Israel`,
@@ -4067,6 +4271,7 @@ Follow Freeman on X/Twitter, LinkedIn, or read more about him on his personal we
   },
   {
     id: 15,
+    slug: `e15-ariel-givner`,
     epLabel: `E15`,
     guest: `Ariel Givner`,
     title: `From Trading Floors to Legal Wars: The Crypto Journey of Ariel Givner`,
@@ -4118,6 +4323,7 @@ Thank you for tuning into Beyond the Code. Don't forget to subscribe for more in
   },
   {
     id: 14,
+    slug: `e14-hernan-arber`,
     epLabel: `E14`,
     guest: `Hernan Arber`,
     title: `Hernan Arber: Reinventing the Music Supply Chain`,
@@ -4139,6 +4345,7 @@ https://web3creators.buzzsprout.com/`,
   },
   {
     id: 13,
+    slug: `e13-max-li`,
     epLabel: `E13`,
     guest: `Dr. Max Li`,
     title: `Dr. Max Li - Oortech and the AI-Cloud-Chain Revolution`,
@@ -4154,6 +4361,7 @@ What the OORT team are doing is truly revolutionary! I suggest you tune in. Big 
   },
   {
     id: 12,
+    slug: `e12-hillel-fuld`,
     epLabel: `E12`,
     guest: `Hillel Fuld`,
     title: `Hillel Fuld's future: drone delivery, mixed reality surgeries and NO MORE iPhones!!! WHAT?!?!`,
@@ -4175,6 +4383,7 @@ Say hi on Twitter - @Hilzfuld`,
   },
   {
     id: 11,
+    slug: `e11-oliver-scherenberg`,
     epLabel: `E11`,
     guest: `Dr. Oliver Scherenberg`,
     title: `Legalpreneur, Dr. Oliver Scherenberg on Web3Lex, setting legal precedents in AI and making web3 legal knowledge more accessible`,
@@ -4192,6 +4401,7 @@ In this episode, we discussed web3lex, as well as [what else] - crypto, AI, IP a
   },
   {
     id: 10,
+    slug: `e10-jacob-robinson`,
     epLabel: `E10`,
     guest: `Jacob Robinson`,
     title: `Beyond the Law of Code with Canadian Lawyer and Podcast Host, Jacob Robinson`,
@@ -4211,6 +4421,7 @@ Enjoy, and make sure to subscribe to the Law of Code: https://open.spotify.com/s
   },
   {
     id: 9,
+    slug: `e9-john-keh`,
     epLabel: `E9`,
     guest: `John Keh`,
     title: `From Alameda's Trading Desks to Tomorrow's AI & NFTs: A Crypto Odyssey with John Keh`,
@@ -4224,6 +4435,7 @@ Enjoy, and make sure to subscribe to the Law of Code: https://open.spotify.com/s
   },
   {
     id: 8,
+    slug: `e8-amit-levin`,
     epLabel: `E8`,
     guest: `Amit Levin`,
     title: `Crypto Crime with Ex-Prosecutor turned Binance Investigator Amit Levin`,
@@ -4239,6 +4451,7 @@ In this episode, we discuss how blockchain is used by some criminals to evade ta
   },
   {
     id: 7,
+    slug: `e7-jessica-salama`,
     epLabel: `E7`,
     guest: `Jessica Salama`,
     title: `Chain Reaction: Cryptocurrency's Promise for Positive Change (With Jessica Salama)`,
@@ -4260,6 +4473,7 @@ Enjoy!`,
   },
   {
     id: 6,
+    slug: `e6-franklin-graves`,
     epLabel: `E6`,
     guest: `Franklin Graves`,
     title: `Who does AI output belong to? With IP & Media Law Attorney Franklin Graves`,
@@ -4297,6 +4511,7 @@ Notes:
   },
   {
     id: 5,
+    slug: `e5-scott-kominers`,
     epLabel: `E5`,
     guest: `Prof. Scott Kominers`,
     title: `Market Design: Bridging Tech and Humanity with Prof. Scott Kominers`,
@@ -4322,6 +4537,7 @@ https://twitter.com/skominers`,
   },
   {
     id: 4,
+    slug: `e4-avishai-ostrin`,
     epLabel: `E4`,
     guest: `Avishai Ostrin`,
     title: `AI & Privacy Unmasked with Avishai Ostrin - Balancing Innovation and Confidentiality`,
@@ -4347,6 +4563,7 @@ ChatGPT resumed service in Italy - https://techcrunch.com/2023/04/28/chatgpt-res
   },
   {
     id: 3,
+    slug: `e3-zach-abramowitz`,
     epLabel: `E3`,
     guest: `Zach Abramowitz`,
     title: `Zach Abramowitz: Legaltech and AI`,
@@ -4366,6 +4583,7 @@ You can watch Zach's rockin' music video here.`,
   },
   {
     id: 2,
+    slug: `e2-brian-frye`,
     epLabel: `E2`,
     guest: `Brian Frye`,
     title: `Does AI pose a threat to academic literature and why plagiarism is sometimes ok - with Brian Frye.`,
@@ -4403,6 +4621,7 @@ Links:
   },
   {
     id: 1,
+    slug: `e1-jonathan-caras`,
     epLabel: `E1`,
     guest: `Jonathan Caras`,
     title: `Lessons in AI and Ethics from a Crypto OG - Jonathan Caras of Levana Protocol`,

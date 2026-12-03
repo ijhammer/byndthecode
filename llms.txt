@@ -22,30 +22,31 @@ Crypto regulation, blockchain law, DeFi, NFTs, stablecoins, SEC and CFTC enforce
 
 ## Flagship Episodes
 
-- [Episode 43: Crypto Mom to Crypto Stepmom: SEC Commissioner Hester Peirce on SEC Challenges and Opportunities](https://www.beyondthecode.fm/ep/48.html)
-- [Episode 71: Charlie Shrem on Building Bitcoin from the Basement Up](https://www.beyondthecode.fm/ep/111.html)
-- [Episode 86: How Ran Neuner Built Crypto Banter: Hate Comments, Bull Markets, and a $130M Lesson](https://www.beyondthecode.fm/ep/159.html)
-- [Episode 52: How Tigran Gambaryan Deciphered Bitcoin and Survived Nigerian Prison](https://www.beyondthecode.fm/ep/83.html)
-- [Episode 78: Jake Chervinsky on Crypto Law, Policy Battles, and Stablecoin Clarity](https://www.beyondthecode.fm/ep/145.html)
-- [Episode 89: eToro CEO Yoni Assia on 2008 Survival, Ethereum’s Origins, and the AI Trading Future](https://www.beyondthecode.fm/ep/162.html)
-- [Episode 105: Reuven Rivlin: Israel's 10th President on Crypto, Regulation & Building Trust in a New Financial System](https://www.beyondthecode.fm/ep/181.html)
-- [Consensus Special 1: Ari Redbord on Crypto Crime, Compliance & Building TRM Labs](https://www.beyondthecode.fm/ep/171.html)
-- [Episode 91: Erin West on the Global Scamdemic](https://www.beyondthecode.fm/ep/165.html)
-- [Episode 110: Mark Karpelès on Ledger Implants & the Real Mt. Gox Story](https://www.beyondthecode.fm/ep/197.html)
-- [Episode 73: Justin Wales Just Dropped The Crypto Legal Handbook V2](https://www.beyondthecode.fm/ep/132.html)
+- [Episode 43: Crypto Mom to Crypto Stepmom: SEC Commissioner Hester Peirce on SEC Challenges and Opportunities](https://www.beyondthecode.fm/ep/e43-hester-peirce)
+- [Episode 71: Charlie Shrem on Building Bitcoin from the Basement Up](https://www.beyondthecode.fm/ep/e71-charlie-shrem)
+- [Episode 86: How Ran Neuner Built Crypto Banter: Hate Comments, Bull Markets, and a $130M Lesson](https://www.beyondthecode.fm/ep/e86-ran-neuner)
+- [Episode 52: How Tigran Gambaryan Deciphered Bitcoin and Survived Nigerian Prison](https://www.beyondthecode.fm/ep/e52-tigran-gambaryan)
+- [Episode 78: Jake Chervinsky on Crypto Law, Policy Battles, and Stablecoin Clarity](https://www.beyondthecode.fm/ep/e78-jake-chervinsky)
+- [Episode 89: eToro CEO Yoni Assia on 2008 Survival, Ethereum’s Origins, and the AI Trading Future](https://www.beyondthecode.fm/ep/e89-yoni-assia)
+- [Episode 105: Reuven Rivlin: Israel's 10th President on Crypto, Regulation & Building Trust in a New Financial System](https://www.beyondthecode.fm/ep/e105-reuven-rivlin)
+- [Consensus Special 1: Ari Redbord on Crypto Crime, Compliance & Building TRM Labs](https://www.beyondthecode.fm/ep/cs1-ari-redbord)
+- [Episode 91: Erin West on the Global Scamdemic](https://www.beyondthecode.fm/ep/e91-erin-west)
+- [Episode 110: Mark Karpelès on Ledger Implants & the Real Mt. Gox Story](https://www.beyondthecode.fm/ep/e110-mark-karpeles)
+- [Bonus Episode: Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term](https://www.beyondthecode.fm/ep/bonus-andrew-mccormick)
+- [Episode 73: Justin Wales Just Dropped The Crypto Legal Handbook V2](https://www.beyondthecode.fm/ep/e73-justin-wales)
 
 ## Latest Episodes
 
-- [Bonus Episode: Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term](https://www.beyondthecode.fm/ep/215.html)
-- [Episode 111: Mike and Euvie Gilliland on Walkie-Talkie AI & the Real Work of Building a Village](https://www.beyondthecode.fm/ep/206.html)
-- [Episode 112: David Lachmish on Zero-Trust Custody, dWallets & Ika's Expansion to Solana](https://www.beyondthecode.fm/ep/205.html)
-- [Episode 110: Mark Karpelès on Ledger Implants & the Real Mt. Gox Story](https://www.beyondthecode.fm/ep/197.html)
-- [Episode 109: Zohar Fisher on AI, the Future of Lawyers & the End of Hourly Billing(?)](https://www.beyondthecode.fm/ep/194.html)
-- [Episode 108: Diego Borgo | How Great Brands Make You Believe](https://www.beyondthecode.fm/ep/190.html)
-- [Episode 107: Geoff White | Inside Ransomware Gangs, Nation-State Hackers, and AI Crime](https://www.beyondthecode.fm/ep/185.html)
-- [Episode 106: CJ Hetherington (Limitless): Prediction Markets, the World Cup & Crypto's Next Decade](https://www.beyondthecode.fm/ep/183.html)
-- [Consensus Special 8: Michael Terpin on Bitcoin Cycles, Halvings, and the Road to the Next All-Time High](https://www.beyondthecode.fm/ep/182.html)
-- [Episode 105: Reuven Rivlin: Israel's 10th President on Crypto, Regulation & Building Trust in a New Financial System](https://www.beyondthecode.fm/ep/181.html)
+- [Bonus Episode: Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term](https://www.beyondthecode.fm/ep/bonus-andrew-mccormick)
+- [Episode 111: Mike and Euvie Gilliland on Walkie-Talkie AI & the Real Work of Building a Village](https://www.beyondthecode.fm/ep/e111-mike-gilliland-euvie-ivanova)
+- [Episode 112: David Lachmish on Zero-Trust Custody, dWallets & Ika's Expansion to Solana](https://www.beyondthecode.fm/ep/e112-david-lachmish)
+- [Episode 110: Mark Karpelès on Ledger Implants & the Real Mt. Gox Story](https://www.beyondthecode.fm/ep/e110-mark-karpeles)
+- [Episode 109: Zohar Fisher on AI, the Future of Lawyers & the End of Hourly Billing(?)](https://www.beyondthecode.fm/ep/e109-zohar-fisher)
+- [Episode 108: Diego Borgo | How Great Brands Make You Believe](https://www.beyondthecode.fm/ep/e108-diego-borgo)
+- [Episode 107: Geoff White | Inside Ransomware Gangs, Nation-State Hackers, and AI Crime](https://www.beyondthecode.fm/ep/e107-geoff-white)
+- [Episode 106: CJ Hetherington (Limitless): Prediction Markets, the World Cup & Crypto's Next Decade](https://www.beyondthecode.fm/ep/e106-cj-hetherington)
+- [Consensus Special 8: Michael Terpin on Bitcoin Cycles, Halvings, and the Road to the Next All-Time High](https://www.beyondthecode.fm/ep/cs8-michael-terpin)
+- [Episode 105: Reuven Rivlin: Israel's 10th President on Crypto, Regulation & Building Trust in a New Financial System](https://www.beyondthecode.fm/ep/e105-reuven-rivlin)
 
 ## Listen and Subscribe
 

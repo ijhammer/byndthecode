@@ -64,10 +64,15 @@ const SERIES = {
   sameAs: [APPLE_SHOW, SPOTIFY_SHOW, YT_CHANNEL, SUBSTACK, X_SHOW, LI_SHOW]
 };
 
-// Curated "Popular Episodes" on the homepage: a string matches the guest name, a number the page id
-const POPULAR = ['Ran Neuner', 'Tigran Gambaryan', 'Samuel Cardillo', 'Charlie Shrem', 1, 'Hester Peirce'];
-// Flagship episodes for llms.txt, by page id
-const FLAGSHIP = [48, 111, 159, 83, 145, 162, 181, 171, 165, 197, 216, 132];
+// Curated "Popular Episodes" on the homepage, by permanent slug
+const POPULAR = ['e86-ran-neuner', 'e52-tigran-gambaryan', 'e76-samuel-cardillo', 'e71-charlie-shrem', 'e1-jonathan-caras', 'e43-hester-peirce'];
+// Flagship episodes for llms.txt, by permanent slug
+const FLAGSHIP = ['e43-hester-peirce', 'e71-charlie-shrem', 'e86-ran-neuner', 'e52-tigran-gambaryan', 'e78-jake-chervinsky',
+  'e89-yoni-assia', 'e105-reuven-rivlin', 'cs1-ari-redbord', 'e91-erin-west', 'e110-mark-karpeles',
+  'bonus-andrew-mccormick', 'e73-justin-wales'];
+// Old numeric URLs (/ep/<n>.html, used until Dec 2026) -> slug. Frozen: never edit or extend.
+// vercel.json holds one 301 per entry.
+const LEGACY = require('./legacy_ep_ids.json');
 
 // ── Load data ──────────────────────────────────────────────────────────────────
 const ctx = {};
@@ -88,7 +93,13 @@ const EPISODES = ctx.EPISODES.slice().sort((a, b) => b.id - a.id)   // newest fi
 const has     = v => v && v !== '#';
 const isFull  = ep => has(ep.audio);                 // in the podcast RSS feed = full episode
 const FULL    = EPISODES.filter(isFull);
-const byId    = new Map(EPISODES.map(e => [e.id, e]));
+const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+EPISODES.forEach(e => {
+  // Slugs are permanent URLs, assigned once by scripts/update_episodes.py. Never invent one here.
+  if (!e.slug || !SLUG_RE.test(e.slug)) throw new Error('Episode ' + e.id + ' has no valid slug: ' + JSON.stringify(e.slug));
+});
+const bySlug  = new Map(EPISODES.map(e => [e.slug, e]));
+if (bySlug.size !== EPISODES.length) throw new Error('Duplicate slugs in episodes-data.js');
 
 // Episode numbers: only E<n> labels become schema episodeNumber, and only if unique
 const labelCount = {};
@@ -177,7 +188,7 @@ function audioType(url) {
   return { m4a: 'audio/x-m4a', mp4: 'audio/mp4', aac: 'audio/aac', wav: 'audio/wav', ogg: 'audio/ogg' }[ext.toLowerCase()] || 'audio/mpeg';
 }
 
-const epPath = ep => '/ep/' + ep.id + '.html';
+const epPath = ep => '/ep/' + ep.slug;
 const epUrl  = ep => SITE + epPath(ep);
 const links  = ep => ({
   apple:   has(ep.apple)   ? ep.apple   : APPLE_SHOW,
@@ -227,8 +238,8 @@ const icon = (k, fill, size = 16) => `<svg width="${size}" height="${size}" view
 // Deterministic related episodes: the full episodes just before and after, plus the latest
 function related(ep) {
   const picks = [];
-  const add = e => { if (e && e.id !== ep.id && !picks.includes(e)) picks.push(e); };
-  const i = FULL.findIndex(e => e.id === ep.id);
+  const add = e => { if (e && e !== ep && !picks.includes(e)) picks.push(e); };
+  const i = FULL.indexOf(ep);
   if (i >= 0) { add(FULL[i - 1]); add(FULL[i + 1]); }
   else {
     const last = String(ep.guest || '').split(/\s+/).pop().toLowerCase();
@@ -395,9 +406,9 @@ function latestBlock() {
 
 function popularBlock() {
   const picks = [];
-  POPULAR.forEach(key => {
-    const ep = typeof key === 'number' ? FULL.find(e => e.id === key)
-                                       : FULL.find(e => e.guest === key || (e.guest || '').includes(key));
+  POPULAR.forEach(slug => {
+    const ep = bySlug.get(slug);
+    if (!ep) console.warn('WARNING: popular episode not found: ' + slug);
     if (ep && !picks.includes(ep)) picks.push(ep);
   });
   return picks.map(ep => {
@@ -423,7 +434,7 @@ function popularBlock() {
 function carouselBlock() {
   const seen = new Set();
   const items = FULL.filter(e => e.id > 28 && !seen.has(e.thumb) && seen.add(e.thumb))
-    .map(e => ({ id: e.id, thumb: e.thumb, guest: e.guest }));
+    .map(e => ({ slug: e.slug, thumb: e.thumb, guest: e.guest }));
   return '<script>const CAROUSEL = ' + JSON.stringify(items).replace(/</g, '\\u003c') + ';</script>';
 }
 
@@ -517,7 +528,7 @@ function buildSitemap() {
 function buildLlms() {
   const first = FULL[FULL.length - 1];
   const line = ep => `- [${fmtLabel(ep)}: ${ep.title}](${epUrl(ep)})`;
-  const flagship = FLAGSHIP.map(id => byId.get(id)).filter(e => e && isFull(e));
+  const flagship = FLAGSHIP.map(slug => bySlug.get(slug)).filter(e => e && isFull(e));
   return `# Beyond the Code
 
 > Beyond the Code is a crypto law podcast hosted by Yitzy Hammer, a crypto and blockchain lawyer in Israel. Each episode is a long-form conversation with founders, regulators, compliance officers, law enforcement and lawyers about the legal and regulatory side of crypto, Web3, AI and emerging technology.
@@ -568,7 +579,18 @@ ${FULL.slice(0, 10).map(line).join('\n')}
 
 // ── Run ────────────────────────────────────────────────────────────────────────
 if (!fs.existsSync(EP_DIR)) fs.mkdirSync(EP_DIR);
-EPISODES.forEach(ep => fs.writeFileSync(path.join(EP_DIR, ep.id + '.html'), buildPage(ep), 'utf8'));
+const pageFiles = new Set(EPISODES.map(ep => ep.slug + '.html'));
+fs.readdirSync(EP_DIR).filter(f => f.endsWith('.html') && !pageFiles.has(f))
+  .forEach(f => fs.unlinkSync(path.join(EP_DIR, f)));          // stale pages (old numeric names)
+EPISODES.forEach(ep => fs.writeFileSync(path.join(EP_DIR, ep.slug + '.html'), buildPage(ep), 'utf8'));
+
+// Every old numeric URL must keep a 301 in vercel.json pointing at a live page
+const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'));
+const redirects = new Map((vercel.redirects || []).map(r => [r.source, r.destination]));
+for (const [n, slug] of Object.entries(LEGACY)) {
+  if (redirects.get('/ep/' + n + '.html') !== '/ep/' + slug) throw new Error('vercel.json is missing the redirect for /ep/' + n + '.html');
+  if (!bySlug.has(slug)) console.warn('WARNING: /ep/' + n + '.html redirects to /ep/' + slug + ', which no longer exists');
+}
 
 writeBlocks('index.html', {
   jsonld: homeJsonLd(),

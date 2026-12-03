@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add episodes-data.js ep/ sitemap.xml llms.txt index.html episodes.html
+          git add -A episodes-data.js scripts/slug_registry.json ep/ sitemap.xml llms.txt index.html episodes.html
           if git diff --staged --quiet; then
             echo "No episode changes."
           else
