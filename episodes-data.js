@@ -1,5 +1,20 @@
 const EPISODES = [
   {
+    id: 218,
+    epLabel: `Euvie Ivanova`,
+    guest: `Euvie Ivanova`,
+    title: `You Are Only as Resilient as Your Community | Euvie Ivanova`,
+    date: `December 02, 2026`,
+    desc: `Euvie Ivanova grew up during the collapse of the USSR, where her family kept a small homestead as a hedge against the state failing. Her takeaway: you are only as resilient as the average of your community, and being far more prepared than everyone around you can make you a target. Full conversation with Mike Gilliland and Euvie Ivanova:
+YouTube: https://www.youtube.com/watch?v=4KOiFPFMtBk
+Spotify: https://open.spotify.com/episode/4ogP6A95sqp2XPzlRpbCjn Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #Homesteading #Community`,
+    thumb: `https://img.youtube.com/vi/DeWMsQKp59Y/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=DeWMsQKp59Y`,
+  },
+  {
     id: 217,
     epLabel: `Clients Wanted`,
     guest: `Clients Wanted`,
@@ -15,42 +30,14 @@ The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0
   },
   {
     id: 216,
-    epLabel: `Why Big`,
-    guest: `Why Big`,
-    title: `Why Big Banks Are Asking How to Get Into DeFi | Andrew McCormick, Chainlink Labs`,
+    epLabel: `E108`,
+    guest: `Token Andrew`,
+    title: `Token2049: Andrew McCormick on Big Banks, DeFi & Building for the Long Term`,
     date: `December 01, 2026`,
-    desc: `Big banks and asset managers are asking how to get into DeFi. Andrew McCormick, Head of Institutional and Market Development at Chainlink Labs, explains what he is hearing from them. Subscribe to Beyond the Code: https://www.youtube.com/@byndthecode?sub_confirmation=1
-Newsletter: https://byndthecode.substack.com Andrew and I spent about two years messaging each other on LinkedIn before we finally met in person at Token2049 in Singapore, where we sat down on the conference floor for this conversation. Andrew led eToro's US business before joining Chainlink Labs, and before that he spent years as a securities lawyer. He tells me how he learned about investing from his grandfather, how his dad got him into Bitcoin in 2014 (along with pickleball), and how he became the crypto guy at E*TRADE before moving to eToro. Then we get into what Chainlink does for banks and asset managers, why large banks now ask him how to distribute products into DeFi lending protocols, and why institutions that build for five, 10 or 20 years are less caught up in market swings. In this episode:
-• What Chainlink Labs does for banks and asset managers
-• Learning to invest from his grandfather
-• Bitcoin and pickleball: how his dad got him into crypto
-• From E*TRADE to eToro
-• HYROX and bonding through suffering
-• Why large banks are asking how to get to DeFi
-• Building for five, 10 or 20 years CHAPTERS 00:00 Big banks are asking how to get to DeFi
-01:20 Live at Token2049 in Singapore
-01:58 What Chainlink Labs does
-02:45 Growing up far from finance
-03:20 Learning to invest from his grandfather
-04:13 Bitcoin and pickleball: how his dad got him into crypto
-04:52 The crypto guy at E*TRADE, then eToro
-05:17 HYROX: bonding through suffering
-05:55 Why big banks want to get to DeFi
-06:40 Building for five, 10 or 20 years
-07:32 Thanks, Andrew GUEST
-Andrew McCormick, Head of Institutional and Market Development, Chainlink Labs
-X: https://x.com/AndrewMcMarkets
-LinkedIn: https://www.linkedin.com/in/andrew-mccormick-70662b88 CHAINLINK
-Website: https://chain.link
-X: https://x.com/chainlink HOST
-Yitzy Hammer, Founder, DLT Law (https://www.dltlaw.io)
-X: https://x.com/ijhammer · LinkedIn: https://www.linkedin.com/in/ijhammer LISTEN
-Spotify: https://open.spotify.com/show/7x77TlOnI7BSz4fnIkhvVs
-Apple Podcasts: https://podcasts.apple.com/il/podcast/beyond-the-code/id1673598418
-Website: https://www.beyondthecode.fm/ If you ran a bank, what would you want to build on a blockchain first? Tell us in the comments. Nothing in this episode is legal or investment advice. #BeyondTheCode #Crypto #Chainlink`,
+    desc: `Big banks and asset managers are asking how to get into DeFi. Andrew McCormick, Head of Institutional and Market Development at Chainlink Labs, explains what he is hearing from them.Andrew and I spent about two years messaging on LinkedIn before we finally met at Token2049 in Singapore, where we sat down on the conference floor. He led eToro's US business before joining Chainlink Labs, and before that he spent years as a securities lawyer. He tells me how he learned about investing from his grandfather, how his dad got him into Bitcoin in 2014 (along with pickleball), and how he became the crypto guy at E*TRADE.Then we get into what Chainlink does for banks and asset managers, why large banks now ask him how to distribute products into DeFi lending protocols, and why institutions that build for five, 10 or 20 years are less caught up in market swings.Chapters00:00 Big banks are asking how to get to DeFi01:20 Live at Token2049 in Singapore01:58 What Chainlink Labs does02:45 Growing up far from finance03:20 Learning to invest from his grandfather04:13 Bitcoin and pickleball: how his dad got him into crypto04:52 The crypto guy at E*TRADE, then eToro05:17 HYROX: bonding through suffering05:55 Why big banks want to get to DeFi06:40 Building for five, 10 or 20 years07:32 Thanks, AndrewGuest: Andrew McCormick · X: https://x.com/AndrewMcMarkets · LinkedIn: https://www.linkedin.com/in/andrew-mccormick-70662b88Chainlink: https://chain.link · X: https://x.com/chainlinkHost: Yitzy Hammer · X: https://x.com/ijhammer · LinkedIn: https://www.linkedin.com/in/ijhammer · DLT Law: https://www.dltlaw.ioNew on Substack: https://byndthecode.substack.comWatch the full video: https://youtu.be/iRLJhjOG5YwMore episodes: https://www.beyondthecode.fm/Nothing in this episode is legal or investment advice.Follow Beyond the Code and leave a rating. It helps more people find the show.`,
     thumb: `https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg`,
-    audio: `#`,
-    spotify: `#`,
+    audio: `https://anchor.fm/s/dbb6ced0/podcast/play/130436828/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438074194-44100-2-c592206b06e928.mp3`,
+    spotify: `https://podcasters.spotify.com/pod/show/byndthecode/episodes/Token2049-Andrew-McCormick-on-Big-Banks--DeFi--Building-for-the-Long-Term-e3tb48s`,
     apple: `#`,
     youtube: `https://www.youtube.com/watch?v=iRLJhjOG5Yw`,
   },
