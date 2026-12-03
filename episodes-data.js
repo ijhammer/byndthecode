@@ -1,5 +1,34 @@
 const EPISODES = [
   {
+    id: 220,
+    epLabel: `Banks Are`,
+    guest: `Banks Are`,
+    title: `Banks Are Asking How to Get Into DeFi | Andrew McCormick, Chainlink Labs`,
+    date: `December 03, 2026`,
+    desc: `Andrew McCormick, Head of Institutional and Market Development at Chainlink Labs, says banks and asset managers now ask him how to get to DeFi, and how to distribute products into lending protocols. Full episode: https://youtu.be/iRLJhjOG5Yw
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/aZc1DZ1EmB8/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=aZc1DZ1EmB8`,
+  },
+  {
+    id: 219,
+    epLabel: `Steven Epstein`,
+    guest: `Steven Epstein`,
+    title: `Most Companies Aren't Ready for Post-Quantum Encryption | Steven Epstein`,
+    date: `December 03, 2026`,
+    desc: `Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle just put out a joint statement backing U.S. government guidance to move to NIST post-quantum cryptography standards as soon as possible. We talked about exactly this with Steven Epstein, a distinguished cybersecurity engineer with roots at Bell Labs, who leads the post-quantum transition at an Israeli defense company. His take: the big players already support post-quantum algorithms, but most companies aren't there yet, and the world is not panicking enough. Full conversation with Steven Epstein (E80):
+YouTube: https://www.youtube.com/watch?v=c4CQhl7X7E8
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E80-Steve-Epstein-on-Post-Quantum-Cybersecurity--Breaking-RSA--and-Saving-Blockchains-e38rec8 Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #PostQuantum #Cybersecurity`,
+    thumb: `https://img.youtube.com/vi/XGUZfLYFkkQ/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=XGUZfLYFkkQ`,
+  },
+  {
     id: 218,
     epLabel: `Euvie Ivanova`,
     guest: `Euvie Ivanova`,
