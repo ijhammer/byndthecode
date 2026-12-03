@@ -20,6 +20,7 @@
 <link rel="canonical" href="https://www.beyondthecode.fm/ep/e102-snir-levi">
 <link rel="alternate" type="application/rss+xml" title="Beyond the Code Podcast" href="https://anchor.fm/s/dbb6ced0/podcast/rss">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastEpisode","@id":"https://www.beyondthecode.fm/ep/e102-snir-levi#episode","url":"https://www.beyondthecode.fm/ep/e102-snir-levi","name":"From Celsius Crash to Crypto Compliance: Snir Levi on Building Nominis","description":"Snir Levi is the founder and CEO of Nominis: a crypto compliance and blockchain intelligence platform. Before building Nominis, Snir was inside Celsius Network during its rise and sudden collapse, working in the security department with no warning of what was coming. In this episode, Snir walks us through what it was actually like when Celsius froze withdrawals, how he turned that experience into a company, and what Nominis is uncovering today: including IRGC activity, sanction evasion through…","image":"https://img.youtube.com/vi/HykrmjNAPA0/maxresdefault.jpg","datePublished":"2026-06-09","episodeNumber":102,"partOfSeries":{"@type":"PodcastSeries","@id":"https://www.beyondthecode.fm/#podcast","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","webFeed":"https://anchor.fm/s/dbb6ced0/podcast/rss"},"author":{"@type":"Person","@id":"https://www.beyondthecode.fm/#yitzy-hammer","name":"Yitzy Hammer"},"actor":[{"@type":"Person","name":"Snir Levi"}],"publisher":{"@type":"Organization","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","logo":"https://www.beyondthecode.fm/assets/podcast-cover.jpg"},"associatedMedia":{"@type":"AudioObject","contentUrl":"https://anchor.fm/s/dbb6ced0/podcast/play/121216561/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-9%2F425790979-44100-2-b08296bf6e201.mp3","encodingFormat":"audio/mpeg"},"sameAs":["https://podcasts.apple.com/us/podcast/e102-from-celsius-crash-to-crypto-compliance-snir-levi/id1673598418?i=1000771839656","https://creators.spotify.com/pod/show/byndthecode/episodes/E102-From-Celsius-Crash-to-Crypto-Compliance-Snir-Levi-on-Building-Nominis-e3kho3h","https://www.youtube.com/watch?v=P1lX3xBdB28"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.beyondthecode.fm/ep/e102-snir-levi#faq","url":"https://www.beyondthecode.fm/ep/e102-snir-levi","about":{"@id":"https://www.beyondthecode.fm/ep/e102-snir-levi#episode"},"mainEntity":[{"@type":"Question","name":"What is Nominis?","acceptedAnswer":{"@type":"Answer","text":"Nominis is a crypto compliance and blockchain intelligence platform founded by Snir Levi. It helps companies detect risks like sanctions evasion and illicit funding."}},{"@type":"Question","name":"Why is tracking flows to Iran the wrong approach?","acceptedAnswer":{"@type":"Answer","text":"Snir explains that sanctioned actors route funds through intermediaries rather than direct transfers. Effective compliance looks at networks and behavior, not just country tags."}},{"@type":"Question","name":"What was it like inside Celsius during the collapse?","acceptedAnswer":{"@type":"Answer","text":"Snir was in the security department and had no warning before withdrawals froze. That experience pushed him to build better compliance tools."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -127,6 +128,14 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
 .ep-description a { color:var(--accent); text-decoration:none; word-break:break-word; }
 .ep-description a:hover { text-decoration:underline; }
 .footer-links { flex-wrap:wrap; }
+.ep-takeaways { list-style:none; margin:0 0 56px; padding:0; }
+.ep-takeaways li { position:relative; padding:0 0 0 22px; margin-bottom:14px; font-size:16px; font-weight:500; line-height:1.75; color:rgba(255,255,255,0.7); }
+.ep-takeaways li::before { content:''; position:absolute; left:0; top:11px; width:8px; height:8px; background:var(--accent); }
+.ep-faq { margin-bottom:56px; }
+.ep-faq-item { padding:20px 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+.ep-faq-item:first-child { padding-top:0; }
+.ep-faq-q { font-size:16px; font-weight:800; line-height:1.4; color:var(--white); margin-bottom:8px; }
+.ep-faq-a { font-size:15px; font-weight:500; line-height:1.8; color:rgba(255,255,255,0.62); }
 </style>
 </head>
 <body>
@@ -172,6 +181,22 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
     <p class="ep-description">We also get into the future of stablecoins, the slow death of the token economy, and where AI is reshaping compliance workflows.</p>
     <p class="ep-description">🔗 Try Nominis: <a href="https://www.nominis.io/" target="_blank" rel="noopener noreferrer">https://www.nominis.io/</a> — use code DLTLAW5 for 5% off.</p>
     <p class="ep-description">🔒 Sponsored by FirstRead — AI-powered legal contract review.Try free at <a href="https://first-read.com/signup?ref=BEYOND2026" target="_blank" rel="noopener noreferrer">https://first-read.com/signup?ref=BEYOND2026</a> | Code BYNDTHECODE10 for 10% off.</p>
+    <h2 class="ep-section-heading">About the Guest</h2>
+    <p class="ep-description">Snir Levi is the founder and CEO of Nominis, a crypto compliance and blockchain intelligence platform. He previously worked in the security department at Celsius Network during its rise and collapse.</p>
+    <h2 class="ep-section-heading">Key Takeaways</h2>
+    <ul class="ep-takeaways">
+      <li>Celsius froze withdrawals with no warning even to people inside its security team, a lesson in how opaque centralized platforms can be.</li>
+      <li>Nominis tracks illicit activity such as IRGC-linked flows and sanctions evasion through crypto.</li>
+      <li>Simply tracking inflows and outflows to Iran is the wrong frame, because sanctions evasion runs through networks of intermediaries.</li>
+      <li>Stablecoins are growing while much of the token economy is slowly dying.</li>
+      <li>AI is reshaping compliance workflows by speeding up investigations and alert review.</li>
+    </ul>
+    <h2 class="ep-section-heading">FAQ</h2>
+    <div class="ep-faq">
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What is Nominis?</h3><p class="ep-faq-a">Nominis is a crypto compliance and blockchain intelligence platform founded by Snir Levi. It helps companies detect risks like sanctions evasion and illicit funding.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">Why is tracking flows to Iran the wrong approach?</h3><p class="ep-faq-a">Snir explains that sanctioned actors route funds through intermediaries rather than direct transfers. Effective compliance looks at networks and behavior, not just country tags.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What was it like inside Celsius during the collapse?</h3><p class="ep-faq-a">Snir was in the security department and had no warning before withdrawals froze. That experience pushed him to build better compliance tools.</p></div>
+    </div>
   </div>
   <div class="ep-sidebar">
     <div class="guest-card">
@@ -194,7 +219,7 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
   <div class="related-grid">
     <a href="/ep/cs6-mike-bacina" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/Lp0G6zUYdzA/maxresdefault.jpg" alt="Mike Bacina" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Consensus Special 6</p><p class="related-ep-title">Mike Bacina (NXT Law) on Why Boutique Law Firms Are Winning the AI Race &amp; Our First-Ever Sponsor</p></a>
     <a href="/ep/cs4-russ-davis" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/wEKCX6zImqU/maxresdefault.jpg" alt="Russ Davis" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Consensus Special 4</p><p class="related-ep-title">Shiba Inu Co-Founder Russ Davis on Meme Coins, Vitalik &amp; What's Next</p></a>
-    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Bonus Episode</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
+    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Token2049 Bonus Special</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
   </div>
 </div>
 

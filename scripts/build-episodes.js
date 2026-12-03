@@ -101,6 +101,38 @@ EPISODES.forEach(e => {
 const bySlug  = new Map(EPISODES.map(e => [e.slug, e]));
 if (bySlug.size !== EPISODES.length) throw new Error('Duplicate slugs in episodes-data.js');
 
+// ── Enrichments (data/episode-enrichments.json) ───────────────────────────────
+// Hand-written guest bio, key takeaways and FAQ per full episode, keyed by episode code
+// (E080, CS06, BB25-58...). Matched by Spotify episode id, then by code; never by page
+// position or YouTube URL. Clips never get enrichments. A missing file or entry is skipped.
+const ENRICH_FILE = path.join(ROOT, 'data', 'episode-enrichments.json');
+const ENRICH = new Map();   // slug -> enrichment
+(function loadEnrichments() {
+  if (!fs.existsSync(ENRICH_FILE)) return;
+  const data = JSON.parse(fs.readFileSync(ENRICH_FILE, 'utf8'));
+  const spotifyId = u => (/-(e[0-9a-z]{5,9})\/?$/i.exec(String(u || '')) || [])[1];
+  const bySpotify = new Map(FULL.filter(e => spotifyId(e.spotify)).map(e => [spotifyId(e.spotify).toLowerCase(), e]));
+  const normCode = c => { const m = /^(E|CS)0*(\d+)$/i.exec(c || ''); return m ? m[1].toUpperCase() + m[2] : c; };
+  for (const [code, en] of Object.entries(data)) {
+    const sid = spotifyId(en.spotify_url);
+    let ep = sid && bySpotify.get(sid.toLowerCase());
+    if (!ep) {
+      const byCode = FULL.filter(e => e.epLabel === normCode(en.code || code));
+      if (byCode.length === 1) ep = byCode[0];
+    }
+    if (!ep) { console.warn('WARNING: enrichment ' + code + ' matches no full episode; skipped'); continue; }
+    if (ENRICH.has(ep.slug)) { console.warn('WARNING: enrichment ' + code + ' matches ' + ep.slug + ' again; skipped'); continue; }
+    ENRICH.set(ep.slug, en);
+  }
+})();
+const CODE_LABEL = /^(E\d+|CS\d+|BB\d+(-\d+)?)$/i;
+// A display_label that is not a bare code (e.g. "Token2049 Bonus Special") replaces the
+// generated label and suppresses the episode number.
+const customLabel = ep => {
+  const en = isFull(ep) && ENRICH.get(ep.slug);
+  return en && en.display_label && !CODE_LABEL.test(en.display_label.trim()) ? en.display_label.trim() : '';
+};
+
 // Episode numbers: only E<n> labels become schema episodeNumber, and only if unique
 const labelCount = {};
 FULL.forEach(e => { labelCount[e.epLabel] = (labelCount[e.epLabel] || 0) + 1; });
@@ -108,7 +140,7 @@ Object.entries(labelCount).filter(([l, n]) => n > 1 && /^(E|CS)\d+$/.test(l))
   .forEach(([l]) => console.warn('WARNING: duplicate episode label ' + l + ' (episodeNumber omitted)'));
 function episodeNumber(ep) {
   const m = /^E(\d+)$/.exec(ep.epLabel || '');
-  return (m && isFull(ep) && labelCount[ep.epLabel] === 1) ? parseInt(m[1], 10) : undefined;
+  return (m && isFull(ep) && labelCount[ep.epLabel] === 1 && !customLabel(ep)) ? parseInt(m[1], 10) : undefined;
 }
 
 // ── Text helpers ───────────────────────────────────────────────────────────────
@@ -159,8 +191,55 @@ function showNotes(desc) {
   return paras.map(p => '<p class="ep-description">' + linkify(et(p)).replace(/\n/g, '<br>') + '</p>').join('\n    ');
 }
 
+// Prose from the enrichments file: house style, no em/en dashes or spaced hyphens
+const proseNoDash = s => String(s ?? '').replace(/(\d)\s*[–—]\s*(\d)/g, '$1-$2').replace(/\s*[—–]\s*|\s+-\s+/g, ', ').trim();
+
+function enrichmentHtml(ep) {
+  const en = isFull(ep) && ENRICH.get(ep.slug);
+  if (!en) return '';
+  const out = [];
+  if (en.guest_bio) {
+    out.push(`<h2 class="ep-section-heading">About the Guest</h2>
+    <p class="ep-description">${et(proseNoDash(en.guest_bio))}</p>`);
+  }
+  const takeaways = (en.key_takeaways || []).filter(Boolean);
+  if (takeaways.length) {
+    out.push(`<h2 class="ep-section-heading">Key Takeaways</h2>
+    <ul class="ep-takeaways">
+      ${takeaways.map(t => '<li>' + et(proseNoDash(t)) + '</li>').join('\n      ')}
+    </ul>`);
+  }
+  const faq = (en.faq_highlights || []).filter(f => f && f.q && f.a);
+  if (faq.length) {
+    out.push(`<h2 class="ep-section-heading">FAQ</h2>
+    <div class="ep-faq">
+      ${faq.map(f => '<div class="ep-faq-item"><h3 class="ep-faq-q">' + et(proseNoDash(f.q)) + '</h3><p class="ep-faq-a">' + et(proseNoDash(f.a)) + '</p></div>').join('\n      ')}
+    </div>`);
+  }
+  return out.length ? '\n    ' + out.join('\n    ') : '';
+}
+
+function faqJsonLd(ep, url) {
+  const en = isFull(ep) && ENRICH.get(ep.slug);
+  const faq = en ? (en.faq_highlights || []).filter(f => f && f.q && f.a) : [];
+  if (!faq.length) return '';
+  return '\n' + jsonLd({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': url + '#faq',
+    url,
+    about: { '@id': url + '#episode' },
+    mainEntity: faq.map(f => ({
+      '@type': 'Question',
+      name: proseNoDash(f.q),
+      acceptedAnswer: { '@type': 'Answer', text: proseNoDash(f.a) }
+    }))
+  });
+}
+
 function fmtLabel(ep) {
   if (!isFull(ep)) return 'Clip';
+  if (customLabel(ep)) return noDash(customLabel(ep));
   const l = ep.epLabel || '';
   if (/^E\d+$/.test(l))  return 'Episode ' + l.slice(1);
   if (/^CS\d+$/.test(l)) return 'Consensus Special ' + l.slice(2);
@@ -226,7 +305,15 @@ const episodeTemplate = fs.readFileSync(path.join(ROOT, 'episode.html'), 'utf8')
 const CSS = (episodeTemplate.match(/<style>([\s\S]*?)<\/style>/) || [, ''])[1].trim() + `
 .ep-description a { color:var(--accent); text-decoration:none; word-break:break-word; }
 .ep-description a:hover { text-decoration:underline; }
-.footer-links { flex-wrap:wrap; }`;
+.footer-links { flex-wrap:wrap; }
+.ep-takeaways { list-style:none; margin:0 0 56px; padding:0; }
+.ep-takeaways li { position:relative; padding:0 0 0 22px; margin-bottom:14px; font-size:16px; font-weight:500; line-height:1.75; color:rgba(255,255,255,0.7); }
+.ep-takeaways li::before { content:''; position:absolute; left:0; top:11px; width:8px; height:8px; background:var(--accent); }
+.ep-faq { margin-bottom:56px; }
+.ep-faq-item { padding:20px 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+.ep-faq-item:first-child { padding-top:0; }
+.ep-faq-q { font-size:16px; font-weight:800; line-height:1.4; color:var(--white); margin-bottom:8px; }
+.ep-faq-a { font-size:15px; font-weight:500; line-height:1.8; color:rgba(255,255,255,0.62); }`;
 
 const SVG = {
   apple:   '<path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm0 4.8c2 0 3.6 1.6 3.6 3.6S14 12 12 12s-3.6-1.6-3.6-3.6S10 4.8 12 4.8zM12 21.6c-3 0-5.7-1.5-7.3-3.8.4-2.4 5.5-3.7 7.3-3.7s6.9 1.3 7.3 3.7c-1.6 2.3-4.3 3.8-7.3 3.8z"/>',
@@ -308,7 +395,7 @@ ${full ? '' : '<meta name="robots" content="noindex, follow">\n'}<link rel="icon
 <meta name="twitter:site" content="@byndthecode">
 <link rel="canonical" href="${url}">
 <link rel="alternate" type="application/rss+xml" title="Beyond the Code Podcast" href="${RSS}">
-${jsonLd(ld)}
+${jsonLd(ld)}${faqJsonLd(ep, url)}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -354,7 +441,7 @@ ${CSS}
       </a>
     </div>
     <h2 class="ep-section-heading">About This Episode</h2>
-    ${showNotes(ep.desc)}
+    ${showNotes(ep.desc)}${enrichmentHtml(ep)}
   </div>
   <div class="ep-sidebar">${guestCard}
     <div class="share-card">
@@ -527,7 +614,11 @@ function buildSitemap() {
 // ── llms.txt ───────────────────────────────────────────────────────────────────
 function buildLlms() {
   const first = FULL[FULL.length - 1];
-  const line = ep => `- [${fmtLabel(ep)}: ${ep.title}](${epUrl(ep)})`;
+  const line = ep => {
+    const label = fmtLabel(ep), first = label.split(' ')[0].toLowerCase();
+    const text = ep.title.toLowerCase().startsWith(first) ? ep.title : label + ': ' + ep.title;
+    return `- [${text}](${epUrl(ep)})`;
+  };
   const flagship = FLAGSHIP.map(slug => bySlug.get(slug)).filter(e => e && isFull(e));
   return `# Beyond the Code
 

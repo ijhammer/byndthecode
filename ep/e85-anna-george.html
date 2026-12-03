@@ -20,6 +20,7 @@
 <link rel="canonical" href="https://www.beyondthecode.fm/ep/e85-anna-george">
 <link rel="alternate" type="application/rss+xml" title="Beyond the Code Podcast" href="https://anchor.fm/s/dbb6ced0/podcast/rss">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastEpisode","@id":"https://www.beyondthecode.fm/ep/e85-anna-george#episode","url":"https://www.beyondthecode.fm/ep/e85-anna-george","name":"CowSwap’s Anna George: Coincidence of Wants, Intent-Based Trading, and the Next Wave of DeFi UX","description":"This episode is with Anna George, co-founder & CEO of CowSwap / Cow Protocol (originally built inside Gnosis, spun out in 2022). What’s wild is Anna spent about a decade in humanitarian/UN work before getting pulled into crypto in 2017: partly because she wanted impact, and partly because UN bureaucracy will make anyone want to run away and build something.","image":"https://img.youtube.com/vi/AdJC7JOesYA/maxresdefault.jpg","datePublished":"2026-01-01","episodeNumber":85,"partOfSeries":{"@type":"PodcastSeries","@id":"https://www.beyondthecode.fm/#podcast","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","webFeed":"https://anchor.fm/s/dbb6ced0/podcast/rss"},"author":{"@type":"Person","@id":"https://www.beyondthecode.fm/#yitzy-hammer","name":"Yitzy Hammer"},"actor":[{"@type":"Person","name":"Anna George"}],"publisher":{"@type":"Organization","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","logo":"https://www.beyondthecode.fm/assets/podcast-cover.jpg"},"associatedMedia":{"@type":"AudioObject","contentUrl":"https://anchor.fm/s/dbb6ced0/podcast/play/113362507/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-1%2F415314180-44100-2-265f5a128502c.mp3","encodingFormat":"audio/mpeg"},"sameAs":["https://podcasts.apple.com/us/podcast/e85-cowswaps-anna-george-coincidence-of-wants-intent/id1673598418?i=1000743413493","https://creators.spotify.com/pod/show/byndthecode/episodes/E85-CowSwaps-Anna-George-Coincidence-of-Wants--Intent-Based-Trading--and-the-Next-Wave-of-DeFi-UX-e3d224b","https://www.youtube.com/watch?v=AdJC7JOesYA"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.beyondthecode.fm/ep/e85-anna-george#faq","url":"https://www.beyondthecode.fm/ep/e85-anna-george","about":{"@id":"https://www.beyondthecode.fm/ep/e85-anna-george#episode"},"mainEntity":[{"@type":"Question","name":"What is intent-based trading?","acceptedAnswer":{"@type":"Answer","text":"Users state what they want to trade and solvers compete to fill it. Anna George explains this improves prices and protects against MEV."}},{"@type":"Question","name":"What is a coincidence of wants?","acceptedAnswer":{"@type":"Answer","text":"It is when two traders want opposite sides of a trade and can be matched directly. CowSwap uses this to save users fees and slippage."}},{"@type":"Question","name":"Why do users only pay gas if the trade executes?","acceptedAnswer":{"@type":"Answer","text":"CowSwap handles execution through solvers, so failed trades cost nothing. This removes a common pain point in DeFi."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -127,6 +128,14 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
 .ep-description a { color:var(--accent); text-decoration:none; word-break:break-word; }
 .ep-description a:hover { text-decoration:underline; }
 .footer-links { flex-wrap:wrap; }
+.ep-takeaways { list-style:none; margin:0 0 56px; padding:0; }
+.ep-takeaways li { position:relative; padding:0 0 0 22px; margin-bottom:14px; font-size:16px; font-weight:500; line-height:1.75; color:rgba(255,255,255,0.7); }
+.ep-takeaways li::before { content:''; position:absolute; left:0; top:11px; width:8px; height:8px; background:var(--accent); }
+.ep-faq { margin-bottom:56px; }
+.ep-faq-item { padding:20px 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+.ep-faq-item:first-child { padding-top:0; }
+.ep-faq-q { font-size:16px; font-weight:800; line-height:1.4; color:var(--white); margin-bottom:8px; }
+.ep-faq-a { font-size:15px; font-weight:500; line-height:1.8; color:rgba(255,255,255,0.62); }
 </style>
 </head>
 <body>
@@ -170,6 +179,22 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
     <p class="ep-description">This episode is with Anna George, co-founder &amp; CEO of CowSwap / Cow Protocol (originally built inside Gnosis, spun out in 2022). What’s wild is Anna spent about a decade in humanitarian/UN work before getting pulled into crypto in 2017 - partly because she wanted impact, and partly because UN bureaucracy will make anyone want to run away and build something.</p>
     <p class="ep-description">We talk about the real CowSwap origin story: the early DEX experiments that didn’t work (including six-hour auctions… lol), the liquidity chicken-and-egg problem, and how CowSwap finally hit product-market fit with intent-based trading, MEV protection, and “you only pay gas if the trade actually executes.”</p>
     <p class="ep-description">We also cover where they’re going next: cross-chain swaps that don’t feel like bridging hell, deeper DeFi integrations (including Aave), and a bigger push to make crypto UX not terrible.</p>
+    <h2 class="ep-section-heading">About the Guest</h2>
+    <p class="ep-description">Anna George is co-founder and CEO of CowSwap and CoW Protocol, which spun out of Gnosis in 2022. She spent about a decade in humanitarian and UN work before entering crypto in 2017.</p>
+    <h2 class="ep-section-heading">Key Takeaways</h2>
+    <ul class="ep-takeaways">
+      <li>CowSwap found product-market fit with intent-based trading, MEV protection, and charging gas only if a trade executes.</li>
+      <li>Coincidence of wants matches traders directly so they can avoid unnecessary fees and slippage.</li>
+      <li>Early DEX experiments, including six-hour auctions, failed, and the liquidity chicken-and-egg problem had to be solved.</li>
+      <li>Next steps include cross-chain swaps without bridging pain and deeper DeFi integrations such as Aave.</li>
+      <li>Making crypto UX not terrible is the main push for the next wave of DeFi adoption.</li>
+    </ul>
+    <h2 class="ep-section-heading">FAQ</h2>
+    <div class="ep-faq">
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What is intent-based trading?</h3><p class="ep-faq-a">Users state what they want to trade and solvers compete to fill it. Anna George explains this improves prices and protects against MEV.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What is a coincidence of wants?</h3><p class="ep-faq-a">It is when two traders want opposite sides of a trade and can be matched directly. CowSwap uses this to save users fees and slippage.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">Why do users only pay gas if the trade executes?</h3><p class="ep-faq-a">CowSwap handles execution through solvers, so failed trades cost nothing. This removes a common pain point in DeFi.</p></div>
+    </div>
   </div>
   <div class="ep-sidebar">
     <div class="guest-card">
@@ -192,7 +217,7 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
   <div class="related-grid">
     <a href="/ep/e86-ran-neuner" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/eVEMvDaNfOI/maxresdefault.jpg" alt="Ran Neuner" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 86</p><p class="related-ep-title">How Ran Neuner Built Crypto Banter: Hate Comments, Bull Markets, and a $130M Lesson</p></a>
     <a href="/ep/e84-alex-scheer" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/rptnDDP9KF4/maxresdefault.jpg" alt="Alex Scheer" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 84</p><p class="related-ep-title">ZK Identity, Compliance and MiCA: A Conversation with zkMe CEO Alex Scheer</p></a>
-    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Bonus Episode</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
+    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Token2049 Bonus Special</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
   </div>
 </div>
 

@@ -20,6 +20,7 @@
 <link rel="canonical" href="https://www.beyondthecode.fm/ep/e4-avishai-ostrin">
 <link rel="alternate" type="application/rss+xml" title="Beyond the Code Podcast" href="https://anchor.fm/s/dbb6ced0/podcast/rss">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastEpisode","@id":"https://www.beyondthecode.fm/ep/e4-avishai-ostrin#episode","url":"https://www.beyondthecode.fm/ep/e4-avishai-ostrin","name":"AI & Privacy Unmasked with Avishai Ostrin: Balancing Innovation and Confidentiality","description":"Since the GDPR came into force in 2018, privacy has become an integral part of any technology, new or old and AI is no different. In this episode, I discuss some of the important privacy aspects of ChatGPT and other AI tools, together with Avishai Ostrin, Director of Advisory Services at Privacy Team. This isn't the first time Avishai and I have combined forces.","image":"https://img.youtube.com/vi/7UjOhLghdQI/maxresdefault.jpg","datePublished":"2023-04-30","episodeNumber":4,"partOfSeries":{"@type":"PodcastSeries","@id":"https://www.beyondthecode.fm/#podcast","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","webFeed":"https://anchor.fm/s/dbb6ced0/podcast/rss"},"author":{"@type":"Person","@id":"https://www.beyondthecode.fm/#yitzy-hammer","name":"Yitzy Hammer"},"actor":[{"@type":"Person","name":"Avishai Ostrin"}],"publisher":{"@type":"Organization","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","logo":"https://www.beyondthecode.fm/assets/podcast-cover.jpg"},"associatedMedia":{"@type":"AudioObject","contentUrl":"https://anchor.fm/s/dbb6ced0/podcast/play/69541719/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-30%2Fd59f4012-172e-ecaf-828d-5ca03c05fa0a.mp3","encodingFormat":"audio/mpeg"},"sameAs":["https://podcasts.apple.com/us/podcast/ai-privacy-unmasked-with-avishai-ostrin-balancing/id1673598418?i=1000611189049","https://creators.spotify.com/pod/show/byndthecode/episodes/AI--Privacy-Unmasked-with-Avishai-Ostrin---Balancing-Innovation-and-Confidentiality-e238ocn","https://www.youtube.com/watch?v=7UjOhLghdQI"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.beyondthecode.fm/ep/e4-avishai-ostrin#faq","url":"https://www.beyondthecode.fm/ep/e4-avishai-ostrin","about":{"@id":"https://www.beyondthecode.fm/ep/e4-avishai-ostrin#episode"},"mainEntity":[{"@type":"Question","name":"What privacy risks do AI tools pose?","acceptedAnswer":{"@type":"Answer","text":"They can process and retain personal or confidential data. Avishai Ostrin explains the GDPR considerations."}},{"@type":"Question","name":"Does GDPR apply to AI?","acceptedAnswer":{"@type":"Answer","text":"Yes, when personal data is processed. Organizations must comply when using AI tools."}},{"@type":"Question","name":"Can blockchain be privacy compliant?","acceptedAnswer":{"@type":"Answer","text":"It is challenging because data on chain is permanent. Design choices can reduce the conflict."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -127,6 +128,14 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
 .ep-description a { color:var(--accent); text-decoration:none; word-break:break-word; }
 .ep-description a:hover { text-decoration:underline; }
 .footer-links { flex-wrap:wrap; }
+.ep-takeaways { list-style:none; margin:0 0 56px; padding:0; }
+.ep-takeaways li { position:relative; padding:0 0 0 22px; margin-bottom:14px; font-size:16px; font-weight:500; line-height:1.75; color:rgba(255,255,255,0.7); }
+.ep-takeaways li::before { content:''; position:absolute; left:0; top:11px; width:8px; height:8px; background:var(--accent); }
+.ep-faq { margin-bottom:56px; }
+.ep-faq-item { padding:20px 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+.ep-faq-item:first-child { padding-top:0; }
+.ep-faq-q { font-size:16px; font-weight:800; line-height:1.4; color:var(--white); margin-bottom:8px; }
+.ep-faq-a { font-size:15px; font-weight:500; line-height:1.8; color:rgba(255,255,255,0.62); }
 </style>
 </head>
 <body>
@@ -173,6 +182,22 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
     <p class="ep-description">At the beginning of the episode [___], we discussed a case where someone asked ChatGPT for information about himself, and due to false information on the web, where the AI was drawing its data from, the AI said he was dead. The gentleman is actually a computer scientist and leading privacy technologist who helped develop Europe's GDPR and ePrivacy rules by the name of Alexander Hanff and he wrote an article all about it, with his take on ChatGPT, at least from a privacy perspective, here: <a href="https://www.theregister.com/2023/03/02/chatgpt_considered_harmful/" target="_blank" rel="noopener noreferrer">https://www.theregister.com/2023/03/02/chatgpt_considered_harmful/</a></p>
     <p class="ep-description">Enjoy!</p>
     <p class="ep-description">UPDATE: Since recording this episode (just a few days ago - to give you an idea as to the speed that things are moving),<br>ChatGPT resumed service in Italy - <a href="https://techcrunch.com/2023/04/28/chatgpt-resumes-in-italy/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2023/04/28/chatgpt-resumes-in-italy/</a></p>
+    <h2 class="ep-section-heading">About the Guest</h2>
+    <p class="ep-description">Avishai Ostrin is Director of Advisory Services at Privacy Team and a privacy specialist who has co-authored work on blockchain and privacy with Yitzy Hammer.</p>
+    <h2 class="ep-section-heading">Key Takeaways</h2>
+    <ul class="ep-takeaways">
+      <li>Since the GDPR came into force in 2018, privacy is integral to every technology, including AI.</li>
+      <li>ChatGPT and other AI tools raise important privacy questions.</li>
+      <li>Organizations must balance AI innovation with confidentiality.</li>
+      <li>Blockchain's permanence creates tension with privacy rights.</li>
+      <li>Privacy should be designed in from the start, not added later.</li>
+    </ul>
+    <h2 class="ep-section-heading">FAQ</h2>
+    <div class="ep-faq">
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What privacy risks do AI tools pose?</h3><p class="ep-faq-a">They can process and retain personal or confidential data. Avishai Ostrin explains the GDPR considerations.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">Does GDPR apply to AI?</h3><p class="ep-faq-a">Yes, when personal data is processed. Organizations must comply when using AI tools.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">Can blockchain be privacy compliant?</h3><p class="ep-faq-a">It is challenging because data on chain is permanent. Design choices can reduce the conflict.</p></div>
+    </div>
   </div>
   <div class="ep-sidebar">
     <div class="guest-card">
@@ -195,7 +220,7 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
   <div class="related-grid">
     <a href="/ep/e5-scott-kominers" class="related-card"><div class="related-card-thumb"><img src="https://i.ytimg.com/vi/8zgjmjW7jus/maxresdefault.jpg" alt="Prof. Scott Kominers" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 5</p><p class="related-ep-title">Market Design: Bridging Tech and Humanity with Prof. Scott Kominers</p></a>
     <a href="/ep/e3-zach-abramowitz" class="related-card"><div class="related-card-thumb"><img src="https://i.ytimg.com/vi/a74x1WVGp-8/maxresdefault.jpg" alt="Zach Abramowitz" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 3</p><p class="related-ep-title">Zach Abramowitz: Legaltech and AI</p></a>
-    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Bonus Episode</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
+    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Token2049 Bonus Special</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
   </div>
 </div>
 

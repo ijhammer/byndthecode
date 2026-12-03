@@ -20,6 +20,7 @@
 <link rel="canonical" href="https://www.beyondthecode.fm/ep/e80-steve-epstein">
 <link rel="alternate" type="application/rss+xml" title="Beyond the Code Podcast" href="https://anchor.fm/s/dbb6ced0/podcast/rss">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastEpisode","@id":"https://www.beyondthecode.fm/ep/e80-steve-epstein#episode","url":"https://www.beyondthecode.fm/ep/e80-steve-epstein","name":"Steve Epstein on Post-Quantum Cybersecurity, Breaking RSA, and Saving Blockchains","description":"In this episode of Beyond the Code, Yitzy sits down with Steve Epstein: a distinguished systems/cybersecurity & AI engineer with roots at Bell Labs (alongside Peter Shor & Lov Grover), decades at NDS/Cisco/Synamedia, and currently working at Rafael, in Israel’s defense sector.","image":"https://img.youtube.com/vi/c4CQhl7X7E8/maxresdefault.jpg","datePublished":"2025-09-29","episodeNumber":80,"partOfSeries":{"@type":"PodcastSeries","@id":"https://www.beyondthecode.fm/#podcast","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","webFeed":"https://anchor.fm/s/dbb6ced0/podcast/rss"},"author":{"@type":"Person","@id":"https://www.beyondthecode.fm/#yitzy-hammer","name":"Yitzy Hammer"},"actor":[{"@type":"Person","name":"Steve Epstein"}],"publisher":{"@type":"Organization","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","logo":"https://www.beyondthecode.fm/assets/podcast-cover.jpg"},"associatedMedia":{"@type":"AudioObject","contentUrl":"https://anchor.fm/s/dbb6ced0/podcast/play/108951368/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-29%2F408322473-44100-2-9fa41859be766.mp3","encodingFormat":"audio/mpeg"},"sameAs":["https://podcasts.apple.com/us/podcast/e80-steve-epstein-on-post-quantum-cybersecurity-breaking/id1673598418?i=1000729042282","https://creators.spotify.com/pod/show/byndthecode/episodes/E80-Steve-Epstein-on-Post-Quantum-Cybersecurity--Breaking-RSA--and-Saving-Blockchains-e38rec8","https://www.youtube.com/watch?v=c4CQhl7X7E8"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.beyondthecode.fm/ep/e80-steve-epstein#faq","url":"https://www.beyondthecode.fm/ep/e80-steve-epstein","about":{"@id":"https://www.beyondthecode.fm/ep/e80-steve-epstein#episode"},"mainEntity":[{"@type":"Question","name":"What is Q-Day?","acceptedAnswer":{"@type":"Answer","text":"Q-Day is when quantum computers can break today's public-key cryptography. Steve Epstein discusses a likely window of 2029 to 2035."}},{"@type":"Question","name":"Why are blockchains at risk from quantum computing?","acceptedAnswer":{"@type":"Answer","text":"Many blockchains rely on ECDSA signatures, which quantum computers could break. Without migration, funds and ledgers could be compromised."}},{"@type":"Question","name":"What is harvest now, decrypt later?","acceptedAnswer":{"@type":"Answer","text":"Attackers collect encrypted data today and decrypt it once quantum computers are ready. That is why migration needs to start now."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -127,6 +128,14 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
 .ep-description a { color:var(--accent); text-decoration:none; word-break:break-word; }
 .ep-description a:hover { text-decoration:underline; }
 .footer-links { flex-wrap:wrap; }
+.ep-takeaways { list-style:none; margin:0 0 56px; padding:0; }
+.ep-takeaways li { position:relative; padding:0 0 0 22px; margin-bottom:14px; font-size:16px; font-weight:500; line-height:1.75; color:rgba(255,255,255,0.7); }
+.ep-takeaways li::before { content:''; position:absolute; left:0; top:11px; width:8px; height:8px; background:var(--accent); }
+.ep-faq { margin-bottom:56px; }
+.ep-faq-item { padding:20px 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+.ep-faq-item:first-child { padding-top:0; }
+.ep-faq-q { font-size:16px; font-weight:800; line-height:1.4; color:var(--white); margin-bottom:8px; }
+.ep-faq-a { font-size:15px; font-weight:500; line-height:1.8; color:rgba(255,255,255,0.62); }
 </style>
 </head>
 <body>
@@ -181,6 +190,22 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
     <p class="ep-description">36:50 Harvest-now/decrypt-later and why blockchains are uniquely exposed</p>
     <p class="ep-description">41:50 Migration realities: cars, routers, military systems, supply chains</p>
     <p class="ep-description">47:30 What to do now: prioritize PQC for wallets, ledgers, key exchanges, and messaging</p>
+    <h2 class="ep-section-heading">About the Guest</h2>
+    <p class="ep-description">Steve Epstein is a systems, cybersecurity and AI engineer with roots at Bell Labs, decades at NDS, Cisco and Synamedia, and current work at Rafael in Israel's defense sector. He holds 40 to 50 patents.</p>
+    <h2 class="ep-section-heading">Key Takeaways</h2>
+    <ul class="ep-takeaways">
+      <li>Quantum computing threatens the cryptography the internet relies on, including RSA, ECDH and ECDSA.</li>
+      <li>Q-Day is the point when quantum computers can break that cryptography, and Steve frames a 2029 to 2035 window.</li>
+      <li>Harvest now, decrypt later means attackers can store encrypted data today and break it once quantum arrives.</li>
+      <li>Post-quantum cryptography must be rolled out across clouds, hardware, supply chains and especially blockchains.</li>
+      <li>Crypto agility, the ability to swap algorithms quickly, has to start now.</li>
+    </ul>
+    <h2 class="ep-section-heading">FAQ</h2>
+    <div class="ep-faq">
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What is Q-Day?</h3><p class="ep-faq-a">Q-Day is when quantum computers can break today's public-key cryptography. Steve Epstein discusses a likely window of 2029 to 2035.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">Why are blockchains at risk from quantum computing?</h3><p class="ep-faq-a">Many blockchains rely on ECDSA signatures, which quantum computers could break. Without migration, funds and ledgers could be compromised.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What is harvest now, decrypt later?</h3><p class="ep-faq-a">Attackers collect encrypted data today and decrypt it once quantum computers are ready. That is why migration needs to start now.</p></div>
+    </div>
   </div>
   <div class="ep-sidebar">
     <div class="guest-card">
@@ -203,7 +228,7 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
   <div class="related-grid">
     <a href="/ep/e81-yehuda-lindell" class="related-card"><div class="related-card-thumb"><img src="assets/E81_ Yehuda Lindell.jpg" alt="Yehuda Lindell" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 81</p><p class="related-ep-title">MPC, Enclaves &amp; Defense-in-Depth: Yehuda Lindell on Securing Crypto</p></a>
     <a href="/ep/e79-jake-adelstein" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/PcRwOm8lwEs/maxresdefault.jpg" alt="Jake Adelstein" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 79</p><p class="related-ep-title">Jake Adelstein: The Devil Takes Bitcoin: Mt. Gox, Silk Road &amp; Japan's [In]justice System</p></a>
-    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Bonus Episode</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
+    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Token2049 Bonus Special</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
   </div>
 </div>
 

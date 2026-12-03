@@ -20,6 +20,7 @@
 <link rel="canonical" href="https://www.beyondthecode.fm/ep/e93-avishay-yanai">
 <link rel="alternate" type="application/rss+xml" title="Beyond the Code Podcast" href="https://anchor.fm/s/dbb6ced0/podcast/rss">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastEpisode","@id":"https://www.beyondthecode.fm/ep/e93-avishay-yanai#episode","url":"https://www.beyondthecode.fm/ep/e93-avishay-yanai","name":"Building “Compliant Privacy” for Crypto: Avishay Yanai’s Founder Story","description":"After a six-week hiatus spent between reserve duty and bomb shelters, Beyond the Code is back with Avishay Yanai, co-founder and CEO of Soda Labs. In this episode, Yitzy sits down with one of Israel’s top cryptography minds to unpack the founder journey from academia and VMware to building a startup at the frontier of blockchain privacy.","image":"https://img.youtube.com/vi/RvyxXM82d9I/maxresdefault.jpg","datePublished":"2026-04-20","episodeNumber":93,"partOfSeries":{"@type":"PodcastSeries","@id":"https://www.beyondthecode.fm/#podcast","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","webFeed":"https://anchor.fm/s/dbb6ced0/podcast/rss"},"author":{"@type":"Person","@id":"https://www.beyondthecode.fm/#yitzy-hammer","name":"Yitzy Hammer"},"actor":[{"@type":"Person","name":"Avishay Yanai"}],"publisher":{"@type":"Organization","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","logo":"https://www.beyondthecode.fm/assets/podcast-cover.jpg"},"associatedMedia":{"@type":"AudioObject","contentUrl":"https://anchor.fm/s/dbb6ced0/podcast/play/118760523/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-20%2F422473824-44100-2-a9dd55092320f.mp3","encodingFormat":"audio/mpeg"},"sameAs":["https://podcasts.apple.com/us/podcast/building-compliant-privacy-for-crypto-avishay-yanais/id1673598418?i=1000762466621","https://creators.spotify.com/pod/show/byndthecode/episodes/Building-Compliant-Privacy-for-Crypto-Avishay-Yanais-Founder-Story-e3i6pkb","https://www.youtube.com/watch?v=RvyxXM82d9I"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.beyondthecode.fm/ep/e93-avishay-yanai#faq","url":"https://www.beyondthecode.fm/ep/e93-avishay-yanai","about":{"@id":"https://www.beyondthecode.fm/ep/e93-avishay-yanai#episode"},"mainEntity":[{"@type":"Question","name":"What is compliant privacy?","acceptedAnswer":{"@type":"Answer","text":"It is privacy on blockchain that still allows regulatory oversight where required. Avishay Yanai says it is what institutions need to use public chains."}},{"@type":"Question","name":"Why didn't Soda Labs build MPC wallets?","acceptedAnswer":{"@type":"Answer","text":"The MPC wallet market was already crowded. The team chose to focus on on-chain privacy where fewer credible solutions existed."}},{"@type":"Question","name":"How hard is it for academics to become founders?","acceptedAnswer":{"@type":"Answer","text":"Avishay describes it as a big shift from research to business. Commercial thinking and execution become as important as technical skill."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -127,6 +128,14 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
 .ep-description a { color:var(--accent); text-decoration:none; word-break:break-word; }
 .ep-description a:hover { text-decoration:underline; }
 .footer-links { flex-wrap:wrap; }
+.ep-takeaways { list-style:none; margin:0 0 56px; padding:0; }
+.ep-takeaways li { position:relative; padding:0 0 0 22px; margin-bottom:14px; font-size:16px; font-weight:500; line-height:1.75; color:rgba(255,255,255,0.7); }
+.ep-takeaways li::before { content:''; position:absolute; left:0; top:11px; width:8px; height:8px; background:var(--accent); }
+.ep-faq { margin-bottom:56px; }
+.ep-faq-item { padding:20px 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+.ep-faq-item:first-child { padding-top:0; }
+.ep-faq-q { font-size:16px; font-weight:800; line-height:1.4; color:var(--white); margin-bottom:8px; }
+.ep-faq-a { font-size:15px; font-weight:500; line-height:1.8; color:rgba(255,255,255,0.62); }
 </style>
 </head>
 <body>
@@ -170,6 +179,22 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
     <p class="ep-description">After a six-week hiatus spent between reserve duty and bomb shelters, Beyond the Code is back with Avishay Yanai, co-founder and CEO of Soda Labs.</p>
     <p class="ep-description">In this episode, Yitzy sits down with one of Israel’s top cryptography minds to unpack the founder journey from academia and VMware to building a startup at the frontier of blockchain privacy.</p>
     <p class="ep-description">They discuss why most on-chain privacy tools are either fully transparent or regulatorily radioactive, and how Soda Labs is trying to build something different: privacy that institutions can actually use. Avishay explains the technical and commercial thinking behind “compliant privacy,” why they passed on the crowded MPC wallet space, and what it really feels like to go from researcher to startup CEO.</p>
+    <h2 class="ep-section-heading">About the Guest</h2>
+    <p class="ep-description">Avishay Yanai is co-founder and CEO of Soda Labs and one of Israel's leading cryptography researchers. He moved from academia and VMware into building blockchain privacy technology.</p>
+    <h2 class="ep-section-heading">Key Takeaways</h2>
+    <ul class="ep-takeaways">
+      <li>Most on-chain privacy tools are either fully transparent or regulatorily radioactive, leaving a gap for institutions.</li>
+      <li>Soda Labs is building compliant privacy, meaning confidentiality that institutions and regulators can accept.</li>
+      <li>The team deliberately passed on the crowded MPC wallet space to focus on a less saturated problem.</li>
+      <li>Going from researcher to startup CEO requires learning sales, hiring and focus, not only technical depth.</li>
+      <li>The episode was recorded after a six-week hiatus spent between reserve duty and bomb shelters in Israel.</li>
+    </ul>
+    <h2 class="ep-section-heading">FAQ</h2>
+    <div class="ep-faq">
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What is compliant privacy?</h3><p class="ep-faq-a">It is privacy on blockchain that still allows regulatory oversight where required. Avishay Yanai says it is what institutions need to use public chains.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">Why didn't Soda Labs build MPC wallets?</h3><p class="ep-faq-a">The MPC wallet market was already crowded. The team chose to focus on on-chain privacy where fewer credible solutions existed.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">How hard is it for academics to become founders?</h3><p class="ep-faq-a">Avishay describes it as a big shift from research to business. Commercial thinking and execution become as important as technical skill.</p></div>
+    </div>
   </div>
   <div class="ep-sidebar">
     <div class="guest-card">
@@ -192,7 +217,7 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
   <div class="related-grid">
     <a href="/ep/e94-itai-kanot" class="related-card"><div class="related-card-thumb"><img src="assets/E94_ Itai Kanot.jpg" alt="Itai Kanot" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 94</p><p class="related-ep-title">Itai Kanot: How BeeHero Is Using AI to Save Bees and Reinvent Agriculture</p></a>
     <a href="/ep/e92-scott-thiel" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/N32fxHhI3EI/maxresdefault.jpg" alt="Scott Thiel" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 92</p><p class="related-ep-title">From Lawyer to Founder: Scott Thiel’s Tokinvest Journey</p></a>
-    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Bonus Episode</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
+    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Token2049 Bonus Special</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
   </div>
 </div>
 

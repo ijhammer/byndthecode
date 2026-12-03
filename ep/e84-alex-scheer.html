@@ -20,6 +20,7 @@
 <link rel="canonical" href="https://www.beyondthecode.fm/ep/e84-alex-scheer">
 <link rel="alternate" type="application/rss+xml" title="Beyond the Code Podcast" href="https://anchor.fm/s/dbb6ced0/podcast/rss">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastEpisode","@id":"https://www.beyondthecode.fm/ep/e84-alex-scheer#episode","url":"https://www.beyondthecode.fm/ep/e84-alex-scheer","name":"ZK Identity, Compliance and MiCA: A Conversation with zkMe CEO Alex Scheer","description":"In this episode of Beyond the Code, Yitzy sits down with David Alexander “Alex” Scheer, founder and CEO of zkMe, a zero-knowledge identity network that lets users prove who they are: and meet KYC/AML requirements: without exposing their personal data. zkMe builds identity oracles that turn existing credentials (passports, bank accounts, credit scores, tax records and more) into reusable, privacy-preserving proofs using zero-knowledge technology.","image":"https://img.youtube.com/vi/rptnDDP9KF4/maxresdefault.jpg","datePublished":"2025-12-08","episodeNumber":84,"partOfSeries":{"@type":"PodcastSeries","@id":"https://www.beyondthecode.fm/#podcast","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","webFeed":"https://anchor.fm/s/dbb6ced0/podcast/rss"},"author":{"@type":"Person","@id":"https://www.beyondthecode.fm/#yitzy-hammer","name":"Yitzy Hammer"},"actor":[{"@type":"Person","name":"Alex Scheer"}],"publisher":{"@type":"Organization","name":"Beyond the Code","url":"https://www.beyondthecode.fm/","logo":"https://www.beyondthecode.fm/assets/podcast-cover.jpg"},"associatedMedia":{"@type":"AudioObject","contentUrl":"https://anchor.fm/s/dbb6ced0/podcast/play/111952189/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-1%2F413504597-44100-2-644eed857418a.mp3","encodingFormat":"audio/mpeg"},"sameAs":["https://podcasts.apple.com/us/podcast/e84-zk-identity-compliance-and-mica-a-conversation/id1673598418?i=1000740157839","https://creators.spotify.com/pod/show/byndthecode/episodes/E84-ZK-Identity--Compliance-and-MiCA-A-Conversation-with-zkMe-CEO-Alex-Scheer-e3bn0rt","https://www.youtube.com/watch?v=rptnDDP9KF4"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.beyondthecode.fm/ep/e84-alex-scheer#faq","url":"https://www.beyondthecode.fm/ep/e84-alex-scheer","about":{"@id":"https://www.beyondthecode.fm/ep/e84-alex-scheer#episode"},"mainEntity":[{"@type":"Question","name":"What is a zero-knowledge proof?","acceptedAnswer":{"@type":"Answer","text":"It is a way to prove something is true without revealing the data behind it. Alex Scheer uses it to verify identity without sharing personal details."}},{"@type":"Question","name":"How does zkMe help with KYC?","acceptedAnswer":{"@type":"Answer","text":"zkMe turns existing credentials into reusable proofs that satisfy KYC and AML checks. Users keep control of their data."}},{"@type":"Question","name":"Why does MiCA matter for decentralized identity?","acceptedAnswer":{"@type":"Answer","text":"MiCA's requirements pushed the need for compliant identity in Web3. Alex saw that decentralized identity would be essential."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -127,6 +128,14 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
 .ep-description a { color:var(--accent); text-decoration:none; word-break:break-word; }
 .ep-description a:hover { text-decoration:underline; }
 .footer-links { flex-wrap:wrap; }
+.ep-takeaways { list-style:none; margin:0 0 56px; padding:0; }
+.ep-takeaways li { position:relative; padding:0 0 0 22px; margin-bottom:14px; font-size:16px; font-weight:500; line-height:1.75; color:rgba(255,255,255,0.7); }
+.ep-takeaways li::before { content:''; position:absolute; left:0; top:11px; width:8px; height:8px; background:var(--accent); }
+.ep-faq { margin-bottom:56px; }
+.ep-faq-item { padding:20px 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+.ep-faq-item:first-child { padding-top:0; }
+.ep-faq-q { font-size:16px; font-weight:800; line-height:1.4; color:var(--white); margin-bottom:8px; }
+.ep-faq-a { font-size:15px; font-weight:500; line-height:1.8; color:rgba(255,255,255,0.62); }
 </style>
 </head>
 <body>
@@ -172,6 +181,22 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
     <p class="ep-description">Alex shares how a career that started in mechanical engineering and aerospace, moved through automotive supply-chain consulting and software, and eventually led him to Shanghai, MiCA, and the decision to jump head-first into decentralized identity. We dig into why MiCA’s early drafts convinced him that Web3 would need a decentralized identity primitive to survive, and how zkMe is now serving millions of verified users while staying fully privacy-first and compliant.</p>
     <p class="ep-description">Together we unpack what zero-knowledge proofs actually are (in human language), why Alex thinks ZK is more foundational than blockchains themselves, and how zk-based KYC can both meet FATF-level requirements and keep users pseudonymous until regulators really have grounds to pierce the veil. We explore the tension between regulators who are increasingly open to ZK approaches and compliance officers who’ve done things the same way for 40 years, as well as how stablecoins, self-custodial wallets and secondary markets are forcing a rethink of identity and risk.</p>
     <p class="ep-description">From open banking ZK credentials and under-collateralized lending, to AI agents, the “machine economy,” and the business model behind decentralized compliance, Alex explains where zkMe is growing next and why he sees ZK identity as an anti-cyclical bet on crypto’s regulated future.</p>
+    <h2 class="ep-section-heading">About the Guest</h2>
+    <p class="ep-description">David Alexander "Alex" Scheer is founder and CEO of zkMe, a zero-knowledge identity network. His background spans mechanical engineering, aerospace, automotive supply chain consulting and software.</p>
+    <h2 class="ep-section-heading">Key Takeaways</h2>
+    <ul class="ep-takeaways">
+      <li>zkMe lets users prove who they are and meet KYC and AML requirements without exposing personal data.</li>
+      <li>Identity oracles turn existing credentials like passports, bank accounts, credit scores and tax records into reusable privacy-preserving proofs.</li>
+      <li>Early MiCA drafts convinced Alex that Web3 would need a decentralized identity primitive to survive.</li>
+      <li>Zero-knowledge proofs let you prove a fact is true without revealing the underlying data.</li>
+      <li>zkMe serves millions of verified users while staying privacy-first and compliant.</li>
+    </ul>
+    <h2 class="ep-section-heading">FAQ</h2>
+    <div class="ep-faq">
+      <div class="ep-faq-item"><h3 class="ep-faq-q">What is a zero-knowledge proof?</h3><p class="ep-faq-a">It is a way to prove something is true without revealing the data behind it. Alex Scheer uses it to verify identity without sharing personal details.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">How does zkMe help with KYC?</h3><p class="ep-faq-a">zkMe turns existing credentials into reusable proofs that satisfy KYC and AML checks. Users keep control of their data.</p></div>
+      <div class="ep-faq-item"><h3 class="ep-faq-q">Why does MiCA matter for decentralized identity?</h3><p class="ep-faq-a">MiCA's requirements pushed the need for compliant identity in Web3. Alex saw that decentralized identity would be essential.</p></div>
+    </div>
   </div>
   <div class="ep-sidebar">
     <div class="guest-card">
@@ -194,7 +219,7 @@ footer { background:var(--black); border-top:1px solid rgba(255,255,255,0.07); p
   <div class="related-grid">
     <a href="/ep/e85-anna-george" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/AdJC7JOesYA/maxresdefault.jpg" alt="Anna George" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 85</p><p class="related-ep-title">CowSwap’s Anna George: Coincidence of Wants, Intent-Based Trading, and the Next Wave of DeFi UX</p></a>
     <a href="/ep/e83-danielle-tichner" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/u3p0oXGRJhc/maxresdefault.jpg" alt="Danielle Tichner" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Episode 83</p><p class="related-ep-title">Danielle Tichner on Deep Tech, Venture Building &amp; Bitcoin L2s</p></a>
-    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Bonus Episode</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
+    <a href="/ep/bonus-andrew-mccormick" class="related-card"><div class="related-card-thumb"><img src="https://img.youtube.com/vi/iRLJhjOG5Yw/maxresdefault.jpg" alt="Andrew McCormick" loading="lazy" onerror="if(!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')" onload="if(this.naturalWidth&&this.naturalWidth<300&&!this.src.includes('hqdefault'))this.src=this.src.replace('maxresdefault','hqdefault')"></div><p class="related-ep-num">Token2049 Bonus Special</p><p class="related-ep-title">Token2049: Andrew McCormick on Big Banks, DeFi &amp; Building for the Long Term</p></a>
   </div>
 </div>
 
