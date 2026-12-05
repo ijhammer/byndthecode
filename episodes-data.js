@@ -1,5 +1,20 @@
 const EPISODES = [
   {
+    id: 220,
+    slug: `clip-do-crypto-price-swings-scare-big-banks-andrew-mccormick`,
+    epLabel: `Do Crypto`,
+    guest: `Do Crypto`,
+    title: `Do Crypto Price Swings Scare Big Banks? | Andrew McCormick, Chainlink Labs`,
+    date: `December 04, 2026`,
+    desc: `I asked Andrew McCormick of Chainlink Labs how much the crypto market affects his work. His answer: banks and asset managers are building for five, 10 or 20 years, so they are less caught up in the ups and downs. Full episode: https://youtu.be/iRLJhjOG5Yw
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/z6YxahCIxIw/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=z6YxahCIxIw`,
+  },
+  {
     id: 219,
     slug: `clip-banks-are-asking-how-to-get-into-defi-andrew-mccormick`,
     epLabel: `Banks Are`,
