@@ -228,12 +228,21 @@
     { "source": "/ep/:slug([a-z0-9-]+)\\.html", "destination": "/ep/:slug", "statusCode": 301 }
   ],
   "rewrites": [
+    { "source": "/book", "destination": "/book.html" },
     {
       "source": "/ep/:slug([a-z0-9-]+)",
       "destination": "/ep/:slug.html"
     }
   ],
   "headers": [
+    {
+      "source": "/book",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
+    {
+      "source": "/book.html",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
     {
       "source": "/(assets|images)/(.*)",
       "headers": [

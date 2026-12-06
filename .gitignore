@@ -1,2 +1,3 @@
 images/*
 !images/feature-*
+!images/og-book.jpg
