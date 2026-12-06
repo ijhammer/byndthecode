@@ -1,5 +1,20 @@
 const EPISODES = [
   {
+    id: 221,
+    slug: `clip-the-hungriest-people-in-crypto-david-lachmish-on-solana`,
+    epLabel: `The Hungriest`,
+    guest: `The Hungriest`,
+    title: `The Hungriest People in Crypto | David Lachmish on Solana`,
+    date: `December 05, 2026`,
+    desc: `David Lachmish, co-founder of Ika, on why he thinks the Solana ecosystem has an energy no other part of crypto has right now. Full episode: https://youtu.be/UgtE-IFXG3U
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/lgtD0yHQ_q4/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=lgtD0yHQ_q4`,
+  },
+  {
     id: 220,
     slug: `clip-do-crypto-price-swings-scare-big-banks-andrew-mccormick`,
     epLabel: `Do Crypto`,
