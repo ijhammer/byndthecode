@@ -1,5 +1,20 @@
 const EPISODES = [
   {
+    id: 222,
+    slug: `clip-his-dad-got-him-into-bitcoin-and-pickleball-andrew`,
+    epLabel: `His Dad`,
+    guest: `His Dad`,
+    title: `His Dad Got Him Into Bitcoin (and Pickleball) | Andrew McCormick, Chainlink Labs`,
+    date: `December 06, 2026`,
+    desc: `Andrew McCormick first heard about Bitcoin in 2014 from his dad, a former UPS driver who had picked up two new passions: Bitcoin and pickleball. By 2017 it clicked, and Andrew became the crypto guy at E*TRADE. Full episode: https://youtu.be/iRLJhjOG5Yw
+The best of Beyond the Code: https://www.youtube.com/playlist?list=PLIsMIcj-lGA0 #Shorts`,
+    thumb: `https://img.youtube.com/vi/gex4yg3tGZE/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=gex4yg3tGZE`,
+  },
+  {
     id: 221,
     slug: `clip-the-hungriest-people-in-crypto-david-lachmish-on-solana`,
     epLabel: `The Hungriest`,
