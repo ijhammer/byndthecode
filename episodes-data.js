@@ -1,5 +1,21 @@
 const EPISODES = [
   {
+    id: 223,
+    slug: `clip-bad-actors-are-recording-encrypted-data-to-decrypt-later`,
+    epLabel: `Steven Epstein`,
+    guest: `Steven Epstein`,
+    title: `Bad Actors Are Recording Encrypted Data to Decrypt Later | Steven Epstein`,
+    date: `December 17, 2026`,
+    desc: `Harvest now, decrypt later. Steven Epstein, a distinguished cybersecurity engineer with roots at Bell Labs who leads the post-quantum transition at an Israeli defense company, explains why encrypted traffic recorded today can be read once a quantum computer arrives, and why that is a reason to move to post-quantum cryptography now. Full conversation with Steven Epstein (E80):
+YouTube: https://www.youtube.com/watch?v=c4CQhl7X7E8
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E80-Steve-Epstein-on-Post-Quantum-Cybersecurity--Breaking-RSA--and-Saving-Blockchains-e38rec8 Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #PostQuantum #Cybersecurity #Encryption`,
+    thumb: `https://img.youtube.com/vi/wYp4sOTHvVc/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=wYp4sOTHvVc`,
+  },
+  {
     id: 222,
     slug: `clip-his-dad-got-him-into-bitcoin-and-pickleball-andrew`,
     epLabel: `His Dad`,
