@@ -1,5 +1,21 @@
 const EPISODES = [
   {
+    id: 224,
+    slug: `clip-post-quantum-is-a-billion-times-more-complicated-than-y2k`,
+    epLabel: `Steven Epstein`,
+    guest: `Steven Epstein`,
+    title: `Post-Quantum Is a Billion Times More Complicated Than Y2K | Steven Epstein`,
+    date: `December 18, 2026`,
+    desc: `Y2K meant changing a date in every program on earth, and it still made a lot of people millionaires. Steven Epstein explains why the move to post-quantum cryptography is far bigger: the core security algorithms have to be ripped out and replaced in the cloud, across the supply chain, at every vendor and on every computer. Full conversation with Steven Epstein (E80):
+YouTube: https://www.youtube.com/watch?v=c4CQhl7X7E8
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E80-Steve-Epstein-on-Post-Quantum-Cybersecurity--Breaking-RSA--and-Saving-Blockchains-e38rec8 Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #PostQuantum #Y2K #Cybersecurity`,
+    thumb: `https://img.youtube.com/vi/u38t7misTMk/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=u38t7misTMk`,
+  },
+  {
     id: 223,
     slug: `clip-bad-actors-are-recording-encrypted-data-to-decrypt-later`,
     epLabel: `Steven Epstein`,
