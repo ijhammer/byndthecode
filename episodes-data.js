@@ -1,5 +1,21 @@
 const EPISODES = [
   {
+    id: 225,
+    slug: `clip-crypto-has-made-money-laundering-easier-geoff-white`,
+    epLabel: `Geoff White`,
+    guest: `Geoff White`,
+    title: `Crypto Has Made Money Laundering Easier | Geoff White`,
+    date: `December 19, 2026`,
+    desc: `Investigative journalist Geoff White on why crypto has made laundering easier. Most crypto companies never set out to help launderers, but a borderless, fast-moving market fits what launderers want. When an NFT can be worth $10 one day and a million the next, a million dollars of dirty money can go in and nobody notices. Full conversation with Geoff White (E107):
+YouTube: https://www.youtube.com/watch?v=cPRREtvB-Z8
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E107-Geoff-White--Inside-Ransomware-Gangs--Nation-State-Hackers--and-AI-Crime-e3nbr9k Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #MoneyLaundering #Crypto #NFT`,
+    thumb: `https://img.youtube.com/vi/EJ8YBE4jQCQ/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=EJ8YBE4jQCQ`,
+  },
+  {
     id: 224,
     slug: `clip-post-quantum-is-a-billion-times-more-complicated-than-y2k`,
     epLabel: `Steven Epstein`,
