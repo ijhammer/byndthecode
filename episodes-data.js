@@ -1,5 +1,37 @@
 const EPISODES = [
   {
+    id: 227,
+    slug: `clip-bitcoin-atms-are-a-true-scourge-erin-west`,
+    epLabel: `Erin West`,
+    guest: `Erin West`,
+    title: `Bitcoin ATMs Are a True Scourge | Erin West`,
+    date: `December 28, 2026`,
+    desc: `Erin West calls Bitcoin ATMs "a true scourge" that enable extortion and let operators profit from dirty money, taking a cut every time someone puts cash into the machine. Full conversation with Erin West (E91):
+YouTube: https://www.youtube.com/watch?v=qJNpFntwLno
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E91-Erin-West-on-the-Global-Scamdemic-e3g6aim Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #Bitcoin #CryptoScams`,
+    thumb: `https://img.youtube.com/vi/bjX-PSTSNuE/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=bjX-PSTSNuE`,
+  },
+  {
+    id: 226,
+    slug: `clip-i-lost-130-million-in-four-days-ran-neuner`,
+    epLabel: `Ran Neuner`,
+    guest: `Ran Neuner`,
+    title: `I Lost $130 Million in Four Days | Ran Neuner`,
+    date: `December 27, 2026`,
+    desc: `Ran Neuner had over 50% of his crypto portfolio in Luna. When it collapsed, he lost $130 million in four days, and the rest of the market fell with it. Full conversation with Ran Neuner (E86):
+YouTube: https://www.youtube.com/watch?v=eVEMvDaNfOI
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E86-How-Ran-Neuner-Built-Crypto-Banter-Hate-Comments--Bull-Markets--and-a-130M-Lesson-e3ddbif Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #Luna #Crypto`,
+    thumb: `https://img.youtube.com/vi/ivCLJZwbpU0/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=ivCLJZwbpU0`,
+  },
+  {
     id: 225,
     slug: `clip-crypto-has-made-money-laundering-easier-geoff-white`,
     epLabel: `Geoff White`,
