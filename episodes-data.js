@@ -1,5 +1,21 @@
 const EPISODES = [
   {
+    id: 228,
+    slug: `clip-they-said-i-was-uninvestable-ran-neuner`,
+    epLabel: `Ran Neuner`,
+    guest: `Ran Neuner`,
+    title: `They Said I Was Uninvestable | Ran Neuner`,
+    date: `December 29, 2026`,
+    desc: `Ran Neuner needed $3,000 and offered investors 50% of his business. They all said no. He sold his Rolex and his golf clubs instead, and that business later sold for $150 million. Full conversation with Ran Neuner (E86):
+YouTube: https://www.youtube.com/watch?v=eVEMvDaNfOI
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E86-How-Ran-Neuner-Built-Crypto-Banter-Hate-Comments--Bull-Markets--and-a-130M-Lesson-e3ddbif Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #Startups #Crypto`,
+    thumb: `https://img.youtube.com/vi/RqKkC_PUvYY/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=RqKkC_PUvYY`,
+  },
+  {
     id: 227,
     slug: `clip-bitcoin-atms-are-a-true-scourge-erin-west`,
     epLabel: `Erin West`,
