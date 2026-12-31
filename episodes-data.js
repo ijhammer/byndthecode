@@ -1,5 +1,21 @@
 const EPISODES = [
   {
+    id: 229,
+    slug: `clip-could-a-quantum-computer-rewrite-the-blockchain-steve`,
+    epLabel: `Steve Epstein`,
+    guest: `Steve Epstein`,
+    title: `Could a Quantum Computer Rewrite the Blockchain? | Steve Epstein`,
+    date: `December 30, 2026`,
+    desc: `Bell Labs engineer Steve Epstein explains why a ledger depends on trust, and what changes once a quantum computer can forge signatures and rewrite blockchain records. Full conversation with Steve Epstein (E80):
+YouTube: https://www.youtube.com/watch?v=c4CQhl7X7E8
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E80-Steve-Epstein-on-Post-Quantum-Cybersecurity--Breaking-RSA--and-Saving-Blockchains-e38rec8 Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #QuantumComputing #Bitcoin`,
+    thumb: `https://img.youtube.com/vi/BuytDV373vc/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=BuytDV373vc`,
+  },
+  {
     id: 228,
     slug: `clip-they-said-i-was-uninvestable-ran-neuner`,
     epLabel: `Ran Neuner`,
