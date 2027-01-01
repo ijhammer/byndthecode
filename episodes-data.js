@@ -1,5 +1,21 @@
 const EPISODES = [
   {
+    id: 230,
+    slug: `clip-my-name-is-cz-the-call-before-binance-ran-neuner`,
+    epLabel: `Ran Neuner`,
+    guest: `Ran Neuner`,
+    title: `"My Name Is CZ": The Call Before Binance | Ran Neuner`,
+    date: `December 31, 2026`,
+    desc: `Ran Neuner remembers CZ calling to say he was launching an exchange called Binance. Ran bought into the Binance ICO, and says that stake would be worth hundreds of millions of dollars today. Full conversation with Ran Neuner (E86):
+YouTube: https://www.youtube.com/watch?v=eVEMvDaNfOI
+Spotify: https://podcasters.spotify.com/pod/show/byndthecode/episodes/E86-How-Ran-Neuner-Built-Crypto-Banter-Hate-Comments--Bull-Markets--and-a-130M-Lesson-e3ddbif Subscribe for new Beyond the Code conversations on law, AI, crypto and tech. #Shorts #BeyondTheCode #Binance #Crypto`,
+    thumb: `https://img.youtube.com/vi/iYcw5hPnH3U/maxresdefault.jpg`,
+    audio: `#`,
+    spotify: `#`,
+    apple: `#`,
+    youtube: `https://www.youtube.com/watch?v=iYcw5hPnH3U`,
+  },
+  {
     id: 229,
     slug: `clip-could-a-quantum-computer-rewrite-the-blockchain-steve`,
     epLabel: `Steve Epstein`,
